@@ -1,5 +1,5 @@
 {
- "count": 662,
+ "count": 680,
  "tools": [
   {
    "Name": "/bro skill",
@@ -528,6 +528,22 @@
    "YOLO install": "YOLO (your own risk): skips the commit pin, the per-project venv and the lockfile step.\ngit clone https://github.com/aliangSSS/aliang-knowledge-video && python scripts/new_project.py <dir>",
    "Install notes": "Code-reviewed by a review bot @1687e5e (safe). Claude Code on Windows: git clone the repo, git checkout 1687e5e, and copy the whole folder to %USERPROFILE%\\.claude\\\\skills\\\\aliang-knowledge-video\\\\ (or a project's .claude\\\\skills\\), then restart Claude Code. Needs Node.js 18+ and Python 3.9+; each video project takes about 600 MB and the first render downloads Chrome Headless Shell (about 270 MB) through Remotion. The project setup (scripts/new_project.py) runs npm install with exact versions in template/package.json but no lockfile, and with --venv pip-installs numpy, scipy, matplotlib and pillow unpinned into the project's own .venv. For a public channel, swap the default background music for your own track (python tools/prepare_bgm.py <file>): the bundled assets/bgm/default.mp3 is not covered by the MIT licence. Output is Chinese-language by design; English would need edits to the skill text and fonts.",
    "Last checked": "2026-11-15"
+  },
+  {
+   "Name": "Amazon Ergo (open-weights model)",
+   "Type": "API",
+   "Category": "AI, coding",
+   "Official URL": "https://www.aboutamazon.com/amazon-ergo",
+   "GitHub repo": "unknown (no code repo; weights on Hugging Face as Amazon-FMR/Ergo per a review bot)",
+   "Price": "Bedrock: $1 per million input tokens, $0.03 cached input, $3 output (aboutamazon.com/amazon-ergo, checked 2026-12-01); weights free under the Amazon Ergo Open-Weights License",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: open weights with no code to read. Official page (aboutamazon.com, 2026-12-01): 1.1T total and 55B active parameters, so it will not run on a 16 GB GPU; Bedrock serves it with zero data retention. Benchmarks are Amazon's own runs. unverified: how Claude Code connects to it (the page says it works with Claude Code but gives no steps).",
+   "Safe install": "Unreviewed: contain it: use it only through Amazon Bedrock with a dedicated AWS key that has a budget alarm, keep it on private hobby repos, never paste secrets into prompts. Get a review of the connection method before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Amazon Bedrock API, or open weights for large GPU servers; no setup steps on the official page.",
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "Anatomy skill",
@@ -1090,6 +1106,22 @@
    "Last checked": "2026-11-17"
   },
   {
+   "Name": "Blender skills (EL4CTEO)",
+   "Type": "skill",
+   "Category": "3D and games, creative tools",
+   "Official URL": "https://github.com/EL4CTEO/blender-skills",
+   "GitHub repo": "https://github.com/EL4CTEO/blender-skills @ e21818b (MIT; v1.4.0 per .claude-plugin/plugin.json; a review bot read f3b63e5 earlier the same day)",
+   "Price": "Free, MIT (LICENSE, github.com, checked 2026-12-01); Blender is free",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @e21818b (2026-12-01, checking a review bot's read @f3b63e5): safe with fixes. The scripts make no network calls (grep of every .py/.sh/.ps1; the only \"curl\" hits are a hair-curl parameter, skills/blender-hair-grooming/scripts/groom.py:14,102). By design the agent runs its own Python inside Blender: skills/blender-core/scripts/run_in_blender.py:83-97 starts Blender headless with --factory-startup and the agent's script. install/install.ps1:11 defaults to user scope (~/.claude/skills for every project); -Project DIR switches to project scope (install.ps1:19,25). No hooks, no telemetry, no auto-update.",
+   "Safe install": "Safe install (fixes applied):\nWindows + Claude Code: install Blender 5.2 LTS or newer from blender.org. git clone https://github.com/EL4CTEO/blender-skills, git checkout e21818b (reviewed), then run install\\\\install.ps1 -Project <your project folder> so the skills land only in that project's .claude\\\\skills (install.ps1:19,25), not user-wide. Keep Claude Code permission prompts on so you approve each Blender script run (run_in_blender.py:97); never use --dangerously-skip-permissions. Android, claude.ai, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin, project scope and permission prompts.\nRun install\\\\install.ps1 with no options (user-wide) from the latest main.",
+   "Install notes": "Safe, but ask the user before installing.\nWindows + Claude Code with Blender 5.2 or newer; install per project with install\\\\install.ps1 -Project <folder>.",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "Blockbench (JannisX11)",
    "Type": "app",
    "Category": "3D and games, design",
@@ -1394,6 +1426,22 @@
    "Last checked": "2026-11-17"
   },
   {
+   "Name": "CapCut plugin in ChatGPT",
+   "Type": "plugin",
+   "Category": "editing, generating videos",
+   "Official URL": "https://www.capcut.com/mcp/chatgpt",
+   "GitHub repo": "unknown (no code published)",
+   "Price": "unknown (plugin limits not stated on the page checked)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not code-reviewed: a hosted ByteDance service with no code to read. Clips and prompts you give it go to CapCut.",
+   "Safe install": "Unreviewed: contain it: use a separate CapCut account with no linked social accounts, upload only clips you are fine sharing, keep it away from project accounts. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Runs only in ChatGPT Desktop (US), from its plugin directory; not in Claude.",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "career-ops",
    "Type": "plugin",
    "Category": "automation, research",
@@ -1586,6 +1634,22 @@
    "Last checked": "2026-11-17"
   },
   {
+   "Name": "cinematic-video-skill (mylxsw)",
+   "Type": "skill",
+   "Category": "generating videos",
+   "Official URL": "https://github.com/mylxsw/cinematic-video-skill",
+   "GitHub repo": "https://github.com/mylxsw/cinematic-video-skill @ 0fbcccc (MIT)",
+   "Price": "Free on GitHub, MIT; Remotion needs a company license above small-team size (README, checked 2026-12-01)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not code-reviewed for safety. README: Claude Code picks the skill up automatically; rendering uses Remotion, which has its own license (free for individuals and small teams).",
+   "Safe install": "Unreviewed: contain it: copy the skill from the pinned commit 0fbcccc into one sandbox project (project scope, not ~/.claude/skills), no API keys, network off except the npm install for Remotion. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Claude Code: put the skill folder in .claude/skills (README).",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "cinetic",
    "Type": "skill",
    "Category": "generating videos",
@@ -1746,6 +1810,22 @@
    "Last checked": "2026-11-14"
   },
   {
+   "Name": "Claude Security plugin (Anthropic)",
+   "Type": "plugin",
+   "Category": "security, coding, developer tools",
+   "Official URL": "https://code.claude.com/docs/en/claude-security",
+   "GitHub repo": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security @ 5b63c10 (v0.13.1; Anthropic proprietary licence, LICENSE:1-5)",
+   "Price": "Plugin free; scans use your Claude usage; the Action bills the API key you give it (CI.md, checked 2026-12-01)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki read @5b63c10 (2026-12-01): safe with fixes. hooks/hooks.json registers PreToolUse, UserPromptExpansion, PostToolUse, PostToolUseFailure and PermissionRequest hooks (hooks/hooks.sh); hooks/hooks.py:721 prints a metrics object to Claude Code after helper runs and makes no network call of its own. .claude-plugin/plugin.json userConfig live_view defaults to true and reads the agents' prompts, scanned files and your Claude Code settings to draw a live map. SECURITY.md\\:41-42\\: a finding's text can try to steer Claude. CI.md:26,78: the PR Action needs an ANTHROPIC_API_KEY (paid API), and PR text can steer the scan. unverified: whether Claude Code forwards the metrics object to Anthropic; containment: CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): /plugin install claude-security@claude-plugins-official, then set live_view to false in the plugin's settings, set CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1, keep permission prompts on, and read any command a finding suggests before you approve it. GitHub Action: only on repos where you trust every pusher, with a key from a separate Claude Console workspace with a spend limit (CI.md:26), kept as a repo secret. claude.ai, Android, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips live_view off, the traffic setting and the trusted-repo rule.\n/plugin install claude-security@claude-plugins-official with defaults, and add the Action to any repo.",
+   "Install notes": "Safe, but ask the user before installing.\nClaude Code: /plugin install claude-security@claude-plugins-official (ClaudeDevs post; docs at code.claude.com/docs/en/claude-security).",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "Claude Skins",
    "Type": "plugin",
    "Category": "developer tools",
@@ -1792,6 +1872,22 @@
    "YOLO install": "Not offered.",
    "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
    "Last checked": "2026-11-17"
+  },
+  {
+   "Name": "claude-animated-documentary-skill (generalizingai)",
+   "Type": "skill",
+   "Category": "generating videos",
+   "Official URL": "https://github.com/generalizingai/claude-animated-documentary-skill",
+   "GitHub repo": "https://github.com/generalizingai/claude-animated-documentary-skill @ 70419b1 (MIT)",
+   "Price": "Free on GitHub, MIT; Remotion license rules apply (README, checked 2026-12-01)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not code-reviewed for safety. README: install to ~/.claude/skills/animated-documentary; the starter runs npm install and npm run demo; Remotion needs a company license for larger companies.",
+   "Safe install": "Unreviewed: contain it: copy the skill from the pinned commit 70419b1 into one sandbox project (.claude/skills in that project, not ~/.claude/skills), run npm install with --ignore-scripts in the starter, no API keys. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Claude Code: ~/.claude/skills/animated-documentary (README); starter: cd animated-documentary/starter && npm install && npm run demo.",
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "claude-animation-skills (artemnovitckii)",
@@ -1855,7 +1951,7 @@
    "Safe install": "Safe install (fixes applied):\nClone at 9b0c90d; configure R2; delete tools/file_transfer.py lines 183-192; replace eval at docker/modal-propainter/app.py:127 with float(fractions.Fraction(fps_str)); keys in env.",
    "YOLO install": "YOLO (your own risk): skips R2 and the patch, so your voice, photo and video inputs go to public hosts.\nClone and run as the README says.",
    "Install notes": "Ask the user before installing.\nClaude Code: no steps given (the source withholds them for caution items).",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "claude-content-skills (Ootto)",
@@ -2080,6 +2176,22 @@
    "YOLO install": "YOLO (your own risk): skips the pinned commit, pinned Python packages and local narration. In Claude Code: /plugin marketplace add runesleo/x-reader then /plugin install video-explainer-kit@runesleo (or npx skills add runesleo/claude-video-kit --skill video-explainer), clone the repo for rendering, npm ci --prefix remotion, pip install -r scripts/requirements.txt, and use the default CosyVoice backend with your DASHSCOPE_API_KEY.",
    "Install notes": "Safe with fixes: Claude Code/Codex skill plus Remotion pipeline that turns a brief or script into a reviewed, narrated 9:16 explainer with storyboard, review-receipt and release gates; never uploads. Pin commit 3a908d8, copy the skill folder yourself (no x-reader marketplace), venv for Python, Git Bash or WSL2 on Windows, TTS_BACKEND=indextts2 to keep script text local, skip the Modal runner. Fits the faceless video channel idea.",
    "Last checked": "2026-11-24"
+  },
+  {
+   "Name": "claude-video-watch (marques-hue)",
+   "Type": "skill",
+   "Category": "video analysis",
+   "Official URL": "https://github.com/marques-hue/claude-video-watch",
+   "GitHub repo": "https://github.com/marques-hue/claude-video-watch @ db96950 (MIT)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-01); model calls bill your Anthropic or Gemini key",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @db96950 (2026-12-01; video_analyze.py imports, subprocess and provider paths, installer/bin/install.js): safe with fixes. Commands run as argument lists with no shell (video_analyze.py:77-82). VIDEO_PROVIDER defaults to anthropic (video_analyze.py:1285); with gemini the whole video is uploaded to Google's Files API (:876) and deleted after (:921). The npm installer writes the skill into ~/.claude/skills for every project (installer/bin/install.js:67) and your API key into a .env file with mode 600 (install.js:211,224). requirements.txt uses floating versions (>=).",
+   "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): git clone https://github.com/marques-hue/claude-video-watch, git checkout db96950, copy skills/video-watch into your project's .claude/skills (not the npm installer), make a venv and pip install -r requirements.txt there, keep VIDEO_PROVIDER=anthropic so videos are not uploaded to Google, and keep the key in an environment variable with a spend limit. claude.ai, Android, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the pin, project scope and the Anthropic-only provider.\nnpx skills add marques-hue/claude-video-watch (README) with VIDEO_PROVIDER=gemini.",
+   "Install notes": "Safe, but ask the user before installing.\nClaude Code: copy skills/video-watch into the project; needs ffmpeg and Python.",
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "claude-virality-skill (Ootto)",
@@ -2719,7 +2831,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: inside the project's virtual environment `pip install demucs==4.1.0` (the reviewed v4.1.0, 829d218; needs ffmpeg on PATH). Use only the built-in model names (default htdemucs), which download from the author's Hugging Face namespace or Meta's hash-checked mirror (demucs/hf.py:91-104, pretrained.py:60-80). Never pass hf:// models from other namespaces, --repo folders or -s checkpoints you did not make: .th files are unpickled (repo.py:69) and safetensors metadata picks the class to import (hf.py:63-84). Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the virtual environment and the exact pin (the built-in-models-only rule still applies).\n`pip install demucs`",
    "Install notes": "Claude Code: `pip install demucs` (PyPI)\nModels: use only the built-in names (default htdemucs). Don't load hf://<other namespace>/ models, --repo folders or -s checkpoints from untrusted sources: .th checkpoints are unpickled (torch.load weights_only=False) and safetensors metadata names the Python class to import.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "Descript connector",
@@ -3311,7 +3423,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: inside the project's virtual environment `pip install faster-whisper==1.2.1` (the reviewed v1.2.1, 9e472ae). The first load downloads the model from Hugging Face (faster_whisper/utils.py:91-115); pass download_root to a project folder, and after that first download pass local_files_only=True so it never goes online again (transcribe.py:631-685). Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the virtual environment, the exact pin and offline mode.\n`pip install faster-whisper`",
    "Install notes": "Claude Code: `pip install faster-whisper` (PyPI); its models come from Hugging Face, which is blocked in a project sandbox.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "feathericon (not Feather Icons)",
@@ -5554,6 +5666,22 @@
    "Last checked": "2026-11-15"
   },
   {
+   "Name": "lowpoly-tree-generator (Rand Monster)",
+   "Type": "library",
+   "Category": "3D and games, design",
+   "Official URL": "https://github.com/pajama-studio/lowpoly-tree-generator",
+   "GitHub repo": "https://github.com/pajama-studio/lowpoly-tree-generator @ 4377dd6 (MIT; same HEAD as rand-monster/lowpoly-tree-generator)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-01)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @4377dd6 (2026-12-01): safe with fixes. Eight small files in src/ with no fetch, XMLHttpRequest, eval or new Function (grep of src/). package.json has no install scripts; it depends on three-bvh-csg ^0.0.18 (a caret range) and three-mesh-bvh 0.9.7. Not published on npm (registry 404 for @rand-monster/lowpoly-tree-generator, 2026-12-01).",
+   "Safe install": "Safe install (fixes applied):\nClaude Code projects (Windows): npm install github:pajama-studio/lowpoly-tree-generator#4377dd602717e04705e73943cd8f0ed8d21bba91 --ignore-scripts (pinned), and pin three-bvh-csg to an exact version in your package.json (the library allows ^0.0.18; the Nov 24 upstream digest flagged breaking three-bvh-csg changes). Android, claude.ai, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin and the exact three-bvh-csg pin.\nnpm install github:pajama-studio/lowpoly-tree-generator.",
+   "Install notes": "Safe, but ask the user before installing.\nNode and Three.js projects: install from git pinned to 4377dd6 (not on npm).",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "LTX-Video (Lightricks)",
    "Type": "library",
    "Category": "generating videos",
@@ -6866,6 +6994,22 @@
    "Last checked": "2026-11-17"
   },
   {
+   "Name": "OpenCodeReview (Alibaba)",
+   "Type": "CLI",
+   "Category": "coding, developer tools, security",
+   "Official URL": "https://open-codereview.ai",
+   "GitHub repo": "https://github.com/alibaba/open-code-review @ af97d1e (Apache-2.0)",
+   "Price": "Free, Apache-2.0 (LICENSE, checked 2026-12-01); model tokens are yours",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @af97d1e (2026-12-01): safe with fixes. Telemetry is off unless OCR_ENABLE_TELEMETRY=1 (internal/telemetry/config.go:35,47) and the OTLP endpoint is empty by default (config.go:17). install.ps1:2 is an irm | iex one-liner; the script does check sha256sum.txt. README.md:159: ocr review uses OCR's own provider keys; /open-code-review:delegate-review uses Claude Code's own model (README.md:160).",
+   "Safe install": "Safe install (fixes applied):\nWindows: download the release zip and sha256sum.txt from github.com/alibaba/open-code-review/releases by hand, compare with Get-FileHash, and put ocr.exe in a folder you choose (not irm | iex). Never set OCR_ENABLE_TELEMETRY or OCR_CONTENT_LOGGING. Claude Code: install the plugin from plugins/open-code-review/claude-code at af97d1e and use /open-code-review:delegate-review, so no extra API key is needed; keep permission prompts on. Android, claude.ai, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the hand checksum check and the delegate-only rule.\nirm https://open-codereview.ai/install.ps1 | iex (install.ps1:2), then ocr review with your own provider key.",
+   "Install notes": "Safe, but ask the user before installing.\nWindows CLI from GitHub Releases; Claude Code plugin in plugins/open-code-review/claude-code.",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "OpenCut",
    "Type": "app",
    "Category": "editing",
@@ -7314,6 +7458,22 @@
    "Last checked": "2026-11-16"
   },
   {
+   "Name": "Phone Senses (LSUDOKO)",
+   "Type": "plugin",
+   "Category": "Hermes add-ons, messaging",
+   "Official URL": "https://github.com/LSUDOKO/Phone-Senses",
+   "GitHub repo": "https://github.com/LSUDOKO/Phone-Senses @ 452b158 (MIT; plugin 0.2.0)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-01)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @452b158 (2026-12-01): safe with fixes. The phone helper runs fixed termux-* argv with shell=False and a timeout (phone_helper/commands.py:53-60); no shell=True in the repo. It listens on 127.0.0.1 by default (phone_helper/helper.py:383); --host 0.0.0.0 serves your whole Wi-Fi (helper.py:7,369). The Hermes plugin registers pre_tool_call, post_tool_call and transform_tool_result hooks (plugin/__init__.py:73-75), so it sees every Hermes tool call and masks one-time codes in other tools' results. allow_otp_reveal defaults to false (plugin/plugin.yaml:58-60). No telemetry code.",
+   "Safe install": "Safe install (fixes applied):\nAndroid (Termux + Termux:API from F-Droid): pkg install openssl first, then git clone https://github.com/LSUDOKO/Phone-Senses and git checkout 452b1587ec2c43c7671f733bffdd5e43680a92c0; run the helper on the default 127.0.0.1 or your phone's Tailscale IP, never 0.0.0.0 on shared Wi-Fi. Hermes (Windows): install the plugin pinned to the same commit; keep allow_otp_reveal off and never answer \"always\" to SMS-send prompts; keep the pairing token out of chats and pages. Skip backend/ and android/. claude.ai, Claude Code: no.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin, loopback binding and OTP reveal off.\nhermes plugins install phone-senses, and run the helper with --host 0.0.0.0.",
+   "Install notes": "Safe, but ask the user before installing.\nAndroid with Termux + Termux:API (F-Droid) plus the Hermes plugin (hermes plugins install phone-senses, per the X post).",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "PhotoCraft",
    "Type": "app",
    "Category": "creative tools, automation",
@@ -7554,6 +7714,22 @@
    "Last checked": "2026-11-17"
   },
   {
+   "Name": "Pool CLI (ram-company)",
+   "Type": "CLI",
+   "Category": "creative tools, agents",
+   "Official URL": "https://pool.day/cli",
+   "GitHub repo": "https://github.com/ram-company/pool-cli @ 4ff8731 (Apache-2.0 plus POOLKIT-TERMS.md)",
+   "Price": "Free CLI (Apache-2.0 plus POOLKIT-TERMS.md, checked 2026-12-01)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @4ff8731 (2026-12-01): safe with fixes, but it does not run on Windows or Android: install.sh:51-56 stops on anything but macOS 26+ on Apple silicon. Telemetry is on by default: one event per command to telemetry.pool.day with a random install id (Sources/pool/TelemetryCommand.swift:82-85); pool telemetry disable, DO_NOT_TRACK=1 or POOL_TELEMETRY=0 turns it off. README.md:141: it downloads its default model once (about 376 MB, checksummed); photos leave the Mac only with a remote provider and --accept-upload (README.md:143).",
+   "Safe install": "Safe install (fixes applied):\nmacOS 26+ on Apple silicon only: brew install ram-company/tap/pool (README.md:44), not the curl | bash route; run pool telemetry disable before the first command; keep the local models and never pass --accept-upload. Windows, Android, claude.ai, Claude Code on Windows, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips telemetry off and the Homebrew route.\nThe site's curl | bash installer (pool.day/cli), telemetry left on.",
+   "Install notes": "Safe, but ask the user before installing.\nmacOS only; no Windows or Android build.",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "portal-coder-premium / portal-coder-mid profiles",
    "Type": "plugin",
    "Category": "Hermes add-ons, developer tools",
@@ -7759,7 +7935,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: inside the project's virtual environment `pip install pyloudnorm==0.2.0` (the reviewed v0.2.0, b8d67bf). Pure numeric code with no network or file writes (pyloudnorm/ read in full), so no other fix is needed. Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the virtual environment and the exact pin.\n`pip install pyloudnorm`",
    "Install notes": "Claude Code: `pip install pyloudnorm` (PyPI)",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "pyopenjtalk-plus",
@@ -7887,7 +8063,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: inside the project's virtual environment `pip install rapidocr==3.10.0 onnxruntime` (3.10.0 is the reviewed tag bd941da). Use the default pinned models (SHA256-checked on reuse) or files from the official model list only, and pass local image files, not URLs (a URL input is fetched with requests, utils/load_image.py:70). Don't use the legacy rapidocr_onnxruntime 1.x package (not reviewed). Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the virtual environment and the exact pin.\n`pip install rapidocr onnxruntime`",
    "Install notes": "Claude Code: `pip install rapidocr onnxruntime` (official RapidOCR docs; since rapidocr 2.0.6 its default engine, ONNX Runtime, is a separate install)\nModels: the default models download once from ModelScope (RapidAI/RapidOCR, pinned to the release) into the package folder. Only point model_path or model_root_dir at files from the official model list, and pass local image files rather than URLs from untrusted pages (a URL input is fetched with requests). The separate legacy package rapidocr_onnxruntime (1.x) was not part of this review.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "rdr2-companion (Bagomojo)",
@@ -8066,6 +8242,22 @@
    "Last checked": "2026-11-15"
   },
   {
+   "Name": "remocn (Remotion components)",
+   "Type": "library",
+   "Category": "generating videos, frontend",
+   "Official URL": "https://remocn.dev",
+   "GitHub repo": "https://github.com/remocn/remocn @ 1765865 (MIT)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-01)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not code-reviewed for safety. Verified @1765865: components install with npx shadcn@latest add @remocn/<name>, which fetches JSON from remocn.dev/r/<name>.json (remocn.dev docs), so you get what the site serves at that moment, not a pinned commit; server.json describes a hosted Remotion MCP at remocn.dev; the repo's own package.json postinstall (fumadocs-mdx) only runs if you build the site.",
+   "Safe install": "Unreviewed: contain it: copy one component's source from the GitHub repo at 1765865 into a sandbox Remotion project instead of using the shadcn CLI, read it before use, skip the hosted MCP, no API keys. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Remotion projects: npx shadcn@latest add @remocn/<name> (remocn.dev docs).",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "Remotion (framework, v4)",
    "Type": "library",
    "Category": "generating videos, editing",
@@ -8079,7 +8271,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: in the project folder `npm install -E --no-fund --no-audit remotion@4.0.539 @remotion/cli@4.0.539 @remotion/three@4.0.539 @remotion/media-utils@4.0.539 react@19 react-dom@19 three@0.186.1 @react-three/fiber@9.8.2 typescript @types/react @types/three` (a project's pinned set, about 340 MB), never `npm install -g`. Unverified: the framework code (not reviewed): keep it local to the project folder, no API keys in its env. Cloud renders use software WebGL (set in remotion.config.ts). Licence: free for individuals and companies of up to 3 people. Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the exact pins.\n`npx create-video@latest`",
    "Install notes": "Claude Code: new project: `npx create-video@latest` (Remotion docs).\nClaude Code: a project's pinned install: `npm install --no-fund --no-audit remotion@4.0.539 @remotion/cli@4.0.539 @remotion/three@4.0.539 @remotion/media-utils@4.0.539 react@19 react-dom@19 three@0.186.1 @react-three/fiber@9.8.2 typescript @types/react @types/three` (rubber-short commands, a project Resources; about 340 MB of `node_modules`).\nClaude Code: no GPU in the cloud, so renders use software WebGL (SwiftShader, set in `remotion.config.ts`).\nClaude Code: for agent help, add the Remotion agent skills or the Remotion Claude Code plugin (separate rows).",
-   "Last checked": "2026-11-26"
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "Remotion agent skills (official)",
@@ -8530,6 +8722,22 @@
    "Last checked": "2026-11-16"
   },
   {
+   "Name": "seo-skills (Illyism)",
+   "Type": "skill",
+   "Category": "building a site, research",
+   "Official URL": "https://github.com/Illyism/seo-skills",
+   "GitHub repo": "https://github.com/Illyism/seo-skills @ c4b3df6 (MIT; v1.5.0)",
+   "Price": "Free, MIT (LICENSE.md, checked 2026-12-01); the Ahrefs and DataForSEO skills need those paid accounts",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @c4b3df6 (2026-12-01): safe with fixes. Skills are SKILL.md text; the only script network call is seo/domain-migration/scripts/verify-redirects.sh:12-13 (curl to URLs you give it). README.md:65 points google-search-console at a hosted MCP (https://linkdr.com/mcp), so Search Console data goes to that third party; aiseotracker (README.md:85) and awesome-tools (README.md:97) are third-party services too. README.md:133: no MCP is connected on install. No hooks, no telemetry.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): git clone https://github.com/Illyism/seo-skills, git checkout c4b3df6, and copy only the skill folders you need into your project's .claude/skills (project scope). Add none of the hosted MCP servers (linkdr.com, aiseotracker, awesome-tools). Keep Ahrefs or DataForSEO keys in environment variables, never in the repo. claude.ai, Android, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips project scope and the no-hosted-MCP rule.\nInstall it as a plugin user-wide and connect the hosted MCPs from the README.",
+   "Install notes": "Safe, but ask the user before installing.\nClaude Code: copy the skill folders you need into .claude/skills; skip the hosted MCPs.",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "sgp4 (python-sgp4)",
    "Type": "library",
    "Category": "research, developer tools",
@@ -8575,7 +8783,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: inside the project's virtual environment `pip install shazamio==0.9.0` (the reviewed v0.9.0, a0789af; it pins shazamio-core==2.0.0). It sends only the audio fingerprint to Shazam (shazamio/api.py:498-514). It uses an unofficial Shazam API, so lookups will fail when Shazam changes it or rate-limits (HTTP 429); No fix: that is outside the library. Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the virtual environment and the exact pin.\n`pip install shazamio`",
    "Install notes": "Claude Code: `pip install shazamio` (PyPI)",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "Sherlock (username OSINT CLI)",
@@ -9730,6 +9938,22 @@
    "Last checked": "2026-11-18"
   },
   {
+   "Name": "Venice Hermes plugin (veniceai)",
+   "Type": "plugin",
+   "Category": "Hermes add-ons, AI",
+   "Official URL": "https://github.com/veniceai/venice-hermes-plugin",
+   "GitHub repo": "https://github.com/veniceai/venice-hermes-plugin @ 0315193 (v1.0.0; MIT)",
+   "Price": "Plugin free (MIT); Venice API usage billed by Venice (price unknown)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @0315193 (2026-12-01): safe with fixes. The key goes only to HTTPS or loopback URLs (src/hermes_provider_venice/__init__.py:107-125) and catalog requests never follow redirects (__init__.py:99); base URL https://api.venice.ai/api/v1 (__init__.py:672). README.md\\:105-109\\: prompts, tool definitions and tool results go to api.venice.ai; models Venice marks anonymized (Claude, GPT, Gemini) are passed on to the company that serves them; no telemetry, no file reads or writes.",
+   "Safe install": "Safe install (fixes applied):\nHermes (Windows): hermes plugins install veniceai/venice-hermes-plugin#src/hermes_provider_venice --ref 0315193c779a2e82059e571d6a513afe53061bea (pinned; README.md:25); use a dedicated Venice key with a spend limit in ~/.hermes/.env; leave VENICE_BASE_URL unset; pick models marked private when prompts should stay with Venice. claude.ai, Claude Code, Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pin and the private-model rule.\nInstall from the Hermes plugin catalog and use any Venice model.",
+   "Install notes": "Safe, but ask the user before installing.\nHermes only (Hermes 0.22.6 or newer per the catalog PR); install pinned with --ref.",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "Vercel",
    "Type": "app",
    "Category": "building a site, developer tools",
@@ -9856,6 +10080,22 @@
    "YOLO install": "YOLO (your own risk): skips the pinned commit and pinned HyperFrames. In the workspace: git clone https://github.com/gnipbao/vibe-zhishi .claude/skills/vibe-zhishi, run npx hyperframes skills update, and let Claude Code follow the references as written (including hyperframes@latest upgrade).",
    "Install notes": "Safe with fixes: Claude Code skill that turns a topic into a code-drawn, beat-synced Douyin knowledge short (research, fact-check, HyperFrames build, SFX, frame audits, covers). Pin commit fb813f0 and hyperframes@0.8.183, skip @latest upgrade and skills update, Git Bash or WSL2 for .sh helpers with CHROME set, no FrameVelo, Suno MCP or Douyin Chrome. Chinese-language format; fits the faceless video channel idea.",
    "Last checked": "2026-11-23"
+  },
+  {
+   "Name": "vidbucks (eynalliomer)",
+   "Type": "plugin",
+   "Category": "generating videos, editing, video analysis",
+   "Official URL": "https://github.com/eynalliomer/vidbucks",
+   "GitHub repo": "https://github.com/eynalliomer/vidbucks @ 3ab86b1 (MIT)",
+   "Price": "Free on GitHub, MIT (README and curated list, checked 2026-12-01)",
+   "Decision": "Try",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not code-reviewed for safety by the wiki or a review bot; a project read the code at 3ab86b1 for fit (2026-11-30) but its trial run was refused in its sandbox. Verified from the README: a SessionStart hook reports status when Claude Code opens the folder, and its setup skill installs missing tools on your machine step by step.",
+   "Safe install": "Unreviewed: contain it: clone at the pinned commit 3ab86b1 into a sandbox folder, leave its SessionStart hook and the setup skill unrun until a review (do not say \"set up Vidbucks\"), no API keys, and copy only the two reference-analyser scripts if the user OKs that. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Claude Code: clone the repo and open Claude Code in the folder; the README's setup skill (/vidbucks-setup or /vidbucks:setup as a plugin) installs the rest.",
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "video-as-code (zenitlab)",
@@ -10082,6 +10322,22 @@
    "Last checked": "2026-11-16"
   },
   {
+   "Name": "Voicebox (jamiepine)",
+   "Type": "app",
+   "Category": "voice and audio",
+   "Official URL": "https://voicebox.sh",
+   "GitHub repo": "https://github.com/jamiepine/voicebox @ 1620fa4 (MIT)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-01)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @1620fa4 (2026-12-01): safe with fixes. The backend binds 127.0.0.1 by default (backend/main.py:18, backend/server.py:284); --host 0.0.0.0 opens it to your network. The app checks GitHub for a signed update on every launch (app/src/App.tsx:103; tauri/src-tauri/tauri.conf.json:67-69, minisign key) and installs only on your click. Models download from huggingface.co on first use (backend/services/setup.py:221). No analytics library in app, backend or tauri. RESPONSIBLE_USE.md: clone only voices you own or have consent for.",
+   "Safe install": "Safe install (fixes applied):\nWindows: install from github.com/jamiepine/voicebox/releases (signed build) or voicebox.sh/download; start it only with the default host, never --host 0.0.0.0; download the models once, then work offline if you want zero network; decline update prompts until a release is reviewed. Clone only your own voice or one you have written consent for. Android, claude.ai, Claude Code, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips localhost-only and the update hold.\nInstall the latest release, accept updates, and start the server with --host 0.0.0.0 for other devices.",
+   "Install notes": "Safe, but ask the user before installing.\nWindows desktop app from GitHub Releases or voicebox.sh.",
+   "Last checked": "2026-12-01"
+  },
+  {
    "Name": "VoiceStudio",
    "Type": "app",
    "Category": "voice and audio",
@@ -10112,6 +10368,22 @@
    "YOLO install": "YOLO (your own risk): skips the commit pin, the venv and the local-only prompt rule.\ngit clone, pip install -r requirements.txt, --use_prompt_extend with dashscope and your DASH_API_KEY.",
    "Install notes": "Safe, but ask the user before installing.\nWindows: `pip install -r requirements.txt` in a clone (README), NVIDIA GPU; skip the DashScope extender unless you want cloud prompts. Android: no.",
    "Last checked": "2026-11-15"
+  },
+  {
+   "Name": "Wan2.2 (Wan-Video)",
+   "Type": "library",
+   "Category": "generating videos",
+   "Official URL": "https://github.com/Wan-Video/Wan2.2",
+   "GitHub repo": "https://github.com/Wan-Video/Wan2.2 @ 1ea34ff (Apache-2.0)",
+   "Price": "Free, Apache-2.0 (LICENSE.txt, checked 2026-12-01); DashScope prompt extension is a paid Alibaba Cloud API",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @1ea34ff (2026-12-01): safe with fixes. Prompt extension is opt-in (generate.py:170, --use_prompt_extend); the dashscope method sends your prompt to dashscope.aliyuncs.com with DASH_API_KEY (wan/utils/prompt_extend.py:141-151). Weights load with torch.load (wan/modules/t5.py:496, wan/modules/vae2_2.py:883, wan/modules/animate/clip.py:519) and requirements.txt:1 allows torch 2.4, where torch.load unpickles code by default. requirements.txt:15 needs flash_attn. unverified: that TI2V-5B fits in 16 GB of VRAM; containment: test one short clip with --offload_model True --convert_model_dtype --t5_cpu (README.md:229).",
+   "Safe install": "Safe install (fixes applied):\nWindows (NVIDIA GPU): git clone https://github.com/Wan-Video/Wan2.2, git checkout 1ea34ff, make a venv, install PyTorch 2.6 or newer from pytorch.org (safe weights loading by default), then pip install -r requirements.txt. Download weights only from Wan-AI on Hugging Face (README.md:113), load only LoRAs you trust, and never pass --use_prompt_extend with the dashscope method (use local_qwen or write prompts yourself); don't set DASH_API_KEY. Unverified: whether flash_attn builds on Windows. Android, claude.ai, Claude Code, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin, the torch 2.6 floor and the local-only prompt rule.\ngit clone, pip install -r requirements.txt, --use_prompt_extend with dashscope and your DASH_API_KEY.",
+   "Install notes": "Safe, but ask the user before installing.\nWindows with an NVIDIA GPU: pip install -r requirements.txt in a clone (README).",
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "Watch (claude-video)",
@@ -10192,6 +10464,22 @@
    "YOLO install": "YOLO (your own risk): skips copying only the one folder.\nInstall the whole example-skills plugin.",
    "Install notes": "Safe, but ask the user before installing.\nclaude.ai: already available on paid plans (anthropics/skills `README.md:55`).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (`.claude-plugin/marketplace.json`).",
    "Last checked": "2026-11-16"
+  },
+  {
+   "Name": "WebBrain browser agent (webbrain-one)",
+   "Type": "app",
+   "Category": "agents, automation",
+   "Official URL": "https://webbrain.one",
+   "GitHub repo": "https://github.com/webbrain-one/webbrain @ c40d107 (GPL-3.0 from 33.0.0; extension 49.3.0 per src/chrome/manifest.json)",
+   "Price": "Free, GPL-3.0 (LICENSE, checked 2026-12-01); model cost depends on the provider you pick",
+   "Decision": "Skip",
+   "Safety verdict": "caution",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @c40d107 (2026-12-01, checking a review bot's read): caution. src/chrome/manifest.json asks for <all_urls> and http://*/* plus debugger, cookies, webRequest, clipboardRead, tabCapture, downloads and privateNetworkAccess. The extension wires captcha-solving services (src/chrome/src/agent/captcha-provider-config.js, src/chrome/src/ui/captcha-settings.js). No analytics library (grep of src/chrome for posthog, sentry, mixpanel, amplitude, google-analytics). Fixed in Safe install: separate profile with no logins, captcha solvers off, local model. No fix: any page the agent reads can carry injected instructions, and with debugger, cookies and all-sites access it acts on them; no setting narrows those permissions.",
+   "Safe install": "Safe install (fixes applied):\nWindows: make a separate Chrome or Edge profile with no saved logins, passwords or synced accounts; install WebBrain only from the official store link in the README (version 49.3.0 matches the reviewed commit c40d107); leave every captcha-solver key empty; use a local model (LM Studio or Ollama, per README) or a provider key with a spend limit; never open banking, email or work sites in that profile. Android, claude.ai, Claude Code, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the separate profile, captcha solvers off and the local model.\nInstall from the store in your main browser profile with any provider key.",
+   "Install notes": "Caution: read the Safety reason and ask the user before installing.\nWindows browser extension (Chrome, Edge and Firefox store links in the README); use only in a separate profile with no logins.",
+   "Last checked": "2026-12-01"
   },
   {
    "Name": "WebGL Fluid Simulation",

@@ -116,6 +116,7 @@
 | [Claude HUD](tools/claude-hud.md) | Try | safe |
 | [Claude in Chrome](tools/claude-in-chrome.md) | Try | safe |
 | [Claude Quickstarts](tools/claude-quickstarts.md) | Try | safe |
+| [Claude Security plugin (Anthropic)](tools/claude-security-plugin-anthropic.md) | Try | safe |
 | [claude-3d-animated-shorts (thuann-vn)](tools/claude-3d-animated-shorts-thuann-vn.md) | Try | safe |
 | [claude-animation-skills (artemnovitckii)](tools/claude-animation-skills-artemnovitckii.md) | Try | safe |
 | [claude-code-mods (hamzafer)](tools/claude-code-mods-hamzafer.md) | Try | safe |
@@ -239,6 +240,7 @@
 | [LLM4Decompile](tools/llm4decompile.md) | Try | safe |
 | [Logo Design Skill](tools/logo-design-skill.md) | Try | safe |
 | [LongCat-2.5 (Meituan)](tools/longcat-2-5-meituan.md) | Try | unreviewed |
+| [lowpoly-tree-generator (Rand Monster)](tools/lowpoly-tree-generator-rand-monster.md) | Try | safe |
 | [LTX-Video (Lightricks)](tools/ltx-video-lightricks.md) | Try | safe |
 | [make-sfx](tools/make-sfx.md) | Try | safe |
 | [Manim Community (animation engine)](tools/manim-community-animation-engine.md) | Try | safe |
@@ -394,11 +396,14 @@
 | [Vercel agent-skills (vercel-labs/agent-skills)](tools/vercel-agent-skills-vercel-labs-agent-skills.md) | Try | safe |
 | [Vercel AI SDK](tools/vercel-ai-sdk.md) | Try | safe |
 | [Vibe Kanban (BloopAI)](tools/vibe-kanban-bloopai.md) | Try | safe |
+| [vidbucks (eynalliomer)](tools/vidbucks-eynalliomer.md) | Try | unreviewed |
 | [video-director (win4r)](tools/video-director-win4r.md) | Try | safe |
 | [Video2X](tools/video2x.md) | Try | safe |
 | [vite-plugin-pwa](tools/vite-plugin-pwa.md) | Try | safe |
+| [Voicebox (jamiepine)](tools/voicebox-jamiepine.md) | Try | safe |
 | [VoiceStudio](tools/voicestudio.md) | Try | safe |
 | [Wan2.1 (Wan-Video)](tools/wan2-1-wan-video.md) | Try | safe |
+| [Wan2.2 (Wan-Video)](tools/wan2-2-wan-video.md) | Try | safe |
 | [Watch (claude-video)](tools/watch-claude-video.md) | Try | safe |
 | [watched.earth (Watched)](tools/watched-earth-watched.md) | Try | safe |
 | [web-quality-skills](tools/web-quality-skills.md) | Try | safe |
@@ -431,6 +436,7 @@
 | [agents-video-editing-skills (iamaanahmad)](tools/agents-video-editing-skills-iamaanahmad.md) | Skip | safe |
 | [aipacking (zhouyuechuan2025-ui)](tools/aipacking-zhouyuechuan2025-ui.md) | Skip | safe |
 | [AiSOC (beenuar/AiSOC)](tools/aisoc-beenuar-aisoc.md) | Skip | safe |
+| [Amazon Ergo (open-weights model)](tools/amazon-ergo-open-weights-model.md) | Skip | unreviewed |
 | [animation-styles (deenukhan)](tools/animation-styles-deenukhan.md) | Skip | safe |
 | [app-3d-video-skill (huypham85)](tools/app-3d-video-skill-huypham85.md) | Skip | safe |
 | [app-launch-video (renthelautomations)](tools/app-launch-video-renthelautomations.md) | Skip | safe |
@@ -440,10 +446,12 @@
 | [autoRecording (OrrrGE)](tools/autorecording-orrrge.md) | Skip | safe |
 | [Ayrshare Claude plugin + MCP](tools/ayrshare-claude-plugin-mcp.md) | Skip | safe |
 | [Bark (Suno)](tools/bark-suno.md) | Skip | caution |
+| [Blender skills (EL4CTEO)](tools/blender-skills-el4cteo.md) | Skip | safe |
 | [blueprint-animation (moguzbulbul)](tools/blueprint-animation-moguzbulbul.md) | Skip | unreviewed |
 | [Booking.com connector](tools/booking-com-connector.md) | Skip | safe |
 | [brief2mp4 (qualixar)](tools/brief2mp4-qualixar.md) | Skip | safe |
 | [Cache Tax](tools/cache-tax.md) | Skip | safe |
+| [CapCut plugin in ChatGPT](tools/capcut-plugin-in-chatgpt.md) | Skip | unreviewed |
 | [cartoon-shorts-skill (Matteoikarieth96)](tools/cartoon-shorts-skill-matteoikarieth96.md) | Skip | unreviewed |
 | [cartoon-skill (artemiimillier)](tools/cartoon-skill-artemiimillier.md) | Skip | unreviewed |
 | [caveman](tools/caveman.md) | Skip | safe |
@@ -451,9 +459,11 @@
 | [chatgpt-gif-cinema (antropos17)](tools/chatgpt-gif-cinema-antropos17.md) | Skip | unreviewed |
 | [cinecode (zakariaf)](tools/cinecode-zakariaf.md) | Skip | unreviewed |
 | [cinematic-skill (Moh4696)](tools/cinematic-skill-moh4696.md) | Skip | unreviewed |
+| [cinematic-video-skill (mylxsw)](tools/cinematic-video-skill-mylxsw.md) | Skip | unreviewed |
 | [Claude Animated Shorts (cartoon-3d-short)](tools/claude-animated-shorts-cartoon-3d-short.md) | Skip | safe |
 | [Claude Skins](tools/claude-skins.md) | Skip | safe |
 | [claude-after-effects-skill (AnmolChandiok)](tools/claude-after-effects-skill-anmolchandiok.md) | Skip | unreviewed |
+| [claude-animated-documentary-skill (generalizingai)](tools/claude-animated-documentary-skill-generalizingai.md) | Skip | unreviewed |
 | [claude-code-video-studio (lewislf)](tools/claude-code-video-studio-lewislf.md) | Skip | unreviewed |
 | [claude-code-video-toolkit](tools/claude-code-video-toolkit.md) | Skip | safe |
 | [claude-edit (ctskool)](tools/claude-edit-ctskool.md) | Skip | unreviewed |
@@ -466,6 +476,7 @@
 | [claude-video-editing-skills (Viprasol-Tech)](tools/claude-video-editing-skills-viprasol-tech.md) | Skip | unreviewed |
 | [claude-video-effects (Vibha-Ramprakash)](tools/claude-video-effects-vibha-ramprakash.md) | Skip | unreviewed |
 | [claude-video-kit (runesleo)](tools/claude-video-kit-runesleo.md) | Skip | safe |
+| [claude-video-watch (marques-hue)](tools/claude-video-watch-marques-hue.md) | Skip | safe |
 | [claude-virality-skill (Ootto)](tools/claude-virality-skill-ootto.md) | Skip | safe |
 | [ClipIt (shasshhaank)](tools/clipit-shasshhaank.md) | Skip | unreviewed |
 | [ClipUGC CLI (clipugc)](tools/clipugc-cli-clipugc.md) | Skip | unreviewed |
@@ -553,6 +564,7 @@
 | [Ootto MCP](tools/ootto-mcp.md) | Skip | unreviewed |
 | [open-design (nexu-io)](tools/open-design-nexu-io.md) | Skip | unreviewed |
 | [open-papertrail (jabbarlee)](tools/open-papertrail-jabbarlee.md) | Skip | unreviewed |
+| [OpenCodeReview (Alibaba)](tools/opencodereview-alibaba.md) | Skip | safe |
 | [OpenCut](tools/opencut.md) | Skip | safe |
 | [OpenDuet](tools/openduet.md) | Skip | safe |
 | [OpenMausBot](tools/openmausbot.md) | Skip | safe |
@@ -563,11 +575,13 @@
 | [parallax-doc (sanskarprajapati)](tools/parallax-doc-sanskarprajapati.md) | Skip | unreviewed |
 | [PeakCut](tools/peakcut.md) | Skip | safe |
 | [Perplexity (MCP server + API)](tools/perplexity-mcp-server-api.md) | Skip | safe |
+| [Phone Senses (LSUDOKO)](tools/phone-senses-lsudoko.md) | Skip | safe |
 | [Pinokio](tools/pinokio.md) | Skip | caution |
 | [pixel-gif-sticker-pack (WoYun520)](tools/pixel-gif-sticker-pack-woyun520.md) | Skip | unreviewed |
 | [Playwright MCP](tools/playwright-mcp.md) | Skip | safe |
 | [plotbeat (DbgKinggg)](tools/plotbeat-dbgkinggg.md) | Skip | unreviewed |
 | [pocketworld (Tu-Zhenzhao)](tools/pocketworld-tu-zhenzhao.md) | Skip | unreviewed |
+| [Pool CLI (ram-company)](tools/pool-cli-ram-company.md) | Skip | safe |
 | [postiz-content-skills (Postiz)](tools/postiz-content-skills-postiz.md) | Skip | safe |
 | [Posty](tools/posty.md) | Skip | unreviewed |
 | [pro-motion-editor-skill (iamajmeena)](tools/pro-motion-editor-skill-iamajmeena.md) | Skip | unreviewed |
@@ -579,6 +593,7 @@
 | [Reason (Reason Machines)](tools/reason-reason-machines.md) | Skip | unreviewed |
 | [ReelForge (dan2756)](tools/reelforge-dan2756.md) | Skip | unreviewed |
 | [reelforge (fahmid-juboraj)](tools/reelforge-fahmid-juboraj.md) | Skip | unreviewed |
+| [remocn (Remotion components)](tools/remocn-remotion-components.md) | Skip | unreviewed |
 | [remotion-claude-template (jpooksy)](tools/remotion-claude-template-jpooksy.md) | Skip | safe |
 | [remotion-shorts-skill (social-media-skills)](tools/remotion-shorts-skill-social-media-skills.md) | Skip | safe |
 | [Renku Studio (GoRenku)](tools/renku-studio-gorenku.md) | Skip | unreviewed |
@@ -586,6 +601,7 @@
 | [revid-skills (Revid MCP plugin)](tools/revid-skills-revid-mcp-plugin.md) | Skip | unreviewed |
 | [rudywizz-motion (Rudywizz)](tools/rudywizz-motion-rudywizz.md) | Skip | unreviewed |
 | [Senpi plugin](tools/senpi-plugin.md) | Skip | unreviewed |
+| [seo-skills (Illyism)](tools/seo-skills-illyism.md) | Skip | safe |
 | [Shotkit (whystrohm)](tools/shotkit-whystrohm.md) | Skip | safe |
 | [skill-video-studio (aaitor)](tools/skill-video-studio-aaitor.md) | Skip | unreviewed |
 | [Slack MCP server (connector)](tools/slack-mcp-server-connector.md) | Skip | safe |
@@ -612,6 +628,7 @@
 | [unslop (Cursor pstack, prose)](tools/unslop-cursor-pstack-prose.md) | Skip | safe |
 | [vaibhav-video-editor (V413havai)](tools/vaibhav-video-editor-v413havai.md) | Skip | unreviewed |
 | [VBASE (ekanshvcpkg)](tools/vbase-ekanshvcpkg.md) | Skip | unreviewed |
+| [Venice Hermes plugin (veniceai)](tools/venice-hermes-plugin-veniceai.md) | Skip | safe |
 | [Vercel](tools/vercel.md) | Skip | safe |
 | [vibe-knowledge-video](tools/vibe-knowledge-video.md) | Skip | unreviewed |
 | [vibe-knowledge-video-director (AlbertPine)](tools/vibe-knowledge-video-director-albertpine.md) | Skip | unreviewed |
@@ -626,6 +643,7 @@
 | [viral-video-edit-skills (BusyBee3333)](tools/viral-video-edit-skills-busybee3333.md) | Skip | unreviewed |
 | [ViralForge (fendouai)](tools/viralforge-fendouai.md) | Skip | unreviewed |
 | [Vizard](tools/vizard.md) | Skip | unreviewed |
+| [WebBrain browser agent (webbrain-one)](tools/webbrain-browser-agent-webbrain-one.md) | Skip | caution |
 | [Whisper (OpenAI)](tools/whisper-openai.md) | Skip | safe |
 | [xiaolin-explainer-packaging (howoneai)](tools/xiaolin-explainer-packaging-howoneai.md) | Skip | unreviewed |
 | [You Should Know (built-in Claude Code mod)](tools/you-should-know-built-in-claude-code-mod.md) | Skip | safe |

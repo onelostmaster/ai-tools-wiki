@@ -92,6 +92,8 @@ uvx basic-memory mcp with defaults.
 Unzip the 6.x build for your game type into the game folder.
 - [Blast Radius (Anthropic example mod)](tools/blast-radius-anthropic-example-mod.md): YOLO (your own risk): skips the commit pin and the throwaway-project test.
 Install from the repo HEAD as in mods/README.md.
+- [Blender skills (EL4CTEO)](tools/blender-skills-el4cteo.md): YOLO (your own risk): skips the commit pin, project scope and permission prompts.
+Run install\\install.ps1 with no options (user-wide) from the latest main.
 - [Blockbench (JannisX11)](tools/blockbench-jannisx11.md): YOLO (your own risk): skips the plugin restriction.
 Installer from blockbench.net, any plugins.
 - [brand-guidelines (Anthropic)](tools/brand-guidelines-anthropic.md): YOLO (your own risk): skips copying only the one folder at the reviewed commit.
@@ -141,6 +143,8 @@ Install any mod Claude writes or a marketplace offers.
 'Automatically approve' mode in your main Chrome profile.
 - [Claude Quickstarts](tools/claude-quickstarts.md): YOLO (your own risk): skips the commit pin, Docker isolation, the no-extra-mounts rule, and skipping Managed Agents and macOS-native samples.
 Clone https://github.com/anthropics/claude-quickstarts and follow each sample's README, including the `docker run` that mounts `$HOME/.anthropic` (computer-use-demo/README.md:51-58).
+- [Claude Security plugin (Anthropic)](tools/claude-security-plugin-anthropic.md): YOLO (your own risk): skips live_view off, the traffic setting and the trusted-repo rule.
+/plugin install claude-security@claude-plugins-official with defaults, and add the Action to any repo.
 - [Claude Skins](tools/claude-skins.md): YOLO (your own risk): skips the commit pin and following the update toast.
 /plugin marketplace add hellosverre/claude-skins then /plugin install skins@hellosverre-mods (README) at HEAD. Still skip the mod-store.
 - [claude-3d-animated-shorts (thuann-vn)](tools/claude-3d-animated-shorts-thuann-vn.md): YOLO (your own risk): skips the commit pin.
@@ -166,6 +170,8 @@ Install from the marketplace and use Apply all.
 - [claude-seo (AgriciDaniel)](tools/claude-seo-agricidaniel.md): YOLO (your own risk): skips the pin and scope limit.
 Run the curl install script and grant Indexing.
 - [claude-video-kit (runesleo)](tools/claude-video-kit-runesleo.md): YOLO (your own risk): skips the pinned commit, pinned Python packages and local narration. In Claude Code: /plugin marketplace add runesleo/x-reader then /plugin install video-explainer-kit@runesleo (or npx skills add runesleo/claude-video-kit --skill video-explainer), clone the repo for rendering, npm ci --prefix remotion, pip install -r scripts/requirements.txt, and use the default CosyVoice backend with your DASHSCOPE_API_KEY.
+- [claude-video-watch (marques-hue)](tools/claude-video-watch-marques-hue.md): YOLO (your own risk): skips the pin, project scope and the Anthropic-only provider.
+npx skills add marques-hue/claude-video-watch (README) with VIDEO_PROVIDER=gemini.
 - [claude-virality-skill (Ootto)](tools/claude-virality-skill-ootto.md): YOLO (your own risk): skips the commit pin.
 git clone https://github.com/Ootto-AI/claude-virality-skill && copy claude-virality-skill\\virality to %USERPROFILE%\.claude\\skills\\ (follows main).
 - [claudeweaver (statico)](tools/claudeweaver-statico.md): YOLO (your own risk): skips the commit pin.
@@ -420,6 +426,8 @@ Run the evaluation scripts on the host as the README shows.
 /plugin marketplace add kaankiziltug/logo-design-skill then /plugin install logo-design@logo-design-skill (README:49-57; follows main).
 - [Lots of Sounds (lotsofsounds)](tools/lots-of-sounds-lotsofsounds.md): YOLO (your own risk): skips the pin.
 /plugin marketplace add lotsofsounds/agent-skills and /plugin install lotsofsounds@lotsofsounds.
+- [lowpoly-tree-generator (Rand Monster)](tools/lowpoly-tree-generator-rand-monster.md): YOLO (your own risk): skips the commit pin and the exact three-bvh-csg pin.
+npm install github:pajama-studio/lowpoly-tree-generator.
 - [LTX-Video (Lightricks)](tools/ltx-video-lightricks.md): YOLO (your own risk): skips the commit pin and the enhance_prompt-off rule.
 Windows: pip install -e .[inference] from the latest clone and use enhance_prompt; the prompt-enhancer model's remote code runs on your PC.
 - [make-sfx](tools/make-sfx.md): YOLO (your own risk): skips the version pin and the dedicated output folder.
@@ -512,6 +520,8 @@ The README Docker command: docker run -d -p 3000:8080 --add-host=host.docker.int
 pip install openai-agents
 - [opencode](tools/opencode.md): YOLO (your own risk): skips the ask rules, image off and the pin.
 curl -fsSL https://opencode.ai/v2/install | bash with default allow.
+- [OpenCodeReview (Alibaba)](tools/opencodereview-alibaba.md): YOLO (your own risk): skips the hand checksum check and the delegate-only rule.
+irm https://open-codereview.ai/install.ps1 | iex (install.ps1:2), then ocr review with your own provider key.
 - [OpenDuet](tools/openduet.md): YOLO (your own risk): skips the VM or rootless engine and telemetry off, so the supervisor controls your host Docker.
 Follow the README on your main machine.
 - [OpenIDEA (l0ng-ai)](tools/openidea-l0ng-ai.md): YOLO (your own risk): skips the checksum and the re-review.
@@ -545,6 +555,8 @@ Windows: download from https://getartcraft.com/apps/pdfcraft, open your real fil
 git clone https://github.com/haziqahmedqasmi/PeakCut, pip install -r requirements.txt, python -m studio.server (follows main, update banner on).
 - [Phone Harness](tools/phone-harness.md): YOLO (your own risk): skips the spare phone and both switches.
 Install with --upgrade on your main phone as install.md says.
+- [Phone Senses (LSUDOKO)](tools/phone-senses-lsudoko.md): YOLO (your own risk): skips the commit pin, loopback binding and OTP reveal off.
+hermes plugins install phone-senses, and run the helper with --host 0.0.0.0.
 - [PhotoCraft](tools/photocraft.md): YOLO (your own risk): skips copies, backups and manual updates.
 Install from getartcraft.com, open your real files and accept in-app updates.
 - [Pinokio](tools/pinokio.md): YOLO (your own risk): skips the VM.
@@ -566,6 +578,8 @@ playwright install
 npm install -g @playwright/cli@latest, playwright-cli install --skills (README), and open --persistent or --profile pointed at your own browser profile.
 - [Playwright MCP](tools/playwright-mcp.md): YOLO (your own risk): skips the version pin.
 claude mcp add playwright npx @playwright/mcp@latest (package README on npm).
+- [Pool CLI (ram-company)](tools/pool-cli-ram-company.md): YOLO (your own risk): skips telemetry off and the Homebrew route.
+The site's curl | bash installer (pool.day/cli), telemetry left on.
 - [portal-coder-premium / portal-coder-mid profiles](tools/portal-coder-premium-portal-coder-mid-profiles.md): YOLO (your own risk): skips removing the smart_policy auto-approvals.
 hermes profile install github.com/notwitcheer/portal-coder-premium --alias and keep its config.yaml as shipped (package installs and feature-branch pushes run without asking).
 - [Postiz agent (MCP + CLI + skill)](tools/postiz-agent-mcp-cli-skill.md): YOLO (your own risk): skips the pin, key auth and post approval.
@@ -645,6 +659,8 @@ Claude Code on Windows: npx skills add scenario-labs/skills (README.md:50-75) pl
 - [Scrapling](tools/scrapling.md): YOLO (your own risk): skips the pin, the lockfile and the manual browser step. pip install "scrapling[all]" then scrapling install --force (agent-skill SKILL.md:43-48), which also runs playwright install-deps (system packages on Linux/WSL).
 - [scroll-craft](tools/scroll-craft.md): YOLO (your own risk): skips the commit pin and the localhost-only preview.
 /plugin marketplace add nateherkai/scroll-craft then /plugin install nateherk-design (README lines 125-129) at HEAD, and serve.mjs --lan.
+- [seo-skills (Illyism)](tools/seo-skills-illyism.md): YOLO (your own risk): skips project scope and the no-hosted-MCP rule.
+Install it as a plugin user-wide and connect the hosted MCPs from the README.
 - [sgp4 (python-sgp4)](tools/sgp4-python-sgp4.md): YOLO (your own risk): skips the venv and the version pin.
 pip install sgp4
 - [shadcn/ui (+ shadcn MCP server)](tools/shadcn-ui-shadcn-mcp-server.md): YOLO (your own risk): skips the version pin.
@@ -742,6 +758,8 @@ Install the official Upload-Post plugin from the Claude directory (README.md:23)
 docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest (README); anyone on your network can use it.
 - [VectorCraft](tools/vectorcraft.md): YOLO (your own risk): skips copies, backups and manual updates.
 Install from getartcraft.com, open your real files and accept in-app updates.
+- [Venice Hermes plugin (veniceai)](tools/venice-hermes-plugin-veniceai.md): YOLO (your own risk): skips the pin and the private-model rule.
+Install from the Hermes plugin catalog and use any Venice model.
 - [Vercel](tools/vercel.md): YOLO (your own risk): skips the pinned project-local CLI and telemetry off.
 `npm i -g vercel` (Vercel CLI docs).
 - [Vercel agent-skills (vercel-labs/agent-skills)](tools/vercel-agent-skills-vercel-labs-agent-skills.md): YOLO (your own risk): skips the commit pin and the guidelines pin (rules follow main).
@@ -758,9 +776,13 @@ video2x-qt6-windows-amd64-installer.exe from the 6.4.0 release (README.md:56).
 - [Vite](tools/vite.md): YOLO (your own risk): skips the exact reviewed pin.
 `npm create vite@latest` (vite.dev Getting Started).
 - [vite-plugin-pwa](tools/vite-plugin-pwa.md): YOLO (your own risk): skips the exact version pin, the lockfile install and the update prompt. npm i vite-plugin-pwa -D (README), then VitePWA(\{ registerType: 'autoUpdate' \}).
+- [Voicebox (jamiepine)](tools/voicebox-jamiepine.md): YOLO (your own risk): skips localhost-only and the update hold.
+Install the latest release, accept updates, and start the server with --host 0.0.0.0 for other devices.
 - [VoiceStudio](tools/voicestudio.md): YOLO (your own risk): skips source builds and the Nano rule.
 curl -fsSL https://voicestudio.sh/install | sh with every engine.
 - [Wan2.1 (Wan-Video)](tools/wan2-1-wan-video.md): YOLO (your own risk): skips the commit pin, the venv and the local-only prompt rule.
+git clone, pip install -r requirements.txt, --use_prompt_extend with dashscope and your DASH_API_KEY.
+- [Wan2.2 (Wan-Video)](tools/wan2-2-wan-video.md): YOLO (your own risk): skips the commit pin, the torch 2.6 floor and the local-only prompt rule.
 git clone, pip install -r requirements.txt, --use_prompt_extend with dashscope and your DASH_API_KEY.
 - [Watch (claude-video)](tools/watch-claude-video.md): YOLO (your own risk): skips the commit pin, the local-only engine and the no-cookies rule.
 /plugin marketplace add bradautomates/claude-video then /plugin install watch@claude-video (README) at HEAD, gemini engine, cookies and WhisperX as you like.
@@ -772,6 +794,8 @@ git clone, pip install -r requirements.txt, --use_prompt_extend with dashscope a
 npm install -g @axe-core/cli
 - [webapp-testing (Anthropic)](tools/webapp-testing-anthropic.md): YOLO (your own risk): skips copying only the one folder.
 Install the whole example-skills plugin.
+- [WebBrain browser agent (webbrain-one)](tools/webbrain-browser-agent-webbrain-one.md): YOLO (your own risk): skips the separate profile, captcha solvers off and the local model.
+Install from the store in your main browser profile with any provider key.
 - [WebGL Fluid Simulation](tools/webgl-fluid-simulation.md): YOLO (your own risk): skips the tracker blocker and the analytics removal.
 Open the official demo or copy the repo files as they are.
 - [what-if-animation](tools/what-if-animation.md): YOLO (your own risk): skips the commit pin.

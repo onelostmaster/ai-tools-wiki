@@ -8,7 +8,7 @@
 - **Decision:** Install
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-11-26
+- **Last checked:** 2026-12-01
 
 ## Safety reason
 
