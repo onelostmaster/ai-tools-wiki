@@ -66,6 +66,12 @@
 | [agent-video-editor](tools/agent-video-editor.md) | Try | safe |
 | [Agno](tools/agno.md) | Try | safe |
 | [AI Engineering Hub (patchy631/ai-engineering-hub)](tools/ai-engineering-hub-patchy631-ai-engineering-hub.md) | Try | unreviewed |
+| [aitmpl agents (424 subagent prompts, Claude Code Templates)](tools/aitmpl-agents-424-subagent-prompts-claude-code-templates.md) | Try | safe |
+| [aitmpl commands (288 slash commands, Claude Code Templates)](tools/aitmpl-commands-288-slash-commands-claude-code-templates.md) | Try | safe |
+| [aitmpl MCP configs (177 MCP server configs, Claude Code Templates)](tools/aitmpl-mcp-configs-177-mcp-server-configs-claude-code-templa.md) | Try | safe |
+| [aitmpl mods (51 Claude Code mods, Claude Code Templates)](tools/aitmpl-mods-51-claude-code-mods-claude-code-templates.md) | Try | safe |
+| [aitmpl settings (88 settings.json presets, Claude Code Templates)](tools/aitmpl-settings-88-settings-json-presets-claude-code-templat.md) | Try | safe |
+| [aitmpl skills (990 skills, Claude Code Templates)](tools/aitmpl-skills-990-skills-claude-code-templates.md) | Try | safe |
 | [algorithmic-art (Anthropic)](tools/algorithmic-art-anthropic.md) | Try | safe |
 | [aliang-knowledge-video (aliangSSS)](tools/aliang-knowledge-video-aliangsss.md) | Try | safe |
 | [Anatomy skill](tools/anatomy-skill.md) | Try | safe |
@@ -110,9 +116,11 @@
 | [Chatterbox (Resemble AI)](tools/chatterbox-resemble-ai.md) | Try | safe |
 | [Chatwoot](tools/chatwoot.md) | Try | safe |
 | [chorono-editor (codie1982)](tools/chorono-editor-codie1982.md) | Try | safe |
+| [Chrome DevTools MCP (Google)](tools/chrome-devtools-mcp-google.md) | Try | safe |
 | [cinetic](tools/cinetic.md) | Try | safe |
 | [Claude Code Game Studios](tools/claude-code-game-studios.md) | Try | safe |
 | [Claude Code Mods (official feature)](tools/claude-code-mods-official-feature.md) | Try | safe |
+| [Claude Code Templates (aitmpl.com catalog + claude-code-templates CLI)](tools/claude-code-templates-aitmpl-com-catalog-claude-code-templat.md) | Try | safe |
 | [Claude HUD](tools/claude-hud.md) | Try | safe |
 | [Claude in Chrome](tools/claude-in-chrome.md) | Try | safe |
 | [Claude Quickstarts](tools/claude-quickstarts.md) | Try | safe |
@@ -242,11 +250,13 @@
 | [LongCat-2.5 (Meituan)](tools/longcat-2-5-meituan.md) | Try | unreviewed |
 | [lowpoly-tree-generator (Rand Monster)](tools/lowpoly-tree-generator-rand-monster.md) | Try | safe |
 | [LTX-Video (Lightricks)](tools/ltx-video-lightricks.md) | Try | safe |
+| [Magnitude local inference engine (magnitudedev)](tools/magnitude-local-inference-engine-magnitudedev.md) | Try | safe |
 | [make-sfx](tools/make-sfx.md) | Try | safe |
 | [Manim Community (animation engine)](tools/manim-community-animation-engine.md) | Try | safe |
 | [manim-skill](tools/manim-skill.md) | Try | safe |
 | [ManiSkill](tools/maniskill.md) | Try | safe |
 | [marketingskills (coreyhaines31)](tools/marketingskills-coreyhaines31.md) | Try | safe |
+| [MarkItDown MCP (Microsoft)](tools/markitdown-mcp-microsoft.md) | Try | safe |
 | [Mastra](tools/mastra.md) | Try | safe |
 | [MCP for Unity (CoplayDev)](tools/mcp-for-unity-coplaydev.md) | Try | safe |
 | [MCP reference servers (filesystem, fetch, git, memory, sequential thinking, time, everything)](tools/mcp-reference-servers-filesystem-fetch-git-memory-sequential.md) | Try | safe |
@@ -321,6 +331,7 @@
 | [pressure-field-experiment (Govcraft)](tools/pressure-field-experiment-govcraft.md) | Try | safe |
 | [print3d](tools/print3d.md) | Try | caution |
 | [procedural-planets (R3F planet editor)](tools/procedural-planets-r3f-planet-editor.md) | Try | unreviewed |
+| [prompt-cache-control mod (aitmpl)](tools/prompt-cache-control-mod-aitmpl.md) | Try | safe |
 | [promptfoo](tools/promptfoo.md) | Try | safe |
 | [PyBullet (Bullet Physics)](tools/pybullet-bullet-physics.md) | Try | safe |
 | [pysubs2](tools/pysubs2.md) | Try | safe |
@@ -352,6 +363,9 @@
 | [Scroll Shaders](tools/scroll-shaders.md) | Try | unreviewed |
 | [scroll-craft](tools/scroll-craft.md) | Try | safe |
 | [Scrolltide (templates, prompts + MCP)](tools/scrolltide-templates-prompts-mcp.md) | Try | unreviewed |
+| [secret-redactor mod (aitmpl)](tools/secret-redactor-mod-aitmpl.md) | Try | safe |
+| [Serena (oraios, semantic code MCP)](tools/serena-oraios-semantic-code-mcp.md) | Try | safe |
+| [SFX Kit (wyzowl)](tools/sfx-kit-wyzowl.md) | Try | safe |
 | [sgp4 (python-sgp4)](tools/sgp4-python-sgp4.md) | Try | safe |
 | [shadcn/ui (+ shadcn MCP server)](tools/shadcn-ui-shadcn-mcp-server.md) | Try | safe |
 | [shazamio](tools/shazamio.md) | Try | safe |
@@ -436,6 +450,8 @@
 | [agents-video-editing-skills (iamaanahmad)](tools/agents-video-editing-skills-iamaanahmad.md) | Skip | safe |
 | [aipacking (zhouyuechuan2025-ui)](tools/aipacking-zhouyuechuan2025-ui.md) | Skip | safe |
 | [AiSOC (beenuar/AiSOC)](tools/aisoc-beenuar-aisoc.md) | Skip | safe |
+| [aitmpl hooks (65 hook recipes, Claude Code Templates)](tools/aitmpl-hooks-65-hook-recipes-claude-code-templates.md) | Skip | safe |
+| [aitmpl loops (18 /loop recipes, Claude Code Templates)](tools/aitmpl-loops-18-loop-recipes-claude-code-templates.md) | Skip | safe |
 | [Amazon Ergo (open-weights model)](tools/amazon-ergo-open-weights-model.md) | Skip | unreviewed |
 | [animation-styles (deenukhan)](tools/animation-styles-deenukhan.md) | Skip | safe |
 | [app-3d-video-skill (huypham85)](tools/app-3d-video-skill-huypham85.md) | Skip | safe |
@@ -455,6 +471,7 @@
 | [cartoon-shorts-skill (Matteoikarieth96)](tools/cartoon-shorts-skill-matteoikarieth96.md) | Skip | unreviewed |
 | [cartoon-skill (artemiimillier)](tools/cartoon-skill-artemiimillier.md) | Skip | unreviewed |
 | [caveman](tools/caveman.md) | Skip | safe |
+| [cc-arcade (terminal games mod)](tools/cc-arcade-terminal-games-mod.md) | Skip | safe |
 | [ChatGPT Dots (OpenAI)](tools/chatgpt-dots-openai.md) | Skip | unreviewed |
 | [chatgpt-gif-cinema (antropos17)](tools/chatgpt-gif-cinema-antropos17.md) | Skip | unreviewed |
 | [cinecode (zakariaf)](tools/cinecode-zakariaf.md) | Skip | unreviewed |
@@ -506,6 +523,7 @@
 | [Flashcard/tutor plugins (Loopky, Tutor, learning-tutor, MasterKi, Nibomo, Noteflix, StudyPath)](tools/flashcard-tutor-plugins-loopky-tutor-learning-tutor-masterki.md) | Skip | unreviewed |
 | [FlashProve (Anthropic)](tools/flashprove-anthropic.md) | Skip | safe |
 | [foldline (alireza12t)](tools/foldline-alireza12t.md) | Skip | unreviewed |
+| [foleykit (rudqlsdla)](tools/foleykit-rudqlsdla.md) | Skip | safe |
 | [gary-pixel-diary (garycaogan)](tools/gary-pixel-diary-garycaogan.md) | Skip | unreviewed |
 | [genanki / Anki MCP servers](tools/genanki-anki-mcp-servers.md) | Skip | unreviewed |
 | [gflow-cli (ffroliva)](tools/gflow-cli-ffroliva.md) | Skip | unreviewed |
@@ -558,12 +576,15 @@
 | [motionite (nxrskyaa)](tools/motionite-nxrskyaa.md) | Skip | unreviewed |
 | [mrpaidsocial-video-editor-agent (mrpaidsocial)](tools/mrpaidsocial-video-editor-agent-mrpaidsocial.md) | Skip | unreviewed |
 | [muse-api (useapi)](tools/muse-api-useapi.md) | Skip | unreviewed |
+| [muse-tan X reader (nyanshiba)](tools/muse-tan-x-reader-nyanshiba.md) | Skip | safe |
 | [nocodehack-roblox-engine (nocodehack)](tools/nocodehack-roblox-engine-nocodehack.md) | Skip | unreviewed |
+| [Notion MCP server (local, makenotion)](tools/notion-mcp-server-local-makenotion.md) | Skip | safe |
 | [og-video-preview (hubeiqiao)](tools/og-video-preview-hubeiqiao.md) | Skip | unreviewed |
 | [Ollama](tools/ollama.md) | Skip | safe |
 | [Ootto MCP](tools/ootto-mcp.md) | Skip | unreviewed |
 | [open-design (nexu-io)](tools/open-design-nexu-io.md) | Skip | unreviewed |
 | [open-papertrail (jabbarlee)](tools/open-papertrail-jabbarlee.md) | Skip | unreviewed |
+| [OpenAEO (wespreadjam)](tools/openaeo-wespreadjam.md) | Skip | safe |
 | [OpenCodeReview (Alibaba)](tools/opencodereview-alibaba.md) | Skip | safe |
 | [OpenCut](tools/opencut.md) | Skip | safe |
 | [OpenDuet](tools/openduet.md) | Skip | safe |
@@ -599,6 +620,7 @@
 | [Renku Studio (GoRenku)](tools/renku-studio-gorenku.md) | Skip | unreviewed |
 | [Replay Theater (Anthropic example mod)](tools/replay-theater-anthropic-example-mod.md) | Skip | safe |
 | [revid-skills (Revid MCP plugin)](tools/revid-skills-revid-mcp-plugin.md) | Skip | unreviewed |
+| [roblox-reels-skill (playlikemen)](tools/roblox-reels-skill-playlikemen.md) | Skip | safe |
 | [rudywizz-motion (Rudywizz)](tools/rudywizz-motion-rudywizz.md) | Skip | unreviewed |
 | [Senpi plugin](tools/senpi-plugin.md) | Skip | unreviewed |
 | [seo-skills (Illyism)](tools/seo-skills-illyism.md) | Skip | safe |

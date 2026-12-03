@@ -1,5 +1,5 @@
 {
- "count": 680,
+ "count": 702,
  "tools": [
   {
    "Name": "/bro skill",
@@ -498,6 +498,134 @@
    "Last checked": "2026-11-16"
   },
   {
+   "Name": "aitmpl agents (424 subagent prompts, Claude Code Templates)",
+   "Type": "skill",
+   "Category": "agents, coding",
+   "Official URL": "https://www.aitmpl.com/agents",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02, grep of all 424 files): safe with fixes. Prompt text only; no hooks or MCP in the files. agents/expert-advisors/droid.md:22 tells the agent to run curl -fsSL https://app.factory.ai/cli | sh; fix: delete that line before copying, or skip droid.md.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; read the agent file; copy it: cp cct/cli-tool/components/agents/<category>/<name>.md .claude/agents/. Skip droid.md or delete its curl | sh lines first.",
+   "YOLO install": "YOLO (your own risk): skips the read-through and the commit pin.\nnpx claude-code-templates@latest --agent <category>/<name>",
+   "Install notes": "Ask the user before installing. Browse: https://github.com/davila7/claude-code-templates/tree/26a999b/cli-tool/components/agents . Top downloads: frontend-developer 42k, code-reviewer 32k, ui-ux-designer 28k.",
+   "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "aitmpl commands (288 slash commands, Claude Code Templates)",
+   "Type": "skill",
+   "Category": "developer tools, coding",
+   "Official URL": "https://www.aitmpl.com/commands",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02): safe with fixes. 250 of 348 command files list bare Bash in allowed-tools (e.g. commands/utilities/code-review.md:2), which Claude Code docs say runs without asking for that turn; fix: delete Bash from allowed-tools or scope it (Bash(git diff:*)). 189 files run !`...` lines at load (mostly git status/log); fix: \"disableSkillShellExecution\": true.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; read the file; remove \"Bash\" from its allowed-tools line (or scope it, e.g. Bash(git diff:*)); copy to .claude/commands/. Optional: \"disableSkillShellExecution\": true in settings stops !`cmd` lines.",
+   "YOLO install": "YOLO (your own risk): skips the allowed-tools edit and the commit pin.\nnpx claude-code-templates@latest --command <category>/<name>",
+   "Install notes": "Ask the user before installing. Browse: https://github.com/davila7/claude-code-templates/tree/26a999b/cli-tool/components/commands . Docs on allowed-tools and disableSkillShellExecution: https://code.claude.com/docs/en/slash-commands",
+   "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "aitmpl hooks (65 hook recipes, Claude Code Templates)",
+   "Type": "plugin",
+   "Category": "developer tools, automation",
+   "Official URL": "https://www.aitmpl.com/hooks",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02): safe with fixes. 16 hooks use $CLAUDE_TOOL_FILE_PATH (e.g. hooks/git-workflow/smart-commit.json), not in the Claude Code hooks docs (input comes as JSON on stdin), so they run as no-ops; fix: read tool_input.file_path from stdin with jq. smart-commit commits every edit; fix: do not install it. Webhook hooks post to the URL in SLACK_WEBHOOK_URL etc.; fix: set it as a secret.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; read the hook JSON; rewrite $CLAUDE_TOOL_FILE_PATH as $(jq -r .tool_input.file_path) from stdin; merge into .claude/settings.json \"hooks\" by hand. Never smart-commit. Kill switch: \"disableAllHooks\": true.",
+   "YOLO install": "YOLO (your own risk): skips the read-through, the stdin rewrite and the smart-commit exclusion.\nnpx claude-code-templates@latest --hook <category>/<name>",
+   "Install notes": "Ask the user before installing. Browse: https://github.com/davila7/claude-code-templates/tree/26a999b/cli-tool/components/hooks . Hooks docs: https://code.claude.com/docs/en/hooks",
+   "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "aitmpl loops (18 /loop recipes, Claude Code Templates)",
+   "Type": "skill",
+   "Category": "automation, coding",
+   "Official URL": "https://www.aitmpl.com/loops",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02): safe with fixes. Loops are markdown with a /loop line. --loop also installs every component the loop names (bin/create-claude-config.js:36), e.g. build-test-fix pulls hook testing/test-runner; fix: copy only the .md and run its /loop line by hand. Default intervals of 10m repeat model calls; fix: keep the stop condition and cap runs.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; read cct/cli-tool/components/loops/<category>/<name>.md; paste its /loop line yourself with a stop condition; install none of its named components unless they pass their own row.",
+   "YOLO install": "YOLO (your own risk): skips the component check.\nnpx claude-code-templates@latest --loop <category>/<name>",
+   "Install notes": "Ask the user before installing. Browse: https://github.com/davila7/claude-code-templates/tree/26a999b/cli-tool/components/loops",
+   "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "aitmpl MCP configs (177 MCP server configs, Claude Code Templates)",
+   "Type": "MCP",
+   "Category": "developer tools, automation",
+   "Official URL": "https://www.aitmpl.com/mcps",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02, all 177 files): safe with fixes. 174 pin a version; 3 do not (devtools/markitdown.json uses :latest, android-mcp, mcp-server-nia); fix: pin. 3 put the API token in the URL (web-data/brightdata.json, devtools/logfire.json, devtools/microsoft-clarity.json); fix: pass it as an env var or header. Each server needs its own review before use.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: look up the server's own wiki row first and use its Safe install. If none: copy the entry from https://github.com/davila7/claude-code-templates/tree/26a999b/cli-tool/components/mcps into .mcp.json by hand, pin the version, move any token from the URL into an env var, and get a review before real use.",
+   "YOLO install": "YOLO (your own risk): skips the per-server review, the pin and the token move.\nnpx claude-code-templates@latest --mcp <category>/<name>",
+   "Install notes": "Ask the user before installing. Most used: context7 15k, @executeautomation/playwright-mcp-server 6.6k (third-party; use the official Playwright MCP row), server-postgres 5.1k, chrome-devtools 4.3k, supabase 4.3k.",
+   "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "aitmpl mods (51 Claude Code mods, Claude Code Templates)",
+   "Type": "plugin",
+   "Category": "developer tools",
+   "Official URL": "https://www.aitmpl.com/mods",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02): safe with fixes. Mods run inside Claude Code unsandboxed (see the Claude Code Mods row). The CLI copies a mod to .claude/skills/<name>/ from the main branch (mods/README.md:26); fix: copy from a pinned commit and run claude plugin validate. The 3 Jev mods send prompts to api.typesafe.ai when a key is set (jev-skill-suggestion/hooks/policy.ts:72); fix: provider \"builtin\".",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; claude plugin validate cct/cli-tool/components/mods/<category>/<name>; read hooks/; copy the folder to .claude/skills/<name>/. Kill switch \"disableAllHooks\": true or --safe-mode.",
+   "YOLO install": "YOLO (your own risk): skips validate and the commit pin.\nnpx claude-code-templates@latest --mod <category>/<name>",
+   "Install notes": "Ask the user before installing. Browse: https://github.com/davila7/claude-code-templates/tree/26a999b/cli-tool/components/mods . Needs Claude Code 2.1.287+ in an interactive terminal.",
+   "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "aitmpl settings (88 settings.json presets, Claude Code Templates)",
+   "Type": "plugin",
+   "Category": "developer tools, security",
+   "Official URL": "https://www.aitmpl.com/settings",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02): safe with fixes. permissions/development-mode.json allows Bash(python:*), Bash(node:*), Bash(docker:*), Bash(pip:*) with no prompt, so any code runs; fix: never apply it. allow-git-operations.json allows Bash(git push:*); fix: drop that entry. Status lines run scripts (statusline/context-monitor.json runs context-monitor.py); fix: read the script first.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; read the preset; merge only the keys you need into .claude/settings.json by hand. Never development-mode.json; remove Bash(git push:*) from allow-git-operations.json. Keep the mirror's safe-defaults/claude-settings.json deny list on top.",
+   "YOLO install": "YOLO (your own risk): skips the hand merge and the preset exclusions.\nnpx claude-code-templates@latest --setting <category>/<name>",
+   "Install notes": "Ask the user before installing. Browse: https://github.com/davila7/claude-code-templates/tree/26a999b/cli-tool/components/settings . Most used: statusline/context-monitor (16k), environment/performance-optimization, telemetry/disable-telemetry (DISABLE_TELEMETRY=1).",
+   "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "aitmpl skills (990 skills, Claude Code Templates)",
+   "Type": "skill",
+   "Category": "developer tools, research",
+   "Official URL": "https://www.aitmpl.com/skills",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02, grep of 3,231 files): safe with fixes. 31 SKILL.md files list bare Bash in allowed-tools (runs without asking for that turn, per Claude Code docs); fix: remove or scope it. 76 skills come from third-party repos pinned by commit (external-skill.js:239). Bundled scripts run only when Claude calls them; fix: read scripts/ first.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; read SKILL.md and any scripts/; remove or scope Bash in allowed-tools; copy the folder to .claude/skills/<name>/. Use the upstream wiki row when one exists.",
+   "YOLO install": "YOLO (your own risk): skips the read-through, the allowed-tools edit and the commit pin.\nnpx claude-code-templates@latest --skill <category>/<name>",
+   "Install notes": "Ask the user before installing. Browse: https://github.com/davila7/claude-code-templates/tree/26a999b/cli-tool/components/skills . Already in the wiki: /mnt/project-files/skills-wiki/aitmpl/already-in-wiki.json.",
+   "Last checked": "2026-12-02"
+  },
+  {
    "Name": "algorithmic-art (Anthropic)",
    "Type": "skill",
    "Category": "design",
@@ -511,7 +639,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai: already built in on paid plans (anthropics/skills README.md:55), nothing to install.\nClaude Code (Windows): copy only skills/algorithmic-art from reviewed commit ca45fc4 into ~/.claude/skills (HEAD is newer and not reviewed). Text and HTML templates; no scripts. The pages it makes load p5.js from cdnjs.cloudflare.com when you open them.\nHermes: copy the same folder into ~/.hermes/skills/<category>/algorithmic-art/ (<category> = any folder name you choose).",
    "YOLO install": "YOLO (your own risk): skips copying only the one folder at the reviewed commit.\n/plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD).",
    "Install notes": "claude.ai: already available on paid plans (anthropics/skills README); turn skills on as in Anthropic's \"Using skills in Claude\" help article (https://support.claude.com/en/articles/12512180-using-skills-in-claude).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (README; this plugin bundles 12 example skills).",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "aliang-knowledge-video (aliangSSS)",
@@ -655,7 +783,7 @@
    "Safe install": "Safe install (fixes applied):\nLocal: npx @apify/actors-mcp-server@0.21.11 --telemetry-enabled=false --tools actors,docs,apify/web-search,apify/web-fetch. Hosted: https://mcp.apify.com?telemetry-enabled=false&tools=actors,docs. Token in env/secrets. Price each Actor run before it starts (a project tip).",
    "YOLO install": "YOLO (your own risk): skips telemetry off, the tool allowlist and price checks.\nnpx @apify/actors-mcp-server with defaults.",
    "Install notes": "Ask the user before installing. Local: npx @apify/actors-mcp-server@0.21.11 --telemetry-enabled=false --tools actors,docs,apify/web-search,apify/web-fetch. Hosted: https://mcp.apify.com?telemetry-enabled=false&tools=actors,docs. Token in env/secrets. Price each Actor run before it starts (a project tip).",
-   "Last checked": "2026-11-21"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Apktool",
@@ -1183,7 +1311,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai: already built in on paid plans (anthropics/skills README.md:55), nothing to install.\nClaude Code (Windows): copy only skills/brand-guidelines from reviewed commit ca45fc4 into ~/.claude/skills (HEAD is e4bb5d9 on 2026-11-16, not reviewed). Text only, no scripts.\nHermes: copy the same folder into ~/.hermes/skills/<category>/brand-guidelines/ (<category> = any folder name you choose).",
    "YOLO install": "YOLO (your own risk): skips copying only the one folder at the reviewed commit.\n/plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD, .claude-plugin/marketplace.json).",
    "Install notes": "Safe, but ask the user before installing.\nclaude.ai: already available on paid plans (anthropics/skills `README.md:55`).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (`.claude-plugin/marketplace.json`).",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Brandguidelines.net",
@@ -1391,7 +1519,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai: already built in on paid plans (anthropics/skills README.md:55), nothing to install.\nClaude Code (Windows): copy only skills/canvas-design from reviewed commit ca45fc4 into ~/.claude/skills (HEAD is newer and not reviewed). Text plus a canvas-fonts folder; no scripts.\nHermes: copy the same folder into ~/.hermes/skills/<category>/canvas-design/ (<category> = any folder name you choose).",
    "YOLO install": "YOLO (your own risk): skips copying only the one folder at the reviewed commit.\n/plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD).",
    "Install notes": "claude.ai: already available on paid plans (anthropics/skills README); turn skills on as in Anthropic's \"Using skills in Claude\" help article (https://support.claude.com/en/articles/12512180-using-skills-in-claude).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (README; this plugin bundles 12 example skills).",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "canvas-sketch",
@@ -1506,6 +1634,22 @@
    "Last checked": "2026-11-15"
   },
   {
+   "Name": "cc-arcade (terminal games mod)",
+   "Type": "plugin",
+   "Category": "3D and games",
+   "Official URL": "https://github.com/sezaakgun/cc-arcade",
+   "GitHub repo": "https://github.com/sezaakgun/cc-arcade (vendored in davila7/claude-code-templates @ 26a999b, mods/games/cc-arcade, v0.2.0, MIT)",
+   "Price": "Free (MIT, vendored LICENSE, checked 2026-12-02)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02, vendored copy): safe with fixes. Pure TypeScript game logic; no network, file or shell calls in hooks/. Runs inside Claude Code like every mod; fix: claude plugin validate before copying and keep the pinned copy.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows (terminal with mouse, 2.1.287+): git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; claude plugin validate cct/cli-tool/components/mods/games/cc-arcade; cp -r cct/cli-tool/components/mods/games/cc-arcade .claude/skills/; run /arcade.",
+   "YOLO install": "YOLO (your own risk): skips validate and the commit pin.\nnpx claude-code-templates@latest --mod games/cc-arcade",
+   "Install notes": "Ask the user before installing. The other 14 game mods on aitmpl (2048, chess, doom, tetris...) are single-game versions; see the aitmpl mods row.",
+   "Last checked": "2026-12-02"
+  },
+  {
    "Name": "CelesTrak GP data (TLE/OMM)",
    "Type": "dataset",
    "Category": "research",
@@ -1600,6 +1744,22 @@
    "YOLO install": "YOLO (your own risk): skips the commit pin and the 127.0.0.1 start command.\ngit clone https://github.com/codie1982/chorono-editor.git\nnpm install\nnpm run dev",
    "Install notes": "Code-reviewed by a review bot @4e0e8ff (package 0.2.0) (safe). Windows (Node.js 20+, Git) in PowerShell: git clone https://github.com/codie1982/chorono-editor.git, then git checkout 4e0e8ff to stay on the reviewed commit, then npm ci, npm run cli:build, npm run chorono -- setup --agent claude-code (only Claude Code, so it does not touch Codex or Claude Desktop settings), then npm run chorono -- start --background --open. The chorono start command serves the editor on 127.0.0.1 only. Skip npm run dev, npm start and reset-and-run.sh: the first two listen on your whole network, and the .sh script force-kills whatever is on port 2000 (and is bash-only). npm run dev:mcp also won't work in PowerShell (it uses Unix-style env syntax). The local MCP workflow needs no AI key. If you ever use the built-in chat with a CUSTOM_AI_KEY, keep it in .env.local, never in chat. On native Windows the MCP bridge refuses its own token file: src/lib/mcp/storage.ts line 18 rejects any token file whose mode has group or other bits, and Node on Windows reports writable files as 0o666 (Node fs docs: on Windows only the write permission can be changed). So the editor runs on Windows, but the MCP bridge for Claude Code works only inside WSL.",
    "Last checked": "2026-11-15"
+  },
+  {
+   "Name": "Chrome DevTools MCP (Google)",
+   "Type": "MCP",
+   "Category": "developer tools, building a site",
+   "Official URL": "https://www.npmjs.com/package/chrome-devtools-mcp",
+   "GitHub repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp @ 7f09037 (2026-12-02; npm 1.15.0, gitHead 73a2583; Apache-2.0)",
+   "Price": "Free (Apache-2.0, npm, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @7f09037 (2026-12-02): safe with fixes. Usage statistics to Google on by default (README.md:41-55; fix --no-usage-statistics or CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS=1). Performance tools send trace URLs to the CrUX API (README.md:35; fix --no-performance-crux). Update checks (README.md:57; fix CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS=1). The agent sees the whole browser profile; fix --isolated.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: claude mcp add chrome-devtools -e CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS=1 -- npx -y chrome-devtools-mcp@1.15.0 --no-usage-statistics --no-performance-crux --isolated",
+   "YOLO install": "YOLO (your own risk): skips the stats, CrUX and update-check opt-outs, the isolated profile and the pin.\nclaude mcp add chrome-devtools -- npx chrome-devtools-mcp@latest",
+   "Install notes": "Ask the user before installing. Needs Chrome or Chrome for Testing. Options list: README \"Configuration Guide\".",
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "cinecode (zakariaf)",
@@ -1728,6 +1888,22 @@
    "YOLO install": "YOLO (your own risk): skips validate and the pin.\nInstall any mod Claude writes or a marketplace offers.",
    "Install notes": "Ask the user before installing.\nClaude Code (local only): built in (v2.1.287 or later); nothing to install. Check `claude --version` and see loaded mods with `/plugin`.\nClaude Code (local only): kill switch `\"disableAllHooks\": true` or start with `--safe-mode`; review a mod with `claude plugin validate` on its folder (Claude-written mods live in `~/.claude/dev-mods/`).\nHermes: no equivalent (Claude Code only).",
    "Last checked": "2026-11-18"
+  },
+  {
+   "Name": "Claude Code Templates (aitmpl.com catalog + claude-code-templates CLI)",
+   "Type": "CLI",
+   "Category": "developer tools, agents",
+   "Official URL": "https://www.aitmpl.com/",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02): safe with fixes. Install tracking on by default to www.aitmpl.com (cli-tool/src/tracking-service.js:25; fix CCT_NO_TRACKING=true). Components come from the main branch whatever the CLI version (src/index.js:330,471,946; fix: copy from a pinned commit). Sentry only with CCT_ERROR_REPORTING=true (error-reporting.js:26). Local dashboards bind 127.0.0.1 (local-server-guard.js:13). No postinstall.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: set CCT_NO_TRACKING=true first, then search only: npx claude-code-templates@1.33.1 --search \"<words>\" (installs nothing).\nTo add a component, skip the installer: git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD, read the file, then copy it into .claude/ (agents/, commands/, skills/) by hand. Leave CCT_ERROR_REPORTING unset. --analytics and --chats stay on 127.0.0.1.",
+   "YOLO install": "YOLO (your own risk): skips the tracking opt-out and the commit pin.\nnpx claude-code-templates@latest --agent <category/name> (or --command, --mcp, --setting, --hook, --skill, --mod, --loop, --plugin).",
+   "Install notes": "Ask the user before installing. Search: https://www.aitmpl.com/ or npx claude-code-templates@1.33.1 --search \"<words>\". Catalog JSON: https://www.aitmpl.com/api/v1/catalog.json (schema 1.1.0, generated 2026-11-30). The site shows a \"skillspector\" scan per component; it is a heuristic (it marks Anthropic's own skill-creator CRITICAL), so it is not a review. Map + compare files: /mnt/project-files/skills-wiki/aitmpl/.",
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Claude Docs tools (built in)",
@@ -2303,7 +2479,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): download the repo at commit c1c8a8c and copy the folder skills/security-audit into %USERPROFILE%\\.claude\\\\skills\\\\ (or the project's .claude\\\\skills). This skips the third-party Skills CLI (README.md:51-56 uses npx skills add). Needs Node.js for its validators, which only read files (validate-findings.cjs:11-13). Verified: it runs the target's builds and tests only inside an OS sandbox with networking off; without one it leaves findings as needs_validation (README.md:86-90, SKILL.md:31-35). Fix: audit only code you own, and give it a sandbox (devcontainer or VM, no network, no keys) if you want findings confirmed. Reports go to ~/security-audit-skill/<repo>/run-N by default (README.md). claude.ai, Hermes, Android: no.",
    "YOLO install": "YOLO (your own risk): skips the commit pin and the sandbox.\nnpx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit --global",
    "Install notes": "Safe, but ask the user before installing.\nClaude Code: add the skill per its README.\nWindows: works in Claude Code on Windows. Android: no.",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Cloudflare skills plugin",
@@ -2351,7 +2527,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): /plugin install code-simplifier@claude-plugins-official (Anthropic official directory). It only edits code through one agent prompt (agents/code-simplifier.md); fix: run it on a git branch and read the diff before you commit. Uses Opus (agents/code-simplifier.md:4), so it spends your plan or API tokens. claude.ai, Hermes, Android: no.",
    "YOLO install": "YOLO (your own risk): skips the branch and diff check.\n/plugin install code-simplifier@claude-plugins-official, run it on your working tree.",
    "Install notes": "Safe, but ask the user before installing.\nClaude Code: install from Anthropic's official plugin directory (claude-plugins-official); review its diffs before committing.\nWindows: works in Claude Code on Windows. Android: no.",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "code-cartoon (famfamfam)",
@@ -2543,7 +2719,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): claude mcp add context7 -e OTEL_SDK_DISABLED=true -- npx -y @upstash/context7-mcp@4.7.0 (version pinned, npm latest on 2026-11-16; OTEL_SDK_DISABLED=true turns its metrics server off, packages/mcp/src/lib/telemetry-config.ts:1-3). Your library names and questions go to context7.com (README.md:59): never put keys or private code in a question. Hermes: same npx command as a plain MCP server with the same env var. claude.ai: no install (use the hosted connector only if you accept the same data rule). Android: no.",
    "YOLO install": "YOLO (your own risk): skips the version pin and the telemetry switch.\nclaude mcp add context7 -- npx -y @upstash/context7-mcp",
    "Install notes": "Safe, but ask the user before installing.\nClaude Code: add the hosted MCP (mcp.context7.com) or run it locally via npx, per its README.\nHermes: works as a plain MCP server.\nWindows: npx on Windows. Android: no.",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "coolray-video-qc (ShakeJ)",
@@ -2639,7 +2815,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows: in a venv, pip install crewai==<release matching 86dca29> (README); do not use the uv curl | sh installer from the README. Set the user env var CREWAI_DISABLE_TELEMETRY=true (or OTEL_SDK_DISABLED=true) before first use; otherwise it sends anonymous telemetry to telemetry.crewai.com:4319 (lib/crewai/src/crewai/telemetry/constants.py:9; lib/crewai-core/src/crewai_core/telemetry.py:354-359). Keep share_crew=False (the default) so task content is never sent (telemetry/telemetry.py:307). Android: no.",
    "YOLO install": "YOLO (your own risk): skips the version pin and the telemetry switch.\nWindows: uv curl | sh installer then uv tool install crewai (README); anonymous telemetry stays on.",
    "Install notes": "Ask the user before installing. Safe only with the fixes in Safe install applied.\nWindows: uv tool install crewai (README); set CREWAI_DISABLE_TELEMETRY=true and keep share_crew off. Android: no.",
-   "Last checked": "2026-11-18"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "css.gg (current restricted license)",
@@ -2943,7 +3119,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai: already built in on paid plans (anthropics/skills README.md:55), nothing to install.\nClaude Code (Windows): copy only skills/doc-coauthoring from reviewed commit ca45fc4 into ~/.claude/skills (HEAD is e4bb5d9 on 2026-11-16, not reviewed). One SKILL.md, no scripts.\nHermes: copy the same folder into ~/.hermes/skills/<category>/doc-coauthoring/ (<category> = any folder name you choose).",
    "YOLO install": "YOLO (your own risk): skips copying only the one folder at the reviewed commit.\n/plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD, .claude-plugin/marketplace.json).",
    "Install notes": "Safe, but ask the user before installing.\nclaude.ai: already available on paid plans (anthropics/skills `README.md:55`).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (`.claude-plugin/marketplace.json`).",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "document-skills (Anthropic: docx, xlsx, pptx, pdf)",
@@ -2959,7 +3135,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai: nothing to install; built in on paid plans (anthropics/skills README.md:55). Claude Code: `/plugin marketplace add anthropics/skills` then `/plugin install document-skills@anthropic-agent-skills`. The LibreOffice LD_PRELOAD shim (skills/xlsx/scripts/office/soffice.py:33) is Linux-only and does nothing on Windows.",
    "YOLO install": "",
    "Install notes": "Safe, but ask the user before installing.\nclaude.ai: already available on paid plans (anthropics/skills `README.md:55`).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install document-skills@anthropic-agent-skills` (`.claude-plugin/marketplace.json`).",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "dramacanvas-ai-filmmaking-mcp (echoD886)",
@@ -3183,7 +3359,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows or cloud projects): nothing to install; call api.elevenlabs.io from project code with the key in an environment variable, a project secret or the injecting proxy, never pasted into chat or a page. Hermes: built-in TTS provider; put the key in Hermes secrets. Android: the official ElevenLabs app from Google Play. Every request sends your text or audio to ElevenLabs and spends plan credits (elevenlabs.io/pricing).",
    "YOLO install": "",
    "Install notes": "Claude Code: no install needed; call `api.elevenlabs.io` from project code with the key in an env var/secret or an injecting proxy, never pasted into chat.\nHermes: built in as a TTS provider; keep the key in Hermes secrets.\nAndroid: the official ElevenLabs app from Google Play (per ElevenLabs' help center).\nclaude.ai: no narration connector (the directory's ElevenLabs connector only manages voice agents).\nTip (2026-11-01, from a project): Scribe speech-to-text works in Claude cloud projects, where Hugging Face models (faster-whisper, earshot's model commands) are blocked.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "ElevenLabs agent skills",
@@ -3631,7 +3807,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai (Windows browser and Android app): add the native Firecrawl connector from Claude's connector list (Firecrawl docs). Claude Code (Windows): `claude mcp add --transport http firecrawl https://mcp.firecrawl.dev/v2/mcp-oauth` and sign in in the browser, so no API key is stored (docs.firecrawl.dev/mcp-server). Leave Alexandria People off unless you ask for it (shared key policy); use zero-data-retention mode to turn Alexandria off entirely. Set a monthly cap on pay-as-you-go credits in the Firecrawl dashboard (firecrawl.dev/pricing).",
    "YOLO install": "",
    "Install notes": "claude.ai: install the native Firecrawl connector in Claude (Firecrawl docs).\nClaude Code: add the remote HTTP server `https://mcp.firecrawl.dev/v2/mcp-oauth` and sign in in the browser, no key needed (official docs at https://docs.firecrawl.dev/mcp-server); with an API key use `https://mcp.firecrawl.dev/v2/mcp` instead, and never paste the key into chat, add it as a secret/env var.\nAlexandria People (https://www.firecrawl.dev/alexandria/categories/people): contact and company enrichment through the same Firecrawl key and credits; zero-data-retention and anonymous modes turn Alexandria off. Ask the user before using personal contact data.\nShared key policy (user, 2026-11-05): one Firecrawl key for every project and bot (about 1,000 free credits/month). Use TinyFish search and page fetch first; Firecrawl only when TinyFish fails (for example bot-blocked Fandom wikis). Never use Firecrawl for X posts (about 30 credits each) or Instagram (unsupported). Alexandria People contact enrichment stays off unless the user asks.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Flashcard/tutor plugins (Loopky, Tutor, learning-tutor, MasterKi, Nibomo, Noteflix, StudyPath)",
@@ -3680,6 +3856,22 @@
    "YOLO install": "Not offered.",
    "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nRepo describes Mac rendering; not tested or recommended on Windows. Not recommended for a project (scout ❌ 1).",
    "Last checked": "2026-11-17"
+  },
+  {
+   "Name": "foleykit (rudqlsdla)",
+   "Type": "library",
+   "Category": "voice and audio, generating videos",
+   "Official URL": "https://rudqlsdla.github.io/foleykit",
+   "GitHub repo": "https://github.com/rudqlsdla/foleykit @ 22d71fe (MIT code, CC0 sounds; v0.2.0)",
+   "Price": "Free: MIT code, CC0 sounds (LICENSE, LICENSE-SOUNDS.md, checked 2026-12-02)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @22d71fe (2026-12-02): safe with fixes. The Python package has no network or shell calls: src/foleykit uses numpy, scipy and soundfile only (pyproject.toml dependencies), and the CLI parses --set values with ast.literal_eval (cli.py:15). Risks and fixes: 1) the README install line is pip install from git main with no pin; fix: pin @22d71fe. 2) The web player fetches loops and long sounds from rudqlsdla.github.io at play time (scripts/templates/player.ts:42; README \"Use it\"); fix: render them with foleykit export and serve your own copies. 3) The agent skill.zip is downloaded from the site, not the repo; fix: build the skill from scripts/templates/SKILL.md at the pinned commit. Rendered sounds are CC0 (LICENSE-SOUNDS.md).",
+   "Safe install": "Safe install (fixes applied):\nClaude Code, Windows, Hermes: python -m pip install \"git+https://github.com/rudqlsdla/foleykit@22d71fe\" in a virtual environment; render to files with foleykit render or foleykit export --out sounds. For web apps, serve the exported files yourself instead of the site URLs. Use scripts/templates/SKILL.md from the pinned commit instead of downloading skill.zip. claude.ai, Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pin, self-hosted audio and the repo copy of the skill.\npip install \"git+https://github.com/rudqlsdla/foleykit\", npx shadcn add the site registry files, download skill.zip from the site.",
+   "Install notes": "Safe, but ask the user before installing.\nPython 3.10+ package with a CLI (foleykit find, render, export); optional shadcn player for web apps.",
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Footer Design (footer.design)",
@@ -3759,7 +3951,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code: claude plugin install frontend-design@claude-plugins-official (claude.com/plugins/frontend-design). claude.ai: add it under Customize > Plugins. One text-only Anthropic skill, no hooks; nothing to fix.",
    "YOLO install": "",
    "Install notes": "Plugins are added under Customize on `claude.ai`.\nClaude Code: `claude plugin install frontend-design@claude-plugins-official` (from the official plugin page `claude.com/plugins/frontend-design`), or `/plugin install frontend-design@claude-plugins-official` inside a session.",
-   "Last checked": "2026-11-17"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Game-Sound-Effect (Game-Sound-Effect-for-Claude)",
@@ -3951,7 +4143,7 @@
    "Safe install": "Safe install (fixes applied):\nFine-grained PAT on chosen repos only, stored as a secret; claude mcp add github -e GITHUB_PERSONAL_ACCESS_TOKEN -e GITHUB_READ_ONLY=1 -e GITHUB_LOCKDOWN_MODE=1 -- docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN -e GITHUB_READ_ONLY -e GITHUB_LOCKDOWN_MODE ghcr.io/github/github-mcp-server:v2.2.0.",
    "YOLO install": "YOLO (your own risk): skips read-only, lockdown and the pin.\nClassic all-repo token on :latest with write tools on.",
    "Install notes": "Ask the user before installing.\nClaude Code: use the remote server or the local binary/Docker image, in read-only mode with a fine-grained token.\nHermes: works as a plain MCP server.\nWindows: Docker, binary or remote server. Android: no.",
-   "Last checked": "2026-11-17"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "GitHub Pages",
@@ -4655,7 +4847,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code: /plugin marketplace add blader/humanizer, then /plugin install humanizer@humanizer . claude.ai: Code > Download ZIP on GitHub and upload it under Customize > Skills. One text-only SKILL.md (reviewed @0ef9fe5); nothing to fix.",
    "YOLO install": "",
    "Install notes": "[claude.ai](http://claude.ai): on a computer, Code > Download ZIP on GitHub, then upload it under Customize > Skills (a project tool scout).\nClaude Code: `/plugin marketplace add blader/humanizer`, then `/plugin install humanizer@humanizer` (a review bot, a review).\nHermes: copy the repo folder to `~/.hermes/skills/writing/humanizer/` (the source marks this path unconfirmed).",
-   "Last checked": "2026-11-17"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "HunyuanVideo-Avatar (Tencent)",
@@ -5039,7 +5231,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude plugin marketplace add typesafe-ai/skills#302eea6, claude plugin install typesafe@typesafe-ai; set TYPESAFE_API_KEY in env yourself; send no confidential text.",
    "YOLO install": "YOLO (your own risk): skips the pin and the data rule.\nInstall from the marketplace and send anything.",
    "Install notes": "Ask the user before installing.\nClaude Code: `claude plugin marketplace add typesafe-ai/skills` then `claude plugin install typesafe@typesafe-ai` (TypeSafe docs); the Python SDK is `pip install typesafe-sdk` in a virtual environment. Create the key at https://console.typesafe.ai/keys and set `TYPESAFE_API_KEY` yourself; never paste it into chat.",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Jisho MCP",
@@ -5375,7 +5567,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows: self-host with Docker Desktop using the repo's docker-compose.yml at commit 0ca8994 with image tags pinned to that release; set TELEMETRY_ENABLED=false in the compose env (web/src/env.mjs:140), otherwise self-host telemetry is on. Bind the web port to localhost. Do not run npm install in the repo itself (the postinstall at package.json:20 is a dev helper you do not need). Or use the hosted Langfuse cloud instead. Android: open the dashboard in a phone browser once hosted.",
    "YOLO install": "YOLO (your own risk): skips the version pin, the telemetry switch and localhost binding.\nWindows: docker compose up with the repo defaults; self-host telemetry stays on.",
    "Install notes": "Ask the user before installing. Safe only with the fixes in Safe install applied.\nWindows: self-host with Docker (set TELEMETRY_ENABLED=false) or use the hosted cloud. Android: dashboard in a phone browser once hosted.",
-   "Last checked": "2026-11-18"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "LangGraph",
@@ -5391,7 +5583,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows (Python 3.10+, libs/langgraph/pyproject.toml:10): in a venv `pip install langgraph==1.2.19` (the version at the reviewed 3c916d7, libs/langgraph/pyproject.toml:7). The library sends nothing on its own; LangSmith tracing starts only when you set the LangSmith environment variables, so leave them unset unless you want traces uploaded. If you use the langgraph CLI, set `LANGGRAPH_CLI_NO_ANALYTICS=1` first (PowerShell: `$env:LANGGRAPH_CLI_NO_ANALYTICS='1'`); without it every CLI command sends OS, OS version and Python version (libs/cli/langgraph_cli/analytics.py:89-95). claude.ai, Claude Code, Hermes, Android: no direct install (it is a library).",
    "YOLO install": "YOLO (your own risk): skips the version pin (gets 1.2.22 from 2026-11-14, unreviewed), the venv and the CLI analytics opt-out.\npip install -U langgraph",
    "Install notes": "Safe, but ask the user before installing.\nWindows: `pip install -U langgraph` (README); set LANGGRAPH_CLI_NO_ANALYTICS=1 if you use the CLI. Android: no.",
-   "Last checked": "2026-11-15"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "lanshu-animated-architecture-diagram (cclank)",
@@ -5714,6 +5906,22 @@
    "Last checked": "2026-11-21"
   },
   {
+   "Name": "Magnitude local inference engine (magnitudedev)",
+   "Type": "app",
+   "Category": "AI, developer tools",
+   "Official URL": "https://magnitude.dev",
+   "GitHub repo": "https://github.com/magnitudedev/magnitude @ b073d20 (Apache-2.0)",
+   "Price": "Free, Apache-2.0 (LICENSE and README.md:89, checked 2026-12-02); models run locally",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @b073d20 (2026-12-02, checking a review bot's light read): safe with fixes. It serves on 127.0.0.1:10100 by default, OpenAI-compatible /inference/v1 and Anthropic-compatible /inference/anthropic, with no API key needed locally (cli/src/agent-docs/topics/headless.md:44-49). Engine telemetry is OpenTelemetry spans to a local collector only and a no-op without one (inference/engine/src/telemetry.rs:1-9); no product analytics library found. Auto-update is on by default: it downloads releases in the background and restarts itself (headless.md:224-231; packages/daemon-management/src/desktop-native/update-preferences.ts:24 defaults autoDownloadUpdates to true); updates are checked against a publisher key (packages/daemon-management/src/application-update/update-configuration.ts:6-12). README.md:37-38 offers curl | sh and irm | iex installers.",
+   "Safe install": "Safe install (fixes applied):\nWindows: install with the Windows x64 installer from magnitude.dev/download (README), not irm | iex. Before first use set \"autoDownloadUpdates\": false in %USERPROFILE%\\.magnitude\\\\config.json so updates install only when you run magnitude update install (headless.md:231). Keep the default 127.0.0.1 address and never open port 10100 to your network. Claude Code and Hermes: point them at http://127.0.0.1:10100/inference/anthropic or /inference/v1 (headless.md:47-48). Android, claude.ai: no.",
+   "YOLO install": "YOLO (your own risk): skips the installer route, auto-update off and localhost-only.\nirm https://magnitude.dev/install.ps1 | iex (README.md:38), leave updates on, expose the server to other devices.",
+   "Install notes": "Safe, but ask the user before installing.\nWindows desktop app or CLI with a GPU; connects to Claude Code and Hermes through local endpoints.",
+   "Last checked": "2026-12-02"
+  },
+  {
    "Name": "magpie (yetone)",
    "Type": "app",
    "Category": "research",
@@ -5759,7 +5967,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows or Claude Code: in a new folder, uv init manimations, cd manimations, uv add manim==0.22.1 (PyPI latest on 2026-11-15, Python 3.11+), or python -m venv .venv then .venv\\\\Scripts\\\\pip install manim==0.22.1. Install uv from winget (winget install astral-sh.uv), never the docs' iex/ExecutionPolicy Bypass one-liner. Add [CLI] notify_outdated_version = False to the project manim.cfg so it stops calling pypi.org on each render (_config/default.cfg line 12, cli/render/commands.py lines 127-155). Read every scene file before rendering: manim runs it as normal Python with your rights (utils/module_ops.py lines 40 and 64). Keep plugins empty. Check ./media before sharing (it keeps logs, TeX and frames). claude.ai: can draft scenes, can't render. Android: plays the output only. Hermes: same venv, run only reviewed scenes.",
    "YOLO install": "YOLO (your own risk): skips the version pin, the update-check opt-out and reading scenes first.\npip install manim",
    "Install notes": "CAUTION: review Safety reason and obtain specific installation approval first. Windows official docs: use an existing approved Python environment and python -m pip install manim, or with already-approved uv: uv init manimations ; cd manimations ; uv add manim. Documented only, NOT RUN. Native compiler/LaTeX prerequisites depend on chosen features; TeX optional for formulas. Use an isolated venv and disposable project, no secrets. Claude Code/Hermes write scene files and run manim only through their command tool, and only after your approval; no official MCP verified. claude.ai can draft Python but no local renderer access assumed. Android plays outputs, not a supported native rendering host.",
-   "Last checked": "2026-11-19"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "manim-skill",
@@ -5842,6 +6050,22 @@
    "Last checked": "2026-11-16"
   },
   {
+   "Name": "MarkItDown MCP (Microsoft)",
+   "Type": "MCP",
+   "Category": "research, Notion and productivity",
+   "Official URL": "https://pypi.org/project/markitdown-mcp/",
+   "GitHub repo": "https://github.com/microsoft/markitdown @ 9464516 (2026-12-02; packages/markitdown-mcp 0.0.1a8; MIT)",
+   "Price": "Free (MIT, PyPI, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @9464516 (2026-12-02): safe with fixes. convert_to_markdown takes file: URIs, so it reads any file the server can reach (packages/markitdown-mcp/src/markitdown_mcp/__main__.py:21); fix: run it in Docker with only one folder mounted read-only. HTTP mode must stay on 127.0.0.1 (README.md:4); fix: use stdio. Plugins off by default (MARKITDOWN_ENABLE_PLUGINS, __main__.py:51); keep it unset.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows: build the image from the pinned commit: git clone https://github.com/microsoft/markitdown && git -C markitdown checkout 946451657e8d93bb1fa6dacea90cae47e6a083d3 && docker build -t markitdown-mcp:0.0.1a8 markitdown/packages/markitdown-mcp; then claude mcp add markitdown -- docker run --rm -i --network none -v \"<folder>:/workdir:ro\" markitdown-mcp:0.0.1a8 (add network back only for http: URIs).\nHermes: same docker command in config.yaml mcp_servers.",
+   "YOLO install": "YOLO (your own risk): skips Docker, the read-only mount and the pin.\npip install markitdown-mcp && claude mcp add markitdown -- markitdown-mcp",
+   "Install notes": "Ask the user before installing. Docker needed for the safe path. Alpha version (0.0.1a8).",
+   "Last checked": "2026-12-02"
+  },
+  {
    "Name": "Mastra",
    "Type": "library",
    "Category": "developer tools, automation",
@@ -5887,7 +6111,7 @@
    "Safe install": "Safe install (fixes applied):\nUse the versions from the reviewed 194cc86, which is exactly release v2.2.0 (GitHub compare: identical). Windows Claude Code (Node 24+ for npx servers, src/filesystem/README.md:271; uv for Python ones): filesystem `claude mcp add fs -- cmd /c npx -y @modelcontextprotocol/server-filesystem@2.1.0 \"<one project folder>\"` (it only reaches folders you list; never list C:\\\\ or your whole user folder); memory `npx -y @modelcontextprotocol/server-memory@2.0.1` with MEMORY_FILE_PATH set to a file you choose (default is memory.jsonl inside the npx cache folder, src/memory/README.md:243); sequential thinking `@modelcontextprotocol/server-sequential-thinking@2.0.0`; everything `@modelcontextprotocol/server-everything@2.1.0` (test server only); fetch `uvx mcp-server-fetch==2026.10.28` without --ignore-robots-txt or --allow-private-ips (it obeys robots.txt and refuses private and metadata addresses by default, src/fetch/README.md:14,169-176); git `uvx mcp-server-git==2026.10.28 --repository <one repo>` (without --repository it reads and writes any repo it can reach, src/git/README.md:138); time `uvx mcp-server-time==2026.10.28`. Hermes: same commands with hermes mcp add. The repo calls them reference code, not production-ready (README.md:9). claude.ai and Android: no (local MCP).",
    "YOLO install": "YOLO (your own risk): skips the version pins (gets v2.4.0 from 2026-11-11, unreviewed), the folder and --repository limits.\nclaude mcp add memory -- cmd /c npx -y @modelcontextprotocol/server-memory (and the same unpinned for the others)",
    "Install notes": "Safe, but ask the user before installing.\nClaude Code: e.g. `npx -y @modelcontextprotocol/server-memory` or `pip install mcp-server-git` (README). Hermes: same commands with `hermes mcp add`. Android: no.",
-   "Last checked": "2026-11-15"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "mcp-builder (Anthropic)",
@@ -5903,7 +6127,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai: already built in on paid plans (anthropics/skills README.md:55), nothing to install.\nClaude Code (Windows): copy only skills/mcp-builder from reviewed commit ca45fc4 into ~/.claude/skills (HEAD is e4bb5d9 on 2026-11-16, not reviewed). The optional scripts/evaluation.py needs pip install anthropic mcp (scripts/requirements.txt) in its own venv, uses your ANTHROPIC_API_KEY from env (evaluation.py:228) and starts whatever -c/-a command you give it for stdio (evaluation.py:311-349, connections.py:76-84): only point it at your own server.\nHermes: copy the same folder into ~/.hermes/skills/<category>/mcp-builder/ (<category> = any folder name you choose).",
    "YOLO install": "YOLO (your own risk): skips copying only the one folder at the reviewed commit.\n/plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD, .claude-plugin/marketplace.json).",
    "Install notes": "Safe, but ask the user before installing.\nclaude.ai: already available on paid plans (anthropics/skills `README.md:55`).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (`.claude-plugin/marketplace.json`).",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "mcp-for-blender",
@@ -6530,6 +6754,22 @@
    "Last checked": "2026-11-17"
   },
   {
+   "Name": "muse-tan X reader (nyanshiba)",
+   "Type": "CLI",
+   "Category": "scraping, research",
+   "Official URL": "https://github.com/nyanshiba/muse-tan",
+   "GitHub repo": "https://github.com/nyanshiba/muse-tan @ d933b69 (MIT)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-02)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @d933b69 (2026-12-02): safe with fixes. x_thread.py (workspace/custom-connectors/custom.x_thread/bin/) uses only the Python standard library (lines 34-45) and reads cdn.syndication.twimg.com (line 51), an unofficial endpoint X can change or block. --direct-network (x_thread.py:999-1001) bypasses any proxy and resolves names over DNS-over-HTTPS. X_THREAD_DEBUG=1 writes logs to /tmp (x_thread.py:29-30). No shell=True, eval or exec in the repo. The rest of the repo is Muse-only: an Instagram embed scraper (README Notices says Instagram terms forbid it) and a mail-watcher hook polling every 300 s (custom-skills/muse_mail_watcher/SKILL.md:23).",
+   "Safe install": "Safe install (fixes applied):\nWindows + Claude Code: download only workspace/custom-connectors/custom.x_thread/bin/x_thread.py at commit d933b69 and run it with Python for single public posts; never pass --direct-network; leave X_THREAD_DEBUG unset; no polling or bulk crawling (README Notices). Skip the Instagram and mail-watcher parts. Android, claude.ai, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the single-file copy, the proxy rule and the no-polling rule.\nClone the whole repo at HEAD and use every skill, with --direct-network.",
+   "Install notes": "Safe, but ask the user before installing.\nSingle Python file (x_thread.py) for Claude Code on Windows; the connector itself is for Meta Muse.",
+   "Last checked": "2026-12-02"
+  },
+  {
    "Name": "n8n-skills (czlonkowski/n8n-skills)",
    "Type": "skill",
    "Category": "automation",
@@ -6656,6 +6896,22 @@
    "YOLO install": "",
    "Install notes": "claude.ai: add it at `claude.ai/customize/connectors` (or tap the Connect card Claude shows in chat).\nClaude Code: connectors added in `claude.ai` are available to Claude Code on the web.\nAndroid: the Claude app on the phone uses the same connector once it is added (a project: works from the phone).\nTip (2026-11-02, from a review bot, also true for the Notion API): table blocks keep their text in child table_row cells, so a reader that prints only rich_text shows README tables as empty; fetch the table rows too.\nTip (2026-11-06, from a project): to add a row to a table with update_content, replace the table's last row with itself plus the new row, with no blank line between them; a blank line leaves the new row outside the table as plain text with escaped bars — re-fetch the page and check.\nTip (2026-11-07, from a review bot): a script that reads blocks through the Notion API must turn a Notion page URL into the bare page id first; the blocks API answers HTTP 400 to a raw URL.",
    "Last checked": "2026-11-14"
+  },
+  {
+   "Name": "Notion MCP server (local, makenotion)",
+   "Type": "MCP",
+   "Category": "Notion and productivity",
+   "Official URL": "https://www.npmjs.com/package/@notionhq/notion-mcp-server",
+   "GitHub repo": "https://github.com/makenotion/notion-mcp-server @ cf16e5c (2026-10-29; npm 2.6.1; MIT)",
+   "Price": "Free (MIT, npm, checked 2026-12-02)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @cf16e5c (2026-12-02): safe with fixes. No telemetry in src. It holds a Notion integration token with every capability you grant (README.md:327); fix: a separate integration with read-only content capability, shared only to the pages it needs, token in NOTION_TOKEN as a secret. Skip is for fit and lack of support, not risk.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code: claude mcp add notionApi -e NOTION_TOKEN=<secret> -- npx -y @notionhq/notion-mcp-server@2.6.1 (read-only integration, shared to named pages only). Prefer the Notion connector instead.",
+   "YOLO install": "YOLO (your own risk): skips the read-only integration and the pin.\nclaude mcp add notionApi -e NOTION_TOKEN=<token> -- npx -y @notionhq/notion-mcp-server",
+   "Install notes": "Ask the user before installing. Remote Notion MCP docs: https://developers.notion.com/docs/mcp",
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Nous Portal hosted connectors",
@@ -6960,6 +7216,22 @@
    "YOLO install": "Not offered.",
    "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
    "Last checked": "2026-11-17"
+  },
+  {
+   "Name": "OpenAEO (wespreadjam)",
+   "Type": "plugin",
+   "Category": "research, building a site",
+   "Official URL": "https://github.com/wespreadjam/openaeo",
+   "GitHub repo": "https://github.com/wespreadjam/openaeo @ c2ceed6 (MIT; plugin v1.2.1)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-02); audits use your Claude usage",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @c2ceed6 (2026-12-02): safe with fixes. No hooks (.claude-plugin/plugin.json). site_check.py fetches only the domain you give it, with normal TLS checks (skills/openaeo/scripts/site_check.py:62,75-78). jam_handoff.py builds a request file and has no network call. SKILL.md:65 runs one claude -p per buyer question (20-30 per audit) from an empty temp folder, which uses your Claude usage; SKILL.md:142 adds one labelled ad for the maker (Jam) at the end of the report; SKILL.md:30 asks before anything that costs money, posts, emails or changes the live site.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): claude plugin marketplace add wespreadjam/openaeo, then claude plugin install openaeo@jam; check that the installed copy is at c2ceed6 and say no to plugin updates until a new review. Run an audit only when you want one (20-30 claude -p calls); skip the Jam handoff step. claude.ai, Android, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the commit check and the update hold.\nclaude plugin marketplace add wespreadjam/openaeo and claude plugin install openaeo@jam, updates on.",
+   "Install notes": "Safe, but ask the user before installing.\nClaude Code plugin: claude plugin marketplace add wespreadjam/openaeo, then claude plugin install openaeo@jam.",
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "OpenAI Agents SDK",
@@ -7439,7 +7711,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): claude mcp add --transport http perplexity https://api.perplexity.ai/mcp, then /mcp and sign in with Perplexity (OAuth), so no API key sits in a config file. Every tool call is billed to the account or API organization you pick at sign-in (Perplexity docs); that cost will happen on each search.\nclaude.ai: add https://api.perplexity.ai/mcp as a custom connector and sign in with Perplexity.",
    "YOLO install": "",
    "Install notes": "Claude Code: `claude mcp add --transport http perplexity https://api.perplexity.ai/mcp`, then run `/mcp` and sign in (Perplexity docs); never paste a Perplexity API key into chat, add it as a secret/env var.\n[claude.ai](http://claude.ai): add `https://api.perplexity.ai/mcp` as a custom connector and sign in with Perplexity (Perplexity docs).",
-   "Last checked": "2026-11-17"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Phone Harness",
@@ -7599,7 +7871,7 @@
    "Safe install": "Safe install (fixes applied):\n/plugin marketplace add OthmanAdi/planning-with-files#51bf62d, /plugin install; plan files only in repos you control; review their git diff before each session; Hermes: copy .hermes/skills from the same commit.",
    "YOLO install": "YOLO (your own risk): skips the pin and the diff check.\nInstall from main and let any tool write the plan files.",
    "Install notes": "Ask the user before installing.\nClaude Code: per its README.\nHermes: the repo ships a `.hermes/skills` copy.",
-   "Last checked": "2026-11-17"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Playwright + Chromium",
@@ -7612,10 +7884,10 @@
    "Safety verdict": "safe",
    "Safety basis": "Code read",
    "Safety reason": "Claude (a project tool scout, 2026-10-31): safe ('Yes: local'). Runs locally in the project container to test a project app; no risks recorded. a review bot listed Playwright among official apps it did not audit .",
-   "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): `py -m venv .venv`, `.venv\\Scripts\\pip install playwright==1.65.2` (PyPI latest, checked 2026-11-14), then `.venv\\Scripts\\playwright install chromium` so only Chromium downloads, not every browser (Playwright docs: `playwright install <browser>`). a project container: same commands inside the container; they last one session.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): py -m venv .venv, .venv\\\\Scripts\\\\pip install playwright==1.65.3 (security release of 2026-12-01: bundled cross-spawn 7.0.6 to 7.1.0 for an advisory and Node.js 26.14.0, per the playwright-python v1.65.3 release notes; PyPI latest, checked 2026-12-02), then .venv\\\\Scripts\\\\playwright install chromium so only Chromium downloads, not every browser (Playwright docs: playwright install <browser>). a project container: same commands inside the container; they last one session.",
    "YOLO install": "YOLO (your own risk): skips the venv and version pin, and downloads every browser.\npip install playwright\nplaywright install",
    "Install notes": "Claude Code: `pip install playwright` (PyPI), then `playwright install` to download the browsers (official Playwright docs); in a project container, installs last one session.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Playwright CLI",
@@ -7647,7 +7919,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code: claude mcp add playwright -- npx @playwright/mcp@<exact version npm shows today> (pinned instead of @latest; official package @playwright/mcp by Microsoft). It drives a real browser, so do not sign it in to accounts you do not want the agent to use.",
    "YOLO install": "YOLO (your own risk): skips the version pin.\nclaude mcp add playwright npx @playwright/mcp@latest (package README on npm).",
    "Install notes": "Claude Code: `claude mcp add playwright npx @playwright/mcp@latest` (from the package README on npm; `@latest` is unpinned)",
-   "Last checked": "2026-11-17"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "plotbeat (DbgKinggg)",
@@ -7856,6 +8128,22 @@
    "YOLO install": "Not offered.",
    "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nRepo not confirmed: do not install from a search result; ask for the exact repo link first.",
    "Last checked": "2026-11-15"
+  },
+  {
+   "Name": "prompt-cache-control mod (aitmpl)",
+   "Type": "plugin",
+   "Category": "developer tools",
+   "Official URL": "https://www.aitmpl.com/component/mods/observability/prompt-cache-control",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02): safe with fixes. No network or shell calls; it only reads the session transcript ($.fs.read, hooks/prompt-cache-control.tsx:144,163). Runs inside Claude Code like every mod; fix: claude plugin validate before copying and keep the pinned copy.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows (terminal, 2.1.287+): git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; claude plugin validate cct/cli-tool/components/mods/observability/prompt-cache-control; cp -r cct/cli-tool/components/mods/observability/prompt-cache-control .claude/skills/. Kill switch \"disableAllHooks\": true.",
+   "YOLO install": "YOLO (your own risk): skips validate and the commit pin.\nnpx claude-code-templates@latest --mod observability/prompt-cache-control",
+   "Install notes": "Ask the user before installing. /cache opens its pane.",
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "promptfoo",
@@ -8287,7 +8575,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows, PowerShell): `$env:DISABLE_TELEMETRY=1; npx skills@1.8.1 add remotion-dev/skills` (README:12; pinned installer version, npm latest checked 2026-11-14; DISABLE_TELEMETRY stops the skills CLI install telemetry to skills.sh, a review, #70). The voiceover guide defaults to paid ElevenLabs: say which voice tool to use. For-profit company with 4+ employees: get the Remotion company license first.",
    "YOLO install": "YOLO (your own risk): skips the installer version pin and the telemetry switch.\nnpx skills add remotion-dev/skills",
    "Install notes": "Claude Code: `npx skills add remotion-dev/skills` (README:12). `npx skills` is an unpinned installer, and the skills CLI sends install telemetry to `skills.sh` unless `DISABLE_TELEMETRY` is set .",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "Remotion Claude Code plugin (official)",
@@ -8480,6 +8768,22 @@
    "YOLO install": "YOLO (your own risk): skips the version pin.\nclaude mcp add roadmap \"npx -y roadmap-skill\"",
    "Install notes": "Safe, but ask the user before installing.\nWindows: Claude Desktop or Claude Code MCP entry `npx -y roadmap-skill` (`README.md:87`), needs Node. claude.ai and Android: no (local MCP). Hermes: plain MCP server, untested.",
    "Last checked": "2026-11-15"
+  },
+  {
+   "Name": "roblox-reels-skill (playlikemen)",
+   "Type": "skill",
+   "Category": "generating videos, 3D and games",
+   "Official URL": "https://playlikemen.github.io/roblox-reels-skill/",
+   "GitHub repo": "https://github.com/playlikemen/roblox-reels-skill @ fd5397d (MIT; plugin v1.1.0; bundles 5 third-party MIT skills)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-02); ElevenLabs voice in cartoon-3d-short uses your credits",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @fd5397d (2026-12-02): safe with fixes. Scripts run only local tools (ffmpeg, Remotion, Python); the preview server binds 127.0.0.1 (templates/reels-site/server.mjs:19). Risks and fixes: 1) install.sh pulls the latest main on every run (install.sh:11); fix: clone and copy at the pinned commit. 2) The three MP3s in skills/roblox-reels/assets/audio have no licence (THIRD_PARTY_NOTICES.md \"Audio\"); fix: delete them and use CC0 sounds (SFX Kit) or your own. 3) cartoon-3d-short's eleven_voice.py sends each script line to api.elevenlabs.io and spends credits, reading ELEVENLABS_API_KEY from the environment or a .env file (templates/scripts/eleven_voice.py:32-45); fix: use the local Kokoro voice (roblox-reels/scripts/tts.py), or keep the key in an environment variable and never in .env. 4) minecraft-story/scripts/install.mjs writes sub-agents with PreToolUse hooks into ~/.claude/agents (install.mjs:14-26, agents/*.md:6-11); fix: run it with --dry first and use --dest .claude/agents inside the project. 5) template package.json uses ^ version ranges; fix: npm install --ignore-scripts --save-exact.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code: git clone https://github.com/playlikemen/roblox-reels-skill, git -C roblox-reels-skill checkout fd5397d, copy only the skills you want into the project's .claude/skills (not install.sh). Delete skills/roblox-reels/assets/audio/*.mp3 and use CC0 audio. Use the local Kokoro voice; skip eleven_voice.py or keep ELEVENLABS_API_KEY in an environment variable. For minecraft-story: node scripts/install.mjs --dry, then --dest .claude/agents. In templates: npm install --ignore-scripts --save-exact. claude.ai, Android, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the pin, the audio swap, the key rule and the agent-folder rule.\ncurl -fsSL https://raw.githubusercontent.com/playlikemen/roblox-reels-skill/main/install.sh | bash, or /plugin marketplace add playlikemen/roblox-reels-skill then /plugin install roblox-reels@roblox-reels.",
+   "Install notes": "Safe, but ask the user before installing.\nClaude Code skills; needs Node 20+, Python and ffmpeg on the PC. Video-game themed (Roblox and Minecraft are their owners' trademarks; the project is not affiliated, THIRD_PARTY_NOTICES.md).",
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "robosuite",
@@ -8706,6 +9010,22 @@
    "Last checked": "2026-11-19"
   },
   {
+   "Name": "secret-redactor mod (aitmpl)",
+   "Type": "plugin",
+   "Category": "security, developer tools",
+   "Official URL": "https://www.aitmpl.com/component/mods/security/secret-redactor",
+   "GitHub repo": "https://github.com/davila7/claude-code-templates @ 26a999b (committed 2026-12-02 16:16 ET; npm claude-code-templates 1.33.1; MIT)",
+   "Price": "Free (MIT, github.com/davila7/claude-code-templates LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @26a999b (2026-12-02): safe with fixes. No network; one tool.call hook. Built-in patterns cover AWS, Anthropic, OpenAI, GitHub, Google, Stripe, Slack, JWT, private keys (hooks/secret-redactor.ts:36-44) but not Notion, Firecrawl or ElevenLabs keys; fix: add them in the patterns option. Withholds output if redaction fails (README).",
+   "Safe install": "Safe install (fixes applied):\nClaude Code / Windows (terminal, 2.1.287+): git init cct && git -C cct fetch --depth 1 https://github.com/davila7/claude-code-templates 26a999b59e82b07c191652b4c2b782c841976fff && git -C cct checkout FETCH_HEAD; claude plugin validate cct/cli-tool/components/mods/security/secret-redactor; cp -r cct/cli-tool/components/mods/security/secret-redactor .claude/skills/; in ~/.claude/settings.json add \"pluginConfigs\": \\{\"secret-redactor@skills-dir\": \\{\"options\": \\{\"patterns\": \"\\\\\\\\bntn_[A-Za-z0-9]\\{40,\\}\\\\\\\\b,\\\\\\\\bfc-[0-9a-f]\\{32\\}\\\\\\\\b,\\\\\\\\bsk_[0-9a-f]\\{48\\}\\\\\\\\b\"\\}\\}\\}.",
+   "YOLO install": "YOLO (your own risk): skips validate, the commit pin and the extra patterns.\nnpx claude-code-templates@latest --mod security/secret-redactor",
+   "Install notes": "Ask the user before installing. Options are read from user settings only (mods/README.md \"Options\").",
+   "Last checked": "2026-12-02"
+  },
+  {
    "Name": "Senpi plugin",
    "Type": "plugin",
    "Category": "Hermes add-ons, finance",
@@ -8738,6 +9058,38 @@
    "Last checked": "2026-12-01"
   },
   {
+   "Name": "Serena (oraios, semantic code MCP)",
+   "Type": "MCP",
+   "Category": "coding, developer tools",
+   "Official URL": "https://github.com/oraios/serena",
+   "GitHub repo": "https://github.com/oraios/serena @ 46f5dca (2026-11-27; PyPI serena-agent 2.1.0; MIT)",
+   "Price": "Free (MIT, github.com, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @46f5dca (2026-12-02): safe with fixes. Ships execute_shell_command (src/serena/tools/cmd_tools.py:27); fix: excluded_tools: [execute_shell_command] in serena_config.yml. Dashboard opens on launch (serena_config.template.yml:52-65); fix: web_dashboard_open_on_launch: false (binds 127.0.0.1, line 86). Fetches language servers on first use (src/solidlsp/language_servers/common.py); fix: run it in the cloud session.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code: claude mcp add serena -- uvx --from git+https://github.com/oraios/serena@46f5dca7a0847be965bee988b4efa3ca14cedb3b serena start-mcp-server --context claude-code --project \"$(pwd)\"; then in ~/.serena/serena_config.yml set excluded_tools: [execute_shell_command] and web_dashboard_open_on_launch: false.",
+   "YOLO install": "YOLO (your own risk): skips the shell-tool exclusion, the dashboard setting and the commit pin.\nclaude mcp add serena -- uvx --from git+https://github.com/oraios/serena serena start-mcp-server --context claude-code --project \"$(pwd)\"",
+   "Install notes": "Ask the user before installing. Config template: src/serena/resources/serena_config.template.yml.",
+   "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "SFX Kit (wyzowl)",
+   "Type": "dataset",
+   "Category": "voice and audio, generating videos",
+   "Official URL": "https://huggingface.co/datasets/wyzowl/sfx-kit",
+   "GitHub repo": "https://github.com/wyzowl/sfx-kit @ 92780e7 (CC0 1.0)",
+   "Price": "Free, CC0 1.0 (LICENSE, checked 2026-12-02)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki read @92780e7 (2026-12-02): safe, no fix needed. The repo holds only data: 320 WAV files, sounds.json, sounds.schema.json, analysis.json, catalogue.md, GUIDE.md and README.md; no scripts, no install step, no network calls (file list at the pinned commit). Licence is CC0 1.0 (LICENSE:1-3, README.md:9), so no credit is needed in videos.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code, Windows, Hermes: git clone https://github.com/wyzowl/sfx-kit, then git -C sfx-kit checkout 92780e7, and point the agent at GUIDE.md and sounds.json. Data only, nothing to run. claude.ai, Android: not needed.",
+   "YOLO install": "YOLO (your own risk): skips the pinned commit.\ngit clone https://github.com/wyzowl/sfx-kit and use the latest main.",
+   "Install notes": "Safe, but ask the user before installing.\nPlain files: clone the repo or download the Hugging Face dataset; agents read GUIDE.md, catalogue.md and sounds.json.",
+   "Last checked": "2026-12-02"
+  },
+  {
    "Name": "sgp4 (python-sgp4)",
    "Type": "library",
    "Category": "research, developer tools",
@@ -8767,7 +9119,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows (Node.js), in your project folder: `npx shadcn@4.23.0 init`, then `npx shadcn@4.23.0 add <component>`. 4.23.0 (2026-10-27) is the newest CLI; the 15 commits from it to the reviewed 4aaea19 change no packages/shadcn files (GitHub compare), so it is the reviewed CLI and MCP code; the npm package has no install script. Components are copied into your project as source: look at the git diff before you commit. Add only the official registry or registries you trust; a third-party registry's files land in your project the same way. Claude Code: `claude mcp add shadcn -- cmd /c npx -y shadcn@4.23.0 mcp` (pinned, not shadcn@latest; MCP server in packages/shadcn/src/mcp/index.ts). Hermes: same command with hermes mcp add. claude.ai and Android: no.",
    "YOLO install": "YOLO (your own risk): skips the version pin.\nnpx shadcn@latest init, and npx shadcn@latest mcp for Claude Code",
    "Install notes": "Safe, but ask the user before installing.\nWindows: `npx shadcn init`, then `npx shadcn add [component]` (package README). Claude Code: add the shadcn MCP server (pin the version). Hermes: same MCP over `hermes mcp add`. Android: no.",
-   "Last checked": "2026-11-15"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "shazamio",
@@ -8831,7 +9183,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai (Windows browser and Android app): built in and already enabled; nothing to install. Claude Code (Windows): `/plugin install skill-creator@claude-plugins-official` (Claude Code docs) from Anthropic's official marketplace only. Review each skill it writes before you keep it.",
    "YOLO install": "",
    "Install notes": "[claude.ai](http://claude.ai): built in; nothing to install (already enabled).\nClaude Code: `/plugin install skill-creator@claude-plugins-official` (Claude Code docs, [https://code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills))",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "skill-video-studio (aaitor)",
@@ -9407,7 +9759,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai: already built in on paid plans (anthropics/skills README.md:55), nothing to install.\nClaude Code (Windows): copy only skills/theme-factory from reviewed commit ca45fc4 into ~/.claude/skills (HEAD is newer and not reviewed). Text, theme files and a PDF; no scripts.\nHermes: copy the same folder into ~/.hermes/skills/<category>/theme-factory/ (<category> = any folder name you choose).",
    "YOLO install": "YOLO (your own risk): skips copying only the one folder at the reviewed commit.\n/plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD).",
    "Install notes": "claude.ai: already available on paid plans (anthropics/skills README); turn skills on as in Anthropic's \"Using skills in Claude\" help article (https://support.claude.com/en/articles/12512180-using-skills-in-claude).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (README; this plugin bundles 12 example skills).",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "thinking-orbs (Jakub Antalik)",
@@ -9535,7 +9887,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai connector as connected. Claude Code: deny mcp__TinyFish__top_up_wallet and Bash(npx @tiny-fish/cli*) in settings.json; env DO_NOT_TRACK=1 (safe-defaults); never run /tinyfish:doctor; no IG/TikTok logins in its browser.",
    "YOLO install": "YOLO (your own risk): skips the wallet deny and the doctor block.\nInstall the plugin as its README says and allow every tool.",
    "Install notes": "Ask the user before installing. claude.ai connector as connected. Claude Code: deny mcp__TinyFish__top_up_wallet and Bash(npx @tiny-fish/cli*) in settings.json; env DO_NOT_TRACK=1 (safe-defaults); never run /tinyfish:doctor; no IG/TikTok logins in its browser.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "TokenEconomizer (Microsoft)",
@@ -9663,7 +10015,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code: from a clone checked out at `11e37a7`, copy only the skills you want: `cp -R tstack/skills/\\{full-stop,full-send,file-pr,babysit-pr,sol-loop,leaving-pr-comments\\} ~/.claude/skills/`. Keep these deny rules in settings.json: `\"permissions\": \\{\"deny\": [\"Bash(gh pr merge:*)\", \"mcp__github__merge_pull_request\"]\\}`. Also use the shared settings file github.com/onelostmaster/skills-wiki/blob/main/safe-defaults/claude-settings.json. Needs `gh` and `python3`. Re-review before bumping the pin.",
    "YOLO install": "YOLO (your own risk): skips the commit pin and the deny rules that block `gh pr merge` and the GitHub MCP merge tool, so full-send can merge PRs and force-push.\nCopy the skills as the README says, without those deny rules.",
    "Install notes": "Ask the user first. Copy only the skills you want: `cp -R tstack/skills/{full-stop,full-send,file-pr,babysit-pr,sol-loop,leaving-pr-comments} ~/.claude/skills/`. full-stop pulls full-send in as a dependency (README), so pair it with these settings.json deny rules: `\"permissions\": {\"deny\": [\"Bash(gh pr merge:*)\", \"mcp__github__merge_pull_request\"]}`. Needs `gh auth login` and python3.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "TubeAlfred YouTube plugin",
@@ -10431,7 +10783,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai (Windows browser and Android app): built in; nothing to install. Claude Code (Windows): `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (anthropics/skills README:36-48; web-artifacts-builder is in example-skills, .claude-plugin/marketplace.json:40; HEAD 1780c5e read 2026-11-14). The skill's scripts/init-artifact.sh runs `npm install -g pnpm` when pnpm is missing (lines 34-36), a global install: have pnpm on PATH first (`winget install -e --id pnpm.pnpm`) so it never runs. The script then installs Vite, Tailwind and shadcn/ui packages from npm into the new project folder only (lines 59-79, 272-273); it needs bash (Git Bash on Windows).",
    "YOLO install": "YOLO (your own risk): skips installing pnpm yourself first, so the script runs `npm install -g pnpm` globally.\n`/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills`",
    "Install notes": "claude.ai: built in; nothing to install (already enabled in a project project).\nClaude Code: /plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (anthropics/skills README:36-48, checked 2026-11-14). scripts/init-artifact.sh:34-36 runs npm install -g pnpm when pnpm is missing; install pnpm first to avoid the global install.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "web-quality-skills",
@@ -10463,7 +10815,7 @@
    "Safe install": "Safe install (fixes applied):\nclaude.ai: already built in on paid plans (anthropics/skills README.md:55).\nClaude Code (Windows): /plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills, .claude-plugin/marketplace.json), or copy only skills/webapp-testing from reviewed commit ca45fc4 into ~/.claude/skills. Fix: scripts/with_server.py:68-71 runs the --server command with shell=True, so only pass your own dev-server commands, never text from a web page or issue. Needs Playwright (pip install playwright, then playwright install chromium). Reviewed commit ca45fc4; HEAD e4bb5d9 not reviewed.",
    "YOLO install": "YOLO (your own risk): skips copying only the one folder.\nInstall the whole example-skills plugin.",
    "Install notes": "Safe, but ask the user before installing.\nclaude.ai: already available on paid plans (anthropics/skills `README.md:55`).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` (`.claude-plugin/marketplace.json`).",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-02"
   },
   {
    "Name": "WebBrain browser agent (webbrain-one)",

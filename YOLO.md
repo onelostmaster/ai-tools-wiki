@@ -36,6 +36,22 @@ pip install -U agno with defaults.
 - [aipacking (zhouyuechuan2025-ui)](tools/aipacking-zhouyuechuan2025-ui.md): YOLO (your own risk): skips the pinned commit and the git-diff review. Codex: '$skill-installer' from https://github.com/zhouyuechuan2025-ui/aipacking/tree/main/skills/aipacking (docs/AIPACKING.md:10).
 - [AiSOC (beenuar/AiSOC)](tools/aisoc-beenuar-aisoc.md): YOLO (your own risk): skips the clone route.
 Run the iwr | iex one-liner from the README.
+- [aitmpl agents (424 subagent prompts, Claude Code Templates)](tools/aitmpl-agents-424-subagent-prompts-claude-code-templates.md): YOLO (your own risk): skips the read-through and the commit pin.
+npx claude-code-templates@latest --agent <category>/<name>
+- [aitmpl commands (288 slash commands, Claude Code Templates)](tools/aitmpl-commands-288-slash-commands-claude-code-templates.md): YOLO (your own risk): skips the allowed-tools edit and the commit pin.
+npx claude-code-templates@latest --command <category>/<name>
+- [aitmpl hooks (65 hook recipes, Claude Code Templates)](tools/aitmpl-hooks-65-hook-recipes-claude-code-templates.md): YOLO (your own risk): skips the read-through, the stdin rewrite and the smart-commit exclusion.
+npx claude-code-templates@latest --hook <category>/<name>
+- [aitmpl loops (18 /loop recipes, Claude Code Templates)](tools/aitmpl-loops-18-loop-recipes-claude-code-templates.md): YOLO (your own risk): skips the component check.
+npx claude-code-templates@latest --loop <category>/<name>
+- [aitmpl MCP configs (177 MCP server configs, Claude Code Templates)](tools/aitmpl-mcp-configs-177-mcp-server-configs-claude-code-templa.md): YOLO (your own risk): skips the per-server review, the pin and the token move.
+npx claude-code-templates@latest --mcp <category>/<name>
+- [aitmpl mods (51 Claude Code mods, Claude Code Templates)](tools/aitmpl-mods-51-claude-code-mods-claude-code-templates.md): YOLO (your own risk): skips validate and the commit pin.
+npx claude-code-templates@latest --mod <category>/<name>
+- [aitmpl settings (88 settings.json presets, Claude Code Templates)](tools/aitmpl-settings-88-settings-json-presets-claude-code-templat.md): YOLO (your own risk): skips the hand merge and the preset exclusions.
+npx claude-code-templates@latest --setting <category>/<name>
+- [aitmpl skills (990 skills, Claude Code Templates)](tools/aitmpl-skills-990-skills-claude-code-templates.md): YOLO (your own risk): skips the read-through, the allowed-tools edit and the commit pin.
+npx claude-code-templates@latest --skill <category>/<name>
 - [algorithmic-art (Anthropic)](tools/algorithmic-art-anthropic.md): YOLO (your own risk): skips copying only the one folder at the reviewed commit.
 /plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD).
 - [aliang-knowledge-video (aliangSSS)](tools/aliang-knowledge-video-aliangsss.md): YOLO (your own risk): skips the commit pin, the per-project venv and the lockfile step.
@@ -123,6 +139,8 @@ The CLI curl|sh one-liner from https://cap.so/docs/installation.
 - [career-ops](tools/career-ops.md): YOLO (your own risk): skips the pinned checkout, the lockfile and the update no. Claude Code: /plugin marketplace add career-ops-hq/career-ops then /plugin install career-ops@career-ops (README); the SessionStart hook then npm-installs floating ^ versions whenever they change, and you may accept updates.
 - [caveman](tools/caveman.md): YOLO (your own risk): skips the pin, telemetry off and the setup ban.
 curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v4.1.0/install.sh | bash and run /caveman-setup.
+- [cc-arcade (terminal games mod)](tools/cc-arcade-terminal-games-mod.md): YOLO (your own risk): skips validate and the commit pin.
+npx claude-code-templates@latest --mod games/cc-arcade
 - [Chatterbox (Resemble AI)](tools/chatterbox-resemble-ai.md): YOLO (your own risk): skips the venv and version pin.
 pip install chatterbox-tts into your main Python.
 - [Chatwoot](tools/chatwoot.md): YOLO (your own risk): skips the telemetry check.
@@ -131,6 +149,8 @@ Same Docker steps with the template defaults apart from the passwords.
 git clone https://github.com/codie1982/chorono-editor.git
 npm install
 npm run dev
+- [Chrome DevTools MCP (Google)](tools/chrome-devtools-mcp-google.md): YOLO (your own risk): skips the stats, CrUX and update-check opt-outs, the isolated profile and the pin.
+claude mcp add chrome-devtools -- npx chrome-devtools-mcp@latest
 - [cinetic](tools/cinetic.md): YOLO (your own risk): skips the commit pin and the manual copy.
 /plugin marketplace add Leonxlnx/cinetic then /plugin install cinetic@cinetic, or npx skills add Leonxlnx/cinetic#v1.5.1 (docs/setup.md; HEAD or the tag, not the reviewed commit).
 - [Claude Animated Shorts (cartoon-3d-short)](tools/claude-animated-shorts-cartoon-3d-short.md): YOLO (your own risk): skips the edits and the private references rule.
@@ -139,6 +159,8 @@ Copy the folder as is.
 git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game and run /start at HEAD (README), daily update check on.
 - [Claude Code Mods (official feature)](tools/claude-code-mods-official-feature.md): YOLO (your own risk): skips validate and the pin.
 Install any mod Claude writes or a marketplace offers.
+- [Claude Code Templates (aitmpl.com catalog + claude-code-templates CLI)](tools/claude-code-templates-aitmpl-com-catalog-claude-code-templat.md): YOLO (your own risk): skips the tracking opt-out and the commit pin.
+npx claude-code-templates@latest --agent <category/name> (or --command, --mcp, --setting, --hook, --skill, --mod, --loop, --plugin).
 - [Claude in Chrome](tools/claude-in-chrome.md): YOLO (your own risk): skips per-action approval.
 'Automatically approve' mode in your main Chrome profile.
 - [Claude Quickstarts](tools/claude-quickstarts.md): YOLO (your own risk): skips the commit pin, Docker isolation, the no-extra-mounts rule, and skipping Managed Agents and macOS-native samples.
@@ -284,6 +306,8 @@ Install from the marketplace as the README says.
 Install from getartcraft.com, open your real files and accept in-app updates.
 - [find-skills (vercel-labs/skills)](tools/find-skills-vercel-labs-skills.md): YOLO (your own risk): skips the deny and telemetry off.
 npx skills add vercel-labs/skills@find-skills -g -y.
+- [foleykit (rudqlsdla)](tools/foleykit-rudqlsdla.md): YOLO (your own risk): skips the pin, self-hosted audio and the repo copy of the skill.
+pip install "git+https://github.com/rudqlsdla/foleykit", npx shadcn add the site registry files, download skill.zip from the site.
 - [FreeLLMAPI (tashfeenahmed/freellmapi)](tools/freellmapi-tashfeenahmed-freellmapi.md): YOLO (your own risk): skips the pin and the one-account rule.
 curl -fsSL https://freellmapi.co/install.sh | bash on :latest and pool as many keys as you like.
 - [FreeToken (FlashML-org/FreeToken)](tools/freetoken-flashml-org-freetoken.md): YOLO (your own risk): skips the pin and the n answers.
@@ -430,6 +454,8 @@ Run the evaluation scripts on the host as the README shows.
 npm install github:pajama-studio/lowpoly-tree-generator.
 - [LTX-Video (Lightricks)](tools/ltx-video-lightricks.md): YOLO (your own risk): skips the commit pin and the enhance_prompt-off rule.
 Windows: pip install -e .[inference] from the latest clone and use enhance_prompt; the prompt-enhancer model's remote code runs on your PC.
+- [Magnitude local inference engine (magnitudedev)](tools/magnitude-local-inference-engine-magnitudedev.md): YOLO (your own risk): skips the installer route, auto-update off and localhost-only.
+irm https://magnitude.dev/install.ps1 | iex (README.md:38), leave updates on, expose the server to other devices.
 - [make-sfx](tools/make-sfx.md): YOLO (your own risk): skips the version pin and the dedicated output folder.
 npx -y make-sfx-mcp (README), newest npm version on every start.
 - [Manim Community (animation engine)](tools/manim-community-animation-engine.md): YOLO (your own risk): skips the version pin, the update-check opt-out and reading scenes first.
@@ -439,6 +465,8 @@ git clone https://github.com/Yusuke710/manim-skill and install the README packag
 - [ManiSkill](tools/maniskill.md): YOLO (your own risk): skips the separate venv, version pin and asset folder: pip install --upgrade mani_skill torch (README.md:34-36) into your main Python, assets in ~/.maniskill.
 - [marketingskills (coreyhaines31)](tools/marketingskills-coreyhaines31.md): YOLO (your own risk): skips picking folders at the reviewed commit.
 /plugin marketplace add coreyhaines31/marketingskills, then install marketing-skills (all 53 skills, README.md:158-166), or npx skills add coreyhaines31/marketingskills -a claude-code (README.md:155).
+- [MarkItDown MCP (Microsoft)](tools/markitdown-mcp-microsoft.md): YOLO (your own risk): skips Docker, the read-only mount and the pin.
+pip install markitdown-mcp && claude mcp add markitdown -- markitdown-mcp
 - [Mastra](tools/mastra.md): YOLO (your own risk): skips the version pins (gets 1.39.0 / core 1.83.0 from 2026-11-12, unreviewed); telemetry stays off only if you still set MASTRA_TELEMETRY_DISABLED=1.
 npm create mastra@latest
 - [MCP for Unity (CoplayDev)](tools/mcp-for-unity-coplaydev.md): YOLO (your own risk): skips the pin, telemetry off and the tool-group limit.
@@ -486,6 +514,8 @@ npx skills add YahyaLendani/motionbrief-claude-skills (README Quick start; third
 pip install moviepy
 - [MuJoCo (Google DeepMind)](tools/mujoco-google-deepmind.md): YOLO (your own risk): skips the venv and the version pin.
 pip install mujoco (README.md:93)
+- [muse-tan X reader (nyanshiba)](tools/muse-tan-x-reader-nyanshiba.md): YOLO (your own risk): skips the single-file copy, the proxy rule and the no-polling rule.
+Clone the whole repo at HEAD and use every skill, with --direct-network.
 - [n8n-skills (czlonkowski/n8n-skills)](tools/n8n-skills-czlonkowski-n8n-skills.md): YOLO (your own risk): skips the pin and self-hosting.
 Install from main and use the hosted n8n-mcp.
 - [Neat Icons (SVG library and paid MCP)](tools/neat-icons-svg-library-and-paid-mcp.md): YOLO (your own risk): skips the free-files-only rule and connects the paid hosted MCP.
@@ -494,6 +524,8 @@ claude mcp add --transport http neat-icons https://mcp.neaticons.com/mcp --heade
 `npx skills add AnIT012/nihongo -g -a claude-code` then `echo '@~/.claude/skills/nihongo/ALWAYS.md' >> ~/.claude/CLAUDE.md` (README.md:31-32). Optional: copy `examples/hooks/claude-code-hook.json` into Claude Code hooks, and `pip install "git+https://github.com/AnIT012/nihongo.git@v3.0.0"`.
 - [notebooklm-py (teng-lin)](tools/notebooklm-py-teng-lin.md): YOLO (your own risk): skips the spare account and the login limits.
 Import cookies from your main browser account.
+- [Notion MCP server (local, makenotion)](tools/notion-mcp-server-local-makenotion.md): YOLO (your own risk): skips the read-only integration and the pin.
+claude mcp add notionApi -e NOTION_TOKEN=<token> -- npx -y @notionhq/notion-mcp-server
 - [NumPy](tools/numpy.md): YOLO (your own risk): skips the venv and the version pin.
 pip install numpy
 - [Obsidian](tools/obsidian.md): YOLO (your own risk): skips Restricted mode.
@@ -516,6 +548,8 @@ Windows: pnpm install && pnpm dev, or the hosted openhiggsfield.ai with your key
 Use the compose file as shipped (v1-latest image, ports open to your network), still with your own key and password in .env.
 - [Open WebUI](tools/open-webui.md): YOLO (your own risk): skips the 0.12.5 pin, OFFLINE_MODE, the localhost bind and the no-plugins rule.
 The README Docker command: docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main.
+- [OpenAEO (wespreadjam)](tools/openaeo-wespreadjam.md): YOLO (your own risk): skips the commit check and the update hold.
+claude plugin marketplace add wespreadjam/openaeo and claude plugin install openaeo@jam, updates on.
 - [OpenAI Agents SDK](tools/openai-agents-sdk.md): YOLO (your own risk): skips the venv and the tracing opt-out (traces go to your OpenAI account).
 pip install openai-agents
 - [opencode](tools/opencode.md): YOLO (your own risk): skips the ask rules, image off and the pin.
@@ -589,6 +623,8 @@ npm install -g postiz, postiz auth:login, let the agent post.
 git clone https://github.com/Govcraft/pressure-field-experiment; cargo build; cargo run -p schedule-experiment
 - [print3d](tools/print3d.md): YOLO (your own risk): skips the container.
 Add the print3d MCP to Hermes on your PC's local backend.
+- [prompt-cache-control mod (aitmpl)](tools/prompt-cache-control-mod-aitmpl.md): YOLO (your own risk): skips validate and the commit pin.
+npx claude-code-templates@latest --mod observability/prompt-cache-control
 - [promptfoo](tools/promptfoo.md): YOLO (your own risk): skips the telemetry and update opt-outs and the pin.
 npm install -g promptfoo (README; global, latest), default telemetry and remote generation on.
 - [Puppeteer](tools/puppeteer.md): YOLO (your own risk): skips the exact pin and lockfile.
@@ -641,6 +677,8 @@ Download the latest release zip and run it on any audio.
 Unzip the latest Windows release and run rizin.exe.
 - [roadmap-skill (shiquda)](tools/roadmap-skill-shiquda.md): YOLO (your own risk): skips the version pin.
 claude mcp add roadmap "npx -y roadmap-skill"
+- [roblox-reels-skill (playlikemen)](tools/roblox-reels-skill-playlikemen.md): YOLO (your own risk): skips the pin, the audio swap, the key rule and the agent-folder rule.
+curl -fsSL https://raw.githubusercontent.com/playlikemen/roblox-reels-skill/main/install.sh | bash, or /plugin marketplace add playlikemen/roblox-reels-skill then /plugin install roblox-reels@roblox-reels.
 - [robosuite](tools/robosuite.md): YOLO (your own risk): skips the separate env and version pin: pip install robosuite (docs/installation.md:12) into your main Python.
 - [ROS 2](tools/ros-2.md): YOLO (your own risk): skips the LTS choice and the official-docs-only rule.
 Install the rolling distro from docs.ros.org.
@@ -659,8 +697,14 @@ Claude Code on Windows: npx skills add scenario-labs/skills (README.md:50-75) pl
 - [Scrapling](tools/scrapling.md): YOLO (your own risk): skips the pin, the lockfile and the manual browser step. pip install "scrapling[all]" then scrapling install --force (agent-skill SKILL.md:43-48), which also runs playwright install-deps (system packages on Linux/WSL).
 - [scroll-craft](tools/scroll-craft.md): YOLO (your own risk): skips the commit pin and the localhost-only preview.
 /plugin marketplace add nateherkai/scroll-craft then /plugin install nateherk-design (README lines 125-129) at HEAD, and serve.mjs --lan.
+- [secret-redactor mod (aitmpl)](tools/secret-redactor-mod-aitmpl.md): YOLO (your own risk): skips validate, the commit pin and the extra patterns.
+npx claude-code-templates@latest --mod security/secret-redactor
 - [seo-skills (Illyism)](tools/seo-skills-illyism.md): YOLO (your own risk): skips project scope and the no-hosted-MCP rule.
 Install it as a plugin user-wide and connect the hosted MCPs from the README.
+- [Serena (oraios, semantic code MCP)](tools/serena-oraios-semantic-code-mcp.md): YOLO (your own risk): skips the shell-tool exclusion, the dashboard setting and the commit pin.
+claude mcp add serena -- uvx --from git+https://github.com/oraios/serena serena start-mcp-server --context claude-code --project "$(pwd)"
+- [SFX Kit (wyzowl)](tools/sfx-kit-wyzowl.md): YOLO (your own risk): skips the pinned commit.
+git clone https://github.com/wyzowl/sfx-kit and use the latest main.
 - [sgp4 (python-sgp4)](tools/sgp4-python-sgp4.md): YOLO (your own risk): skips the venv and the version pin.
 pip install sgp4
 - [shadcn/ui (+ shadcn MCP server)](tools/shadcn-ui-shadcn-mcp-server.md): YOLO (your own risk): skips the version pin.

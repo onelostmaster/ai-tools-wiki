@@ -8,7 +8,7 @@
 - **Decision:** Install
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-14
+- **Last checked:** 2026-12-02
 
 ## Safety reason
 
@@ -17,7 +17,7 @@ Claude (a project tool scout, 2026-10-31): safe ('Yes: local'). Runs locally in 
 ## Safe install
 
 Safe install (fixes applied):
-Claude Code (Windows): `py -m venv .venv`, `.venv\Scripts\pip install playwright==1.65.2` (PyPI latest, checked 2026-11-14), then `.venv\Scripts\playwright install chromium` so only Chromium downloads, not every browser (Playwright docs: `playwright install <browser>`). a project container: same commands inside the container; they last one session.
+Claude Code (Windows): py -m venv .venv, .venv\\Scripts\\pip install playwright==1.65.3 (security release of 2026-12-01: bundled cross-spawn 7.0.6 to 7.1.0 for an advisory and Node.js 26.14.0, per the playwright-python v1.65.3 release notes; PyPI latest, checked 2026-12-02), then .venv\\Scripts\\playwright install chromium so only Chromium downloads, not every browser (Playwright docs: playwright install <browser>). a project container: same commands inside the container; they last one session.
 
 ## YOLO install
 
