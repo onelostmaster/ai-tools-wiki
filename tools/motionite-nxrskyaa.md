@@ -8,7 +8,7 @@
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
 - **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-03
 
 ## Safety reason
 
@@ -16,7 +16,7 @@ Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-16) listed i
 
 ## Safe install
 
-Unreviewed: contain it: clone into a separate folder pinned to commit 7b7d4db, `npm ci` and render inside a devcontainer or WSL2 folder, no keys needed. Get a review before real use.
+Unreviewed: contain it: the official repo is gone (2026-12-03), so there is nothing to install; do not use any copy, fork or the old commit 7b7d4db from a mirror. Get a review before real use.
 
 ## YOLO install
 

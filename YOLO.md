@@ -169,6 +169,8 @@ Clone https://github.com/anthropics/claude-quickstarts and follow each sample's 
 /plugin install claude-security@claude-plugins-official with defaults, and add the Action to any repo.
 - [Claude Skins](tools/claude-skins.md): YOLO (your own risk): skips the commit pin and following the update toast.
 /plugin marketplace add hellosverre/claude-skins then /plugin install skins@hellosverre-mods (README) at HEAD. Still skip the mod-store.
+- [Claude Video Studio (erimburak)](tools/claude-video-studio-erimburak.md): YOLO (your own risk): skips the pin and the own-videos-only rule.
+git clone https://github.com/erimburak/claude-video-studio and add any folder in Settings.
 - [claude-3d-animated-shorts (thuann-vn)](tools/claude-3d-animated-shorts-thuann-vn.md): YOLO (your own risk): skips the commit pin.
 git clone https://github.com/thuann-vn/claude-3d-animated-shorts %USERPROFILE%\.claude\\skills\\claude-3d-animated-shorts, then scripts/fetch-assets.sh and npm install in engine/
 - [claude-animation-skills (artemnovitckii)](tools/claude-animation-skills-artemnovitckii.md): YOLO (your own risk): skips the commit pin and the 127.0.0.1 change.
@@ -223,6 +225,8 @@ Windows: curl | sh CLI install from the README, connect apps with default scopes
 Install from main and allow ctx_execute always.
 - [Context7 (Upstash)](tools/context7-upstash.md): YOLO (your own risk): skips the version pin and the telemetry switch.
 claude mcp add context7 -- npx -y @upstash/context7-mcp
+- [cool-particles and fun-isometric skills (kelvinkn17)](tools/cool-particles-and-fun-isometric-skills-kelvinkn17.md): YOLO (your own risk): skips the pin, the Playwright 1.65.3 pre-install and the no-site rule.
+npx skills add kelvinkn17/skills@cool-particles and npx skills add kelvinkn17/skills@fun-isometric.
 - [coolray-video-qc (ShakeJ)](tools/coolray-video-qc-shakej.md): YOLO (your own risk): skips the pinned release, the test folder and the Windows python3/py fix. git clone https://github.com/ShakeJ/coolray-video-qc (moving main branch) and copy it to ~/.claude/skills/coolray-video-qc with the README one-liner (README.md:79).
 - [CopilotKit](tools/copilotkit.md): YOLO (your own risk): skips the version pins and the telemetry switch.
 Windows: npx copilotkit@latest and default npm install; telemetry to telemetry.copilotkit.ai stays on.
@@ -568,6 +572,8 @@ Run it hosted with Full access on.
 Clone and run as the README says.
 - [OpenProject](tools/openproject.md): YOLO (your own risk): skips the localhost-only port and the data folders.
 docker run -it -p 8080:80 -e SECRET_KEY_BASE=<secret> -e OPENPROJECT_HOST__NAME=localhost:8080 -e OPENPROJECT_HTTPS=false openproject/openproject:17 (quick start in the guide; reachable from your network, data lost when the container is removed).
+- [openpyxl](tools/openpyxl.md): YOLO (your own risk): skips defusedxml and the version pin.
+python -m pip install openpyxl
 - [OpenSandbox](tools/opensandbox.md): YOLO (your own risk): skips the version pins, the 127.0.0.1 binding, the deny network policy and the metrics opt-out.
 uvx opensandbox-server init-config ~/.sandbox.toml --example docker uvx opensandbox-server uv pip install opensandbox
 - [OpenSEO](tools/openseo.md): YOLO (your own risk): skips turning off the self-host telemetry heartbeat.

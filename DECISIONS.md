@@ -32,6 +32,7 @@
 | [llama.cpp](tools/llama-cpp.md) | Install | safe |
 | [Node.js](tools/node-js.md) | Install | safe |
 | [Notion connector](tools/notion-connector.md) | Install | safe |
+| [openpyxl](tools/openpyxl.md) | Install | safe |
 | [OpusClip](tools/opusclip.md) | Install | safe |
 | [OTO Navi app (The Japan Times)](tools/oto-navi-app-the-japan-times.md) | Install | safe |
 | [Playwright + Chromium](tools/playwright-chromium.md) | Install | safe |
@@ -479,6 +480,7 @@
 | [cinematic-video-skill (mylxsw)](tools/cinematic-video-skill-mylxsw.md) | Skip | unreviewed |
 | [Claude Animated Shorts (cartoon-3d-short)](tools/claude-animated-shorts-cartoon-3d-short.md) | Skip | safe |
 | [Claude Skins](tools/claude-skins.md) | Skip | safe |
+| [Claude Video Studio (erimburak)](tools/claude-video-studio-erimburak.md) | Skip | safe |
 | [claude-after-effects-skill (AnmolChandiok)](tools/claude-after-effects-skill-anmolchandiok.md) | Skip | unreviewed |
 | [claude-animated-documentary-skill (generalizingai)](tools/claude-animated-documentary-skill-generalizingai.md) | Skip | unreviewed |
 | [claude-code-video-studio (lewislf)](tools/claude-code-video-studio-lewislf.md) | Skip | unreviewed |
@@ -501,6 +503,7 @@
 | [Composio Instagram MCP](tools/composio-instagram-mcp.md) | Skip | unreviewed |
 | [Content Skills (Blotato)](tools/content-skills-blotato.md) | Skip | unreviewed |
 | [Content-Agent-Kit (XuHo-IT)](tools/content-agent-kit-xuho-it.md) | Skip | unreviewed |
+| [cool-particles and fun-isometric skills (kelvinkn17)](tools/cool-particles-and-fun-isometric-skills-kelvinkn17.md) | Skip | safe |
 | [Coqui TTS](tools/coqui-tts.md) | Skip | caution |
 | [css.gg (current restricted license)](tools/css-gg-current-restricted-license.md) | Skip | safe |
 | [cut-on-the-one](tools/cut-on-the-one.md) | Skip | unreviewed |

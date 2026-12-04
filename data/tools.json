@@ -1,5 +1,5 @@
 {
- "count": 702,
+ "count": 705,
  "tools": [
   {
    "Name": "/bro skill",
@@ -2018,6 +2018,22 @@
    "Last checked": "2026-11-17"
   },
   {
+   "Name": "Claude Video Studio (erimburak)",
+   "Type": "app",
+   "Category": "editing, generating videos",
+   "Official URL": "https://github.com/erimburak/claude-video-studio",
+   "GitHub repo": "https://github.com/erimburak/claude-video-studio @ e0e98db (MIT)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-03); the Claude part uses your Claude plan",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @e0e98db (2026-12-03): safe with fixes. No npm packages (studio/package.json has no dependencies). The server listens on 127.0.0.1 only and refuses other Host headers and cross-site writes (studio/server.js:94-95,192); notes and frames stay in each video's .studio folder. The MCP server (.mcp.json, studio/mcp.js) only calls that local API and opens the browser (mcp.js:12-17,63-65). Risks and fixes: 1) rendering opens each video's index.html in headless Chrome with a local remote-debugging port (studio/lib/render.js:19-21), so any page it renders runs as code; fix: keep only videos you or Claude wrote in the watched folders (videos/ and finished/, server.js:19). 2) No release or pin; fix: clone at e0e98db.",
+   "Safe install": "Safe install (fixes applied):\nWindows + Claude Code: git clone https://github.com/erimburak/claude-video-studio, git -C claude-video-studio checkout e0e98db; needs Node 22+ and ffmpeg (winget install Gyan.FFmpeg). Start with studio/Studio.cmd, open Claude Code in that folder and allow only the studio MCP tools. Watch only folders with videos you made; never add a downloaded index.html to the watched folders. claude.ai, Android, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the pin and the own-videos-only rule.\ngit clone https://github.com/erimburak/claude-video-studio and add any folder in Settings.",
+   "Install notes": "Safe, but ask the user before installing.\nLocal app (Node 22+, ffmpeg, Chrome or Edge for renders) with a project MCP server for Claude Code; no npm install.",
+   "Last checked": "2026-12-03"
+  },
+  {
    "Name": "claude-3d-animated-shorts (thuann-vn)",
    "Type": "skill",
    "Category": "generating videos",
@@ -2720,6 +2736,22 @@
    "YOLO install": "YOLO (your own risk): skips the version pin and the telemetry switch.\nclaude mcp add context7 -- npx -y @upstash/context7-mcp",
    "Install notes": "Safe, but ask the user before installing.\nClaude Code: add the hosted MCP (mcp.context7.com) or run it locally via npx, per its README.\nHermes: works as a plain MCP server.\nWindows: npx on Windows. Android: no.",
    "Last checked": "2026-12-02"
+  },
+  {
+   "Name": "cool-particles and fun-isometric skills (kelvinkn17)",
+   "Type": "skill",
+   "Category": "generating videos, design",
+   "Official URL": "https://skills.klvn.dev",
+   "GitHub repo": "https://github.com/kelvinkn17/skills @ a8f100a (MIT)",
+   "Price": "Free, MIT (LICENSE, checked 2026-12-03)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read @a8f100a (2026-12-03): safe with fixes. Risks and fixes: 1) on first export the CLI runs npm i playwright@1.63.0 into ~/.cache/<skill> and downloads Chromium (skills/cool-particles/bin/cp.mjs:23-24,65,79; fun-isometric/bin/fi.mjs:19-20,48,60), older than the 1.65.3 security release this wiki pins; it uses a playwright already in the project's node_modules first (cp.mjs:55-57); fix: install playwright@1.65.3 with --ignore-scripts in the project folder before the first export. 2) The demo site loads Vercel Analytics (cool-particles/main.tsx:4, site/Page.tsx:4; same in fun-isometric); fix: never run the site (vite dev or build), use only SKILL.md, kit/ and bin/. 3) npx skills add and the zip downloads are unpinned; fix: copy the skill folders from a clone at a8f100a.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): git clone https://github.com/kelvinkn17/skills, git -C skills checkout a8f100a, copy skills/cool-particles and skills/fun-isometric into the project's .claude/skills. In that project run npm install --ignore-scripts --save-exact playwright@1.65.3, then npx playwright install chromium, before the first export (needs Bun and ffmpeg). Do not run the vite site. claude.ai, Android, Hermes: no.",
+   "YOLO install": "YOLO (your own risk): skips the pin, the Playwright 1.65.3 pre-install and the no-site rule.\nnpx skills add kelvinkn17/skills@cool-particles and npx skills add kelvinkn17/skills@fun-isometric.",
+   "Install notes": "Safe, but ask the user before installing.\nClaude Code skills; exports need Bun, ffmpeg and Playwright Chromium.",
+   "Last checked": "2026-12-03"
   },
   {
    "Name": "coolray-video-qc (ShakeJ)",
@@ -4550,7 +4582,7 @@
    "Type": "app",
    "Category": "automation, Hermes add-ons",
    "Official URL": "https://hermes-agent.nousresearch.com",
-   "GitHub repo": "https://github.com/NousResearch/hermes-agent (MIT; latest release v0.22.6 on 2026-11-02 per Hermes a review; the wiki review @9a56be3; a review bot targeted reads of /learn, write approval and /personality @8468f3c)",
+   "GitHub repo": "https://github.com/NousResearch/hermes-agent (MIT; latest release v0.23.6 on 2026-12-02 per the official releases page; the wiki review @9a56be3; a review bot targeted reads of /learn, write approval and /personality @8468f3c)",
    "Price": "Free software (MIT, github.com, checked 2026-10-31). Optional Nous Portal plans: Free $0, Plus $20/month ($22 credits), Super $100, Ultra $200 (portal.nousresearch.com figures as quoted by gethermesagentai.com and jaymountconsulting.com; vendor page not readable without a browser, checked 2026-10-31). Update 2026-11-02 : Nous says every plan now includes one Cloud agent and more usage; the Portal page showed no plan prices today (portal.nousresearch.com, checked 2026-11-02), so the figures above are unconfirmed since 2026-11-02. Check the Portal before paying.",
    "Decision": "Try",
    "Safety verdict": "safe",
@@ -4559,7 +4591,7 @@
    "Safe install": "Safe install (fixes applied):\nDownload install.ps1 (or install.sh), read it, then run it, or use the MSIX from the official docs. Docker backend for any bot that reads web, X or YouTube; one profile per bot; /skills approval on; plugins.auto_apply off; never hermes debug share.",
    "YOLO install": "YOLO (your own risk): skips the container, approvals and script read.\niex (irm https://hermes-agent.nousresearch.com/install.ps1) on the local backend.",
    "Install notes": "Ask the user before installing.\nWindows: in PowerShell run `iex (irm https://hermes-agent.nousresearch.com/install.ps1)` (official README); it installs under `%LOCALAPPDATA%\\hermes`. A separate MSIX package is in the official installation docs (https://hermes-agent.nousresearch.com/docs/getting-started/installation).\nAndroid: Termux only, from the signed APT repository in the official Termux guide (https://hermes-agent.nousresearch.com/docs/getting-started/termux), not the desktop installer.\nHermes: after installing run `hermes setup`, or `hermes setup --portal` to sign in to Nous Portal.\nHermes tips : `hermes plugins search <name>` searches the plugin catalog (replace <name> with a word for the plugin you want); `hermes sessions optimize` shrinks state.db and is documented as non-destructive. `hermes plugins install homeassistant --enable` is the official Nous plugin but gives the agent smart-home control, so enable it deliberately. `hermes tools --summary` is not in the docs (unconfirmed).\nSetup rules (the wiki code review @9a56be3, 2026-11-01): run it in a container (the Hermes Cloud agent or Hermes's Docker image) for any bot that reads web, X or YouTube content, not on a PC's default local backend. One profile per bot, each with its own bot token and Notion integration. Never run `hermes debug share` (it uploads message text to a public paste site). Leave `plugins.auto_apply` off. Review third-party skills and plugins before adding them.\nHermes tips : `/learn` turns a workflow, docs folder, URL or book into a SKILL.md; the skill write-approval gate is OFF by default, so run `/skills approval on` first and check `/skills diff <id>` before `/skills approve <id>` (<id> = the pending skill's id). `/personality` lists 14 built-in styles, `/personality teacher` picks one, `/personality none` clears it; custom ones go under personalities: in `~/.hermes/config.yaml`, so read any you copy (prompt injection).",
-   "Last checked": "2026-11-18"
+   "Last checked": "2026-12-03"
   },
   {
    "Name": "Hermes Agent mobile app (beta)",
@@ -6668,10 +6700,10 @@
    "Safety verdict": "unreviewed",
    "Safety basis": "Inferred (unreviewed)",
    "Safety reason": "Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-16) listed it but did not read or rate it (skipped by description). Repo and commit confirmed from github.com metadata, 2026-11-16.",
-   "Safe install": "Unreviewed: contain it: clone into a separate folder pinned to commit 7b7d4db, `npm ci` and render inside a devcontainer or WSL2 folder, no keys needed. Get a review before real use.",
+   "Safe install": "Unreviewed: contain it: the official repo is gone (2026-12-03), so there is nothing to install; do not use any copy, fork or the old commit 7b7d4db from a mirror. Get a review before real use.",
    "YOLO install": "Not offered.",
    "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nREADME\\:26-38\\: git clone, then `npx remotion still/render` in the repo. LICENSE at 7b7d4db starts \"MIT License\" (github.com reports NOASSERTION).",
-   "Last checked": "2026-11-16"
+   "Last checked": "2026-12-03"
   },
   {
    "Name": "motlab (staryone)",
@@ -7424,6 +7456,22 @@
    "YOLO install": "YOLO (your own risk): skips the localhost-only port and the data folders.\ndocker run -it -p 8080:80 -e SECRET_KEY_BASE=<secret> -e OPENPROJECT_HOST__NAME=localhost:8080 -e OPENPROJECT_HTTPS=false openproject/openproject:17 (quick start in the guide; reachable from your network, data lost when the container is removed).",
    "Install notes": "Server (Docker): follow the official guide at https://www.openproject.org/docs/installation-and-operations/installation/docker/ (`openproject.org`).",
    "Last checked": "2026-11-16"
+  },
+  {
+   "Name": "openpyxl",
+   "Type": "library",
+   "Category": "developer tools, automation",
+   "Official URL": "https://openpyxl.readthedocs.io/en/stable/",
+   "GitHub repo": "https://foss.heptapod.net/openpyxl/openpyxl (official, Mercurial; not on GitHub) @ 3.1.5 PyPI source (MIT)",
+   "Price": "Free, MIT (LICENCE.rst, checked 2026-12-03)",
+   "Decision": "Install",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "the wiki code read of openpyxl 3.1.5 (PyPI source, 2026-12-03): safe with one fix. No network, shell or eval calls in the package (grep of openpyxl/ for socket, urllib, requests, subprocess, os.system, eval, exec: none); only dependency is et_xmlfile (setup.py:78-80). Risk: reading an untrusted .xlsx is open to XML bomb attacks (quadratic blowup, billion laughs) unless defusedxml is installed (README.rst:18-20); openpyxl switches to defusedxml parsers when it is present and OPENPYXL_DEFUSEDXML is not set to False (openpyxl/xml/__init__.py:29-42, openpyxl/xml/functions.py:37-42). Fix: install defusedxml next to it. Licence MIT (LICENCE.rst, _constants.py:9).",
+   "Safe install": "Safe install (fixes applied):\nClaude Code (cloud or Windows), Hermes: python -m pip install openpyxl==3.1.5 defusedxml, and leave OPENPYXL_DEFUSEDXML unset so the safe XML parser is used for files from outside. Cloud containers already have openpyxl 3.1.5; add defusedxml before opening any .xlsx you did not write. claude.ai, Android: no.",
+   "YOLO install": "YOLO (your own risk): skips defusedxml and the version pin.\npython -m pip install openpyxl",
+   "Install notes": "Safe, already in use (a project, a project).\nPython library: pip install openpyxl==3.1.5 defusedxml.",
+   "Last checked": "2026-12-03"
   },
   {
    "Name": "OpenSandbox",
