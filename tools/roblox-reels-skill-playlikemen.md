@@ -8,11 +8,11 @@
 - **Decision:** Skip
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-02
+- **Last checked:** 2026-12-04
 
 ## Safety reason
 
-the wiki code read @fd5397d (2026-12-02): safe with fixes. Scripts run only local tools (ffmpeg, Remotion, Python); the preview server binds 127.0.0.1 (templates/reels-site/server.mjs:19). Risks and fixes: 1) install.sh pulls the latest main on every run (install.sh:11); fix: clone and copy at the pinned commit. 2) The three MP3s in skills/roblox-reels/assets/audio have no licence (THIRD_PARTY_NOTICES.md "Audio"); fix: delete them and use CC0 sounds (SFX Kit) or your own. 3) cartoon-3d-short's eleven_voice.py sends each script line to api.elevenlabs.io and spends credits, reading ELEVENLABS_API_KEY from the environment or a .env file (templates/scripts/eleven_voice.py:32-45); fix: use the local Kokoro voice (roblox-reels/scripts/tts.py), or keep the key in an environment variable and never in .env. 4) minecraft-story/scripts/install.mjs writes sub-agents with PreToolUse hooks into ~/.claude/agents (install.mjs:14-26, agents/*.md:6-11); fix: run it with --dry first and use --dest .claude/agents inside the project. 5) template package.json uses ^ version ranges; fix: npm install --ignore-scripts --save-exact.
+the wiki code read @fd5397d (2026-12-02): safe with fixes. Fixes: install.sh pulls main every run (install.sh:11), so copy at fd5397d; 3 bundled MP3s have no licence (THIRD_PARTY_NOTICES.md), so delete them; eleven_voice.py sends lines to ElevenLabs with ELEVENLABS_API_KEY from env or .env (cartoon-3d-short/templates/scripts/eleven_voice.py:32-45), so use local Kokoro or an env var; install.mjs writes hooked agents to ~/.claude/agents (:14-26), so use --dest .claude/agents.
 
 ## Safe install
 

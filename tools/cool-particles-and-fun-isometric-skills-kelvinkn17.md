@@ -8,11 +8,11 @@
 - **Decision:** Skip
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-03
+- **Last checked:** 2026-12-04
 
 ## Safety reason
 
-the wiki code read @a8f100a (2026-12-03): safe with fixes. Risks and fixes: 1) on first export the CLI runs npm i playwright@1.63.0 into ~/.cache/<skill> and downloads Chromium (skills/cool-particles/bin/cp.mjs:23-24,65,79; fun-isometric/bin/fi.mjs:19-20,48,60), older than the 1.65.3 security release this wiki pins; it uses a playwright already in the project's node_modules first (cp.mjs:55-57); fix: install playwright@1.65.3 with --ignore-scripts in the project folder before the first export. 2) The demo site loads Vercel Analytics (cool-particles/main.tsx:4, site/Page.tsx:4; same in fun-isometric); fix: never run the site (vite dev or build), use only SKILL.md, kit/ and bin/. 3) npx skills add and the zip downloads are unpinned; fix: copy the skill folders from a clone at a8f100a.
+the wiki code read @a8f100a (2026-12-03): safe with fixes. First export runs npm i playwright@1.63.0 and downloads Chromium (cool-particles/bin/cp.mjs:23,65,79; fun-isometric/bin/fi.mjs:19,48,60), older than the 1.65.3 security pin, but a project copy wins (cp.mjs:55-57); fix: pre-install 1.65.3. The demo site loads Vercel Analytics (main.tsx:4); fix: never run it. Installs are unpinned; fix: copy at a8f100a.
 
 ## Safe install
 

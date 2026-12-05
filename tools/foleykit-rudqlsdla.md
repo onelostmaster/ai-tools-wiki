@@ -8,11 +8,11 @@
 - **Decision:** Skip
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-02
+- **Last checked:** 2026-12-04
 
 ## Safety reason
 
-the wiki code read @22d71fe (2026-12-02): safe with fixes. The Python package has no network or shell calls: src/foleykit uses numpy, scipy and soundfile only (pyproject.toml dependencies), and the CLI parses --set values with ast.literal_eval (cli.py:15). Risks and fixes: 1) the README install line is pip install from git main with no pin; fix: pin @22d71fe. 2) The web player fetches loops and long sounds from rudqlsdla.github.io at play time (scripts/templates/player.ts:42; README "Use it"); fix: render them with foleykit export and serve your own copies. 3) The agent skill.zip is downloaded from the site, not the repo; fix: build the skill from scripts/templates/SKILL.md at the pinned commit. Rendered sounds are CC0 (LICENSE-SOUNDS.md).
+the wiki code read @22d71fe (2026-12-02): safe with fixes. The Python package makes no network or shell calls (numpy, scipy, soundfile only; --set values parsed with ast.literal_eval, cli.py:15). Fixes: the README git install is unpinned, so pin @22d71fe; the web player fetches long sounds from rudqlsdla.github.io (scripts/templates/player.ts:42), so serve exported files yourself; build the skill from scripts/templates/SKILL.md, not the site's skill.zip.
 
 ## Safe install
 

@@ -269,8 +269,8 @@ Point it at real repos in auto mode.
 pip install e2b
 - [earshot](tools/earshot.md): YOLO (your own risk): skips the commit pin, the CPU-only torch index and offline mode.
 `git clone https://github.com/Leonxlnx/earshot` then `pip install -e ".[mcp]"` and `claude mcp add earshot -- python -m earshot mcp` (still never set GEMINI_API_KEY).
-- [ECC (affaan-m/ECC, formerly everything-claude-code)](tools/ecc-affaan-m-ecc-formerly-everything-claude-code.md): YOLO (your own risk): skips the pin and the minimal profile.
-Install from main with all 28 hooks on the standard profile.
+- [ECC (affaan-m/ECC, formerly everything-claude-code)](tools/ecc-affaan-m-ecc-formerly-everything-claude-code.md): YOLO (your own risk): skips the pin, the minimal profile, the LLM-summary switch and the MCP edit.
+/plugin marketplace add affaan-m/ECC, then /plugin install ecc@ecc (tracks main; 28 hooks on standard; 328 skills).
 - [EffectCraft](tools/effectcraft.md): YOLO (your own risk): skips copies, backups and manual updates.
 Install from getartcraft.com, open your real files and accept in-app updates.
 - [Element 84 Earth Search (STAC API)](tools/element-84-earth-search-stac-api.md): YOLO (your own risk): skips the venv and the version pin.

@@ -8,11 +8,11 @@
 - **Decision:** Skip
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-03
+- **Last checked:** 2026-12-04
 
 ## Safety reason
 
-the wiki code read @e0e98db (2026-12-03): safe with fixes. No npm packages (studio/package.json has no dependencies). The server listens on 127.0.0.1 only and refuses other Host headers and cross-site writes (studio/server.js:94-95,192); notes and frames stay in each video's .studio folder. The MCP server (.mcp.json, studio/mcp.js) only calls that local API and opens the browser (mcp.js:12-17,63-65). Risks and fixes: 1) rendering opens each video's index.html in headless Chrome with a local remote-debugging port (studio/lib/render.js:19-21), so any page it renders runs as code; fix: keep only videos you or Claude wrote in the watched folders (videos/ and finished/, server.js:19). 2) No release or pin; fix: clone at e0e98db.
+the wiki code read @e0e98db (2026-12-03): safe with fixes. No npm packages; the server binds 127.0.0.1 and refuses other hosts and cross-site writes (studio/server.js:94-95,192); the MCP only calls that API (studio/mcp.js:12-17). Risk: renders run each video's index.html in headless Chrome with a local debug port (studio/lib/render.js:19-21); fix: watch only folders with videos you made. No release; fix: pin e0e98db.
 
 ## Safe install
 

@@ -783,7 +783,7 @@
    "Safe install": "Safe install (fixes applied):\nLocal: npx @apify/actors-mcp-server@0.21.11 --telemetry-enabled=false --tools actors,docs,apify/web-search,apify/web-fetch. Hosted: https://mcp.apify.com?telemetry-enabled=false&tools=actors,docs. Token in env/secrets. Price each Actor run before it starts (a project tip).",
    "YOLO install": "YOLO (your own risk): skips telemetry off, the tool allowlist and price checks.\nnpx @apify/actors-mcp-server with defaults.",
    "Install notes": "Ask the user before installing. Local: npx @apify/actors-mcp-server@0.21.11 --telemetry-enabled=false --tools actors,docs,apify/web-search,apify/web-fetch. Hosted: https://mcp.apify.com?telemetry-enabled=false&tools=actors,docs. Token in env/secrets. Price each Actor run before it starts (a project tip).",
-   "Last checked": "2026-12-02"
+   "Last checked": "2026-12-04"
   },
   {
    "Name": "Apktool",
@@ -2027,11 +2027,11 @@
    "Decision": "Skip",
    "Safety verdict": "safe",
    "Safety basis": "Code read",
-   "Safety reason": "the wiki code read @e0e98db (2026-12-03): safe with fixes. No npm packages (studio/package.json has no dependencies). The server listens on 127.0.0.1 only and refuses other Host headers and cross-site writes (studio/server.js:94-95,192); notes and frames stay in each video's .studio folder. The MCP server (.mcp.json, studio/mcp.js) only calls that local API and opens the browser (mcp.js:12-17,63-65). Risks and fixes: 1) rendering opens each video's index.html in headless Chrome with a local remote-debugging port (studio/lib/render.js:19-21), so any page it renders runs as code; fix: keep only videos you or Claude wrote in the watched folders (videos/ and finished/, server.js:19). 2) No release or pin; fix: clone at e0e98db.",
+   "Safety reason": "the wiki code read @e0e98db (2026-12-03): safe with fixes. No npm packages; the server binds 127.0.0.1 and refuses other hosts and cross-site writes (studio/server.js:94-95,192); the MCP only calls that API (studio/mcp.js:12-17). Risk: renders run each video's index.html in headless Chrome with a local debug port (studio/lib/render.js:19-21); fix: watch only folders with videos you made. No release; fix: pin e0e98db.",
    "Safe install": "Safe install (fixes applied):\nWindows + Claude Code: git clone https://github.com/erimburak/claude-video-studio, git -C claude-video-studio checkout e0e98db; needs Node 22+ and ffmpeg (winget install Gyan.FFmpeg). Start with studio/Studio.cmd, open Claude Code in that folder and allow only the studio MCP tools. Watch only folders with videos you made; never add a downloaded index.html to the watched folders. claude.ai, Android, Hermes: no.",
    "YOLO install": "YOLO (your own risk): skips the pin and the own-videos-only rule.\ngit clone https://github.com/erimburak/claude-video-studio and add any folder in Settings.",
    "Install notes": "Safe, but ask the user before installing.\nLocal app (Node 22+, ffmpeg, Chrome or Edge for renders) with a project MCP server for Claude Code; no npm install.",
-   "Last checked": "2026-12-03"
+   "Last checked": "2026-12-04"
   },
   {
    "Name": "claude-3d-animated-shorts (thuann-vn)",
@@ -2747,11 +2747,11 @@
    "Decision": "Skip",
    "Safety verdict": "safe",
    "Safety basis": "Code read",
-   "Safety reason": "the wiki code read @a8f100a (2026-12-03): safe with fixes. Risks and fixes: 1) on first export the CLI runs npm i playwright@1.63.0 into ~/.cache/<skill> and downloads Chromium (skills/cool-particles/bin/cp.mjs:23-24,65,79; fun-isometric/bin/fi.mjs:19-20,48,60), older than the 1.65.3 security release this wiki pins; it uses a playwright already in the project's node_modules first (cp.mjs:55-57); fix: install playwright@1.65.3 with --ignore-scripts in the project folder before the first export. 2) The demo site loads Vercel Analytics (cool-particles/main.tsx:4, site/Page.tsx:4; same in fun-isometric); fix: never run the site (vite dev or build), use only SKILL.md, kit/ and bin/. 3) npx skills add and the zip downloads are unpinned; fix: copy the skill folders from a clone at a8f100a.",
+   "Safety reason": "the wiki code read @a8f100a (2026-12-03): safe with fixes. First export runs npm i playwright@1.63.0 and downloads Chromium (cool-particles/bin/cp.mjs:23,65,79; fun-isometric/bin/fi.mjs:19,48,60), older than the 1.65.3 security pin, but a project copy wins (cp.mjs:55-57); fix: pre-install 1.65.3. The demo site loads Vercel Analytics (main.tsx:4); fix: never run it. Installs are unpinned; fix: copy at a8f100a.",
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): git clone https://github.com/kelvinkn17/skills, git -C skills checkout a8f100a, copy skills/cool-particles and skills/fun-isometric into the project's .claude/skills. In that project run npm install --ignore-scripts --save-exact playwright@1.65.3, then npx playwright install chromium, before the first export (needs Bun and ffmpeg). Do not run the vite site. claude.ai, Android, Hermes: no.",
    "YOLO install": "YOLO (your own risk): skips the pin, the Playwright 1.65.3 pre-install and the no-site rule.\nnpx skills add kelvinkn17/skills@cool-particles and npx skills add kelvinkn17/skills@fun-isometric.",
    "Install notes": "Safe, but ask the user before installing.\nClaude Code skills; exports need Bun, ffmpeg and Playwright Chromium.",
-   "Last checked": "2026-12-03"
+   "Last checked": "2026-12-04"
   },
   {
    "Name": "coolray-video-qc (ShakeJ)",
@@ -3302,16 +3302,16 @@
    "Type": "plugin",
    "Category": "developer tools",
    "Official URL": "https://github.com/affaan-m/ECC",
-   "GitHub repo": "https://github.com/affaan-m/ECC @ b38be6a (MIT; v2.2.3)",
+   "GitHub repo": "https://github.com/affaan-m/ECC @ 4adeee6 (MIT; main 2026-11-19, version string 2.2.3)",
    "Price": "Free, MIT (github.com, checked 2026-11-02); ECC Tools app for private repos from $19 per seat a month per README.md:85 (unconfirmed on its site)",
    "Decision": "Try",
    "Safety verdict": "safe",
    "Safety basis": "Code read",
-   "Safety reason": "Claude code read @3f14a10 v2.2.3 (2026-11-17): safe with fixes. 28 hooks on 8 events (hooks/hooks.json); the hook scripts make no network calls (scripts/hooks/). Hook profile defaults to standard (scripts/lib/hook-flags.js:7); minimal trims them and ECC_DISABLED_HOOKS turns single hooks off. scripts/auto-update.js pulls new code only when you run it. Fix: pin the commit, ECC_HOOK_PROFILE=minimal.",
-   "Safe install": "Safe install (fixes applied):\n/plugin marketplace add affaan-m/ECC#3f14a10, /plugin install ecc@ecc; env ECC_HOOK_PROFILE=minimal; never run scripts/auto-update.js; read hooks/hooks.json before the first session.",
-   "YOLO install": "YOLO (your own risk): skips the pin and the minimal profile.\nInstall from main with all 28 hooks on the standard profile.",
-   "Install notes": "Ask the user before installing.\nClaude Code: install only the parts you need per its README, after reading the hooks.\nHermes: has a Hermes hooks folder (not tested).\nWindows: works in Claude Code on Windows (not tested). Android: no.",
-   "Last checked": "2026-11-17"
+   "Safety reason": "Claude code read @4adeee6 (2026-12-04): safe with fixes. 28 hooks, no telemetry in hook code. The Stop hook runs `claude -p` (Haiku) on your transcript every 50 messages or at low context, even on minimal (scripts/hooks/session-end.js:226-236); fix ECC_SKIP_LLM_SUMMARY=1. .mcp.json starts chrome-devtools-mcp@1.10.1; fix: empty it. 328 skills (101k chars of descriptions) overflow the skill listing budget; fix: copy chosen skills only.",
+   "Safe install": "Safe install (fixes applied):\nRecommended, skills only (no hooks, no MCP): git clone https://github.com/affaan-m/ECC && git -C ECC checkout 4adeee6, then copy only the skill folders a project needs into ~/.claude/skills/ (Windows: %USERPROFILE%\\.claude\\\\skills\\), e.g. kotlin-patterns, android-clean-architecture, python-patterns, verification-loop. Never copy skills/inherit-legacy-style or commands/skill-create.md (bare Bash in allowed-tools).\nFull plugin: same clone at 4adeee6; replace ECC/.mcp.json with \\{\"mcpServers\":\\{\\}\\}; in ~/.claude/settings.json add env ECC_HOOK_PROFILE=minimal and ECC_SKIP_LLM_SUMMARY=1; /plugin marketplace add <absolute path to ECC>; /plugin install ecc@ecc; never run /auto-update or scripts/auto-update.js. A GitHub #ref pins only a branch or tag (Claude Code docs), and tag v2.2.3 is from 2026-10-01, so pin by the local clone.",
+   "YOLO install": "YOLO (your own risk): skips the pin, the minimal profile, the LLM-summary switch and the MCP edit.\n/plugin marketplace add affaan-m/ECC, then /plugin install ecc@ecc (tracks main; 28 hooks on standard; 328 skills).",
+   "Install notes": "Ask the user before installing.\nClaude Code: prefer the skills-only route; the full plugin's 328 skills crowd the skill listing (docs: code.claude.com/docs/en/skills, listing budget 1% of context; least-used descriptions dropped first).\nCloud threads: commit chosen skill folders into the repo's .claude/skills/.\nHermes: .hermes/README.md documents install.sh --target hermes --profile minimal (not reviewed, not tested).\nWindows: Claude Code on Windows supported by the repo (not tested). Android: no.",
+   "Last checked": "2026-12-04"
   },
   {
    "Name": "ecommerce-video-skills (iart-ai)",
@@ -3663,7 +3663,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code cloud / Hermes: preinstalled, nothing to do. Windows: ffmpeg.org ships source only; use a Windows build linked from https://ffmpeg.org/download.html, only after the user OKs it for that PC. Android: not used.",
    "YOLO install": "",
    "Install notes": "Claude Code: no confirmed command yet; follow the official docs at [https://ffmpeg.org/download.html](https://ffmpeg.org/download.html)\nHermes: no confirmed command yet; follow the official docs at [https://ffmpeg.org/download.html](https://ffmpeg.org/download.html)",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-04"
   },
   {
    "Name": "ffmpeg-mcp (yubraaj11)",
@@ -3899,11 +3899,11 @@
    "Decision": "Skip",
    "Safety verdict": "safe",
    "Safety basis": "Code read",
-   "Safety reason": "the wiki code read @22d71fe (2026-12-02): safe with fixes. The Python package has no network or shell calls: src/foleykit uses numpy, scipy and soundfile only (pyproject.toml dependencies), and the CLI parses --set values with ast.literal_eval (cli.py:15). Risks and fixes: 1) the README install line is pip install from git main with no pin; fix: pin @22d71fe. 2) The web player fetches loops and long sounds from rudqlsdla.github.io at play time (scripts/templates/player.ts:42; README \"Use it\"); fix: render them with foleykit export and serve your own copies. 3) The agent skill.zip is downloaded from the site, not the repo; fix: build the skill from scripts/templates/SKILL.md at the pinned commit. Rendered sounds are CC0 (LICENSE-SOUNDS.md).",
+   "Safety reason": "the wiki code read @22d71fe (2026-12-02): safe with fixes. The Python package makes no network or shell calls (numpy, scipy, soundfile only; --set values parsed with ast.literal_eval, cli.py:15). Fixes: the README git install is unpinned, so pin @22d71fe; the web player fetches long sounds from rudqlsdla.github.io (scripts/templates/player.ts:42), so serve exported files yourself; build the skill from scripts/templates/SKILL.md, not the site's skill.zip.",
    "Safe install": "Safe install (fixes applied):\nClaude Code, Windows, Hermes: python -m pip install \"git+https://github.com/rudqlsdla/foleykit@22d71fe\" in a virtual environment; render to files with foleykit render or foleykit export --out sounds. For web apps, serve the exported files yourself instead of the site URLs. Use scripts/templates/SKILL.md from the pinned commit instead of downloading skill.zip. claude.ai, Android: no.",
    "YOLO install": "YOLO (your own risk): skips the pin, self-hosted audio and the repo copy of the skill.\npip install \"git+https://github.com/rudqlsdla/foleykit\", npx shadcn add the site registry files, download skill.zip from the site.",
    "Install notes": "Safe, but ask the user before installing.\nPython 3.10+ package with a CLI (foleykit find, render, export); optional shadcn player for web apps.",
-   "Last checked": "2026-12-02"
+   "Last checked": "2026-12-04"
   },
   {
    "Name": "Footer Design (footer.design)",
@@ -7462,16 +7462,16 @@
    "Type": "library",
    "Category": "developer tools, automation",
    "Official URL": "https://openpyxl.readthedocs.io/en/stable/",
-   "GitHub repo": "https://foss.heptapod.net/openpyxl/openpyxl (official, Mercurial; not on GitHub) @ 3.1.5 PyPI source (MIT)",
+   "GitHub repo": "https://foss.heptapod.net/openpyxl/openpyxl (official, Mercurial; not on GitHub) @ 3.1.5 PyPI sdist, sha256 cf0e3cf56142 (MIT)",
    "Price": "Free, MIT (LICENCE.rst, checked 2026-12-03)",
    "Decision": "Install",
    "Safety verdict": "safe",
    "Safety basis": "Code read",
-   "Safety reason": "the wiki code read of openpyxl 3.1.5 (PyPI source, 2026-12-03): safe with one fix. No network, shell or eval calls in the package (grep of openpyxl/ for socket, urllib, requests, subprocess, os.system, eval, exec: none); only dependency is et_xmlfile (setup.py:78-80). Risk: reading an untrusted .xlsx is open to XML bomb attacks (quadratic blowup, billion laughs) unless defusedxml is installed (README.rst:18-20); openpyxl switches to defusedxml parsers when it is present and OPENPYXL_DEFUSEDXML is not set to False (openpyxl/xml/__init__.py:29-42, openpyxl/xml/functions.py:37-42). Fix: install defusedxml next to it. Licence MIT (LICENCE.rst, _constants.py:9).",
+   "Safety reason": "the wiki code read of the 3.1.5 PyPI sdist (sha256 cf0e3cf56142, 2026-12-03): safe with one fix. No network, shell or eval calls in openpyxl/; only dependency is et_xmlfile (setup.py:78-80). Risk: untrusted .xlsx files expose it to XML bomb attacks unless defusedxml is installed (README.rst:18-20); it switches to defusedxml when present (openpyxl/xml/__init__.py:29-42). Fix: install defusedxml and leave OPENPYXL_DEFUSEDXML unset.",
    "Safe install": "Safe install (fixes applied):\nClaude Code (cloud or Windows), Hermes: python -m pip install openpyxl==3.1.5 defusedxml, and leave OPENPYXL_DEFUSEDXML unset so the safe XML parser is used for files from outside. Cloud containers already have openpyxl 3.1.5; add defusedxml before opening any .xlsx you did not write. claude.ai, Android: no.",
    "YOLO install": "YOLO (your own risk): skips defusedxml and the version pin.\npython -m pip install openpyxl",
    "Install notes": "Safe, already in use (a project, a project).\nPython library: pip install openpyxl==3.1.5 defusedxml.",
-   "Last checked": "2026-12-03"
+   "Last checked": "2026-12-04"
   },
   {
    "Name": "OpenSandbox",
@@ -8827,11 +8827,11 @@
    "Decision": "Skip",
    "Safety verdict": "safe",
    "Safety basis": "Code read",
-   "Safety reason": "the wiki code read @fd5397d (2026-12-02): safe with fixes. Scripts run only local tools (ffmpeg, Remotion, Python); the preview server binds 127.0.0.1 (templates/reels-site/server.mjs:19). Risks and fixes: 1) install.sh pulls the latest main on every run (install.sh:11); fix: clone and copy at the pinned commit. 2) The three MP3s in skills/roblox-reels/assets/audio have no licence (THIRD_PARTY_NOTICES.md \"Audio\"); fix: delete them and use CC0 sounds (SFX Kit) or your own. 3) cartoon-3d-short's eleven_voice.py sends each script line to api.elevenlabs.io and spends credits, reading ELEVENLABS_API_KEY from the environment or a .env file (templates/scripts/eleven_voice.py:32-45); fix: use the local Kokoro voice (roblox-reels/scripts/tts.py), or keep the key in an environment variable and never in .env. 4) minecraft-story/scripts/install.mjs writes sub-agents with PreToolUse hooks into ~/.claude/agents (install.mjs:14-26, agents/*.md:6-11); fix: run it with --dry first and use --dest .claude/agents inside the project. 5) template package.json uses ^ version ranges; fix: npm install --ignore-scripts --save-exact.",
+   "Safety reason": "the wiki code read @fd5397d (2026-12-02): safe with fixes. Fixes: install.sh pulls main every run (install.sh:11), so copy at fd5397d; 3 bundled MP3s have no licence (THIRD_PARTY_NOTICES.md), so delete them; eleven_voice.py sends lines to ElevenLabs with ELEVENLABS_API_KEY from env or .env (cartoon-3d-short/templates/scripts/eleven_voice.py:32-45), so use local Kokoro or an env var; install.mjs writes hooked agents to ~/.claude/agents (:14-26), so use --dest .claude/agents.",
    "Safe install": "Safe install (fixes applied):\nClaude Code: git clone https://github.com/playlikemen/roblox-reels-skill, git -C roblox-reels-skill checkout fd5397d, copy only the skills you want into the project's .claude/skills (not install.sh). Delete skills/roblox-reels/assets/audio/*.mp3 and use CC0 audio. Use the local Kokoro voice; skip eleven_voice.py or keep ELEVENLABS_API_KEY in an environment variable. For minecraft-story: node scripts/install.mjs --dry, then --dest .claude/agents. In templates: npm install --ignore-scripts --save-exact. claude.ai, Android, Hermes: no.",
    "YOLO install": "YOLO (your own risk): skips the pin, the audio swap, the key rule and the agent-folder rule.\ncurl -fsSL https://raw.githubusercontent.com/playlikemen/roblox-reels-skill/main/install.sh | bash, or /plugin marketplace add playlikemen/roblox-reels-skill then /plugin install roblox-reels@roblox-reels.",
    "Install notes": "Safe, but ask the user before installing.\nClaude Code skills; needs Node 20+, Python and ffmpeg on the PC. Video-game themed (Roblox and Minecraft are their owners' trademarks; the project is not affiliated, THIRD_PARTY_NOTICES.md).",
-   "Last checked": "2026-12-02"
+   "Last checked": "2026-12-04"
   },
   {
    "Name": "robosuite",
