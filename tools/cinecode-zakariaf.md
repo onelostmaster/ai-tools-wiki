@@ -3,27 +3,25 @@
 - **Type:** plugin
 - **Category:** generating videos
 - **Official URL:** https://zakaria.dev/cinecode/
-- **GitHub repo:** https://github.com/zakariaf/cinecode @ cb25669 (MIT)
-- **Price:** Free on GitHub, MIT (github.com, checked 2026-11-13)
+- **GitHub repo:** https://github.com/zakariaf/cinecode @ ccf3491 (MIT)
+- **Price:** Free on GitHub, MIT (LICENSE file, checked 2026-12-05); Gemini TTS billed by Google only if you voice lines
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-05
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-13) read it: ❌ 1.5/5. Repo, license and latest commit confirmed from github.com metadata, 2026-11-13.
+Claude code read @ccf3491 (2026-12-05; 117 files changed since cb25669). No hooks; only network call is Gemini TTS when GEMINI_API_KEY is set (engine/audio/voice.mjs:18,366); fix: leave it unset for silent films or use a spend-capped key. Subprocesses are ffmpeg and node only (engine/render/encode.mjs:55). cinecode setup runs npm install (engine/render/cli.mjs:171); fix: run npm ci --omit=dev on the committed package-lock.json instead.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/zakariaf/cinecode @ cb25669); if you try it, install it at that exact commit only in a throwaway Claude Code project in a devcontainer or WSL sandbox (not your main Claude Code config on Windows), no API keys in its env, no network unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Windows with Node 20+ and ffmpeg on PATH: git clone https://github.com/zakariaf/cinecode, git checkout ccf3491, npm ci --omit=dev in the folder (lockfile pins @napi-rs/canvas 1.1.0), open Claude Code there; skills load from .claude/skills. No GEMINI_API_KEY unless you want voices, and then a spend-capped key set in your shell, never in chat. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit and lockfile install: add it as a Claude Code plugin from main and let cinecode setup run npm install.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Follow the repo README; review first.
+Reviewed @ccf3491 (Claude, 2026-12-05): use the Safe install. Code-drawn animated films from a storyboard; only voices use a cloud model.

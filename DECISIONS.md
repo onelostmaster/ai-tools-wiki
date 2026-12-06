@@ -218,6 +218,7 @@
 | [Hindsight (Hermes memory provider)](tools/hindsight-hermes-memory-provider.md) | Try | safe |
 | [Hugging Face skills (huggingface/skills)](tools/hugging-face-skills-huggingface-skills.md) | Try | safe |
 | [HunyuanVideo-Avatar (Tencent)](tools/hunyuanvideo-avatar-tencent.md) | Try | safe |
+| [icm-architect (ICM workspace skill)](tools/icm-architect-icm-workspace-skill.md) | Try | safe |
 | [ida-pro-mcp](tools/ida-pro-mcp.md) | Try | safe |
 | [ILSpy](tools/ilspy.md) | Try | safe |
 | [img2threejs](tools/img2threejs.md) | Try | safe |
@@ -411,7 +412,7 @@
 | [Vercel agent-skills (vercel-labs/agent-skills)](tools/vercel-agent-skills-vercel-labs-agent-skills.md) | Try | safe |
 | [Vercel AI SDK](tools/vercel-ai-sdk.md) | Try | safe |
 | [Vibe Kanban (BloopAI)](tools/vibe-kanban-bloopai.md) | Try | safe |
-| [vidbucks (eynalliomer)](tools/vidbucks-eynalliomer.md) | Try | unreviewed |
+| [vidbucks (eynalliomer)](tools/vidbucks-eynalliomer.md) | Try | safe |
 | [video-director (win4r)](tools/video-director-win4r.md) | Try | safe |
 | [Video2X](tools/video2x.md) | Try | safe |
 | [vite-plugin-pwa](tools/vite-plugin-pwa.md) | Try | safe |
@@ -464,18 +465,18 @@
 | [Ayrshare Claude plugin + MCP](tools/ayrshare-claude-plugin-mcp.md) | Skip | safe |
 | [Bark (Suno)](tools/bark-suno.md) | Skip | caution |
 | [Blender skills (EL4CTEO)](tools/blender-skills-el4cteo.md) | Skip | safe |
-| [blueprint-animation (moguzbulbul)](tools/blueprint-animation-moguzbulbul.md) | Skip | unreviewed |
+| [blueprint-animation (moguzbulbul)](tools/blueprint-animation-moguzbulbul.md) | Skip | safe |
 | [Booking.com connector](tools/booking-com-connector.md) | Skip | safe |
 | [brief2mp4 (qualixar)](tools/brief2mp4-qualixar.md) | Skip | safe |
 | [Cache Tax](tools/cache-tax.md) | Skip | safe |
 | [CapCut plugin in ChatGPT](tools/capcut-plugin-in-chatgpt.md) | Skip | unreviewed |
-| [cartoon-shorts-skill (Matteoikarieth96)](tools/cartoon-shorts-skill-matteoikarieth96.md) | Skip | unreviewed |
-| [cartoon-skill (artemiimillier)](tools/cartoon-skill-artemiimillier.md) | Skip | unreviewed |
+| [cartoon-shorts-skill (Matteoikarieth96)](tools/cartoon-shorts-skill-matteoikarieth96.md) | Skip | safe |
+| [cartoon-skill (artemiimillier)](tools/cartoon-skill-artemiimillier.md) | Skip | caution |
 | [caveman](tools/caveman.md) | Skip | safe |
 | [cc-arcade (terminal games mod)](tools/cc-arcade-terminal-games-mod.md) | Skip | safe |
 | [ChatGPT Dots (OpenAI)](tools/chatgpt-dots-openai.md) | Skip | unreviewed |
 | [chatgpt-gif-cinema (antropos17)](tools/chatgpt-gif-cinema-antropos17.md) | Skip | unreviewed |
-| [cinecode (zakariaf)](tools/cinecode-zakariaf.md) | Skip | unreviewed |
+| [cinecode (zakariaf)](tools/cinecode-zakariaf.md) | Skip | safe |
 | [cinematic-skill (Moh4696)](tools/cinematic-skill-moh4696.md) | Skip | unreviewed |
 | [cinematic-video-skill (mylxsw)](tools/cinematic-video-skill-mylxsw.md) | Skip | unreviewed |
 | [Claude Animated Shorts (cartoon-3d-short)](tools/claude-animated-shorts-cartoon-3d-short.md) | Skip | safe |

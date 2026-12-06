@@ -6,23 +6,22 @@
 - **GitHub repo:** https://github.com/artemiimillier/cartoon-skill @ e92360c (MIT)
 - **Price:** Skill free on GitHub, MIT (LICENSE file, checked 2026-11-21); Viralex AI price unknown
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-21
+- **Safety verdict:** caution
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-05
 
 ## Safety reason
 
-Not code-reviewed for safety. README (e92360c) lines 41-43: setup requires connecting the third-party Viralex AI MCP (https://mcp.viralex.ai/mcp) before anything else; line 98: optional OPENAI/GEMINI/ELEVENLABS keys and a TELEGRAM_BOT_TOKEN go in cartoon/.env; kit/scripts/send_telegram.py exists. Unverified: the Python/Node scripts and what Viralex receives -> Contain: separate project, pinned commit, no keys, no Telegram, demo render only. Checked 2026-11-21.
+Claude code read @e92360c (2026-12-05). No fix: SKILL.md:15 and kit/scripts/onboarding.py:52,92 block all work until the closed, hosted Viralex AI MCP (the author's own service, README.md:41,114) is connected; it receives your niche and reference links and has no code to read. Rest checked: keys stay in gitignored cartoon/.env (scripts/_common.py:11-19); make_character.py sends your photo to OpenAI or Gemini (lines 57, 71).
 
 ## Safe install
 
-Unreviewed: contain it: clone into a separate project folder on Windows, git checkout e92360c, read .claude/skills/cartoon/SKILL.md and kit/package.json first, copy the skill into that project's .claude\\skills\\ only (not %USERPROFILE%\.claude\\skills\), skip the Viralex MCP and send_telegram.py, add no API keys or bot tokens, keep Claude Code's normal permission prompts on. Get a review before real use.
+Safe install (fixes applied): only if you accept the Viralex gate: separate Windows project folder, git clone https://github.com/artemiimillier/cartoon-skill, git checkout e92360c, copy .claude/skills/cartoon into that project's .claude\\skills\\ only; spend-capped keys in cartoon/.env; skip make_character.py (uploads your photo) and send_telegram.py; keep Claude Code's permission prompts on. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the separate project, key caps and script skips: copy the skill into %USERPROFILE%\.claude\\skills\\ and follow the README setup.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Contain it: clone into a separate project folder on Windows, git checkout e92360c, read .claude/skills/cartoon/SKILL.md and kit/package.json first, copy the skill into that project's .claude\\skills\\ only (not %USERPROFILE%\.claude\\skills\), skip the Viralex MCP and send_telegram.py, add no API keys or bot tokens, keep Claude Code's normal permission prompts on.
+Reviewed @e92360c (Claude, 2026-12-05): caution, because setup is gated on the third-party Viralex AI MCP. cartoon-shorts-skill (safe, no hosted gate) does the same job.

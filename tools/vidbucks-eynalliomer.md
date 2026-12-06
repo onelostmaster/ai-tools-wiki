@@ -6,22 +6,22 @@
 - **GitHub repo:** https://github.com/eynalliomer/vidbucks @ 3ab86b1 (MIT)
 - **Price:** Free on GitHub, MIT (README and curated list, checked 2026-12-01)
 - **Decision:** Try
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-12-01
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-05
 
 ## Safety reason
 
-Not code-reviewed for safety by the wiki or a review bot; a project read the code at 3ab86b1 for fit (2026-11-30) but its trial run was refused in its sandbox. Verified from the README: a SessionStart hook reports status when Claude Code opens the folder, and its setup skill installs missing tools on your machine step by step.
+Claude code read @3ab86b1 (2026-12-05). SessionStart hook runs local node checks only (hooks/session-start.mjs:14, scripts/status.mjs:27); setup runs npm ci on core/package-lock.json (scripts/setup.mjs:41). Fixes: HyperFrames sends telemetry (NOTICE:11), so stay on Remotion; flow-bridge is a Chrome extension with debugger rights on flow.google.com (flow-bridge/extension/manifest.json:6), so do not load it. Remotion licence: NOTICE:8.
 
 ## Safe install
 
-Unreviewed: contain it: clone at the pinned commit 3ab86b1 into a sandbox folder, leave its SessionStart hook and the setup skill unrun until a review (do not say "set up Vidbucks"), no API keys, and copy only the two reference-analyser scripts if the user OKs that. Get a review before real use.
+Safe install (fixes applied): Windows: install Node 20+, ffmpeg and Python 3.12 yourself (skills/vidbucks-setup/SKILL.md:43-45); git clone https://github.com/eynalliomer/vidbucks, git checkout 3ab86b1; python -m venv %USERPROFILE%\.vidbucks-venv and set VIDBUCKS_PYTHON to its python.exe (SKILL.md:45); node scripts/setup.mjs; open Claude Code in the folder. Keep the default Remotion renderer (no HyperFrames), do not load flow-bridge, leave VIDBUCKS_MEDIA_API unset. Remotion is free for individuals and small teams (NOTICE:8). Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit, venv and renderer fixes: install it as a plugin from main and let its setup skill install everything, HyperFrames and flow-bridge included.
 
 ## Install notes
 
-Not code-reviewed yet: ask Claude to review it before installing. Claude Code: clone the repo and open Claude Code in the folder; the README's setup skill (/vidbucks-setup or /vidbucks:setup as a plugin) installs the rest.
+Reviewed @3ab86b1 (Claude, 2026-12-05): use the Safe install. Picked for a project reel breakdowns, and a project retired 2026-12-04, so no project needs it now.

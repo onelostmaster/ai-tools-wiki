@@ -112,6 +112,7 @@ Install from the repo HEAD as in mods/README.md.
 Run install\\install.ps1 with no options (user-wide) from the latest main.
 - [Blockbench (JannisX11)](tools/blockbench-jannisx11.md): YOLO (your own risk): skips the plugin restriction.
 Installer from blockbench.net, any plugins.
+- [blueprint-animation (moguzbulbul)](tools/blueprint-animation-moguzbulbul.md): YOLO (your own risk): skips the pinned commit and your own build: download blueprint-animation.zip v1.3.1 from the repo's Releases (README.md:49) and upload it in Customize > Skills.
 - [brand-guidelines (Anthropic)](tools/brand-guidelines-anthropic.md): YOLO (your own risk): skips copying only the one folder at the reviewed commit.
 /plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD, .claude-plugin/marketplace.json).
 - [brief2mp4 (qualixar)](tools/brief2mp4-qualixar.md): YOLO (your own risk): skips the pinned commit, the pinned hyperframes and leaving out brief2motion. In Claude Code: /plugin marketplace add qualixar/brief2mp4 then /plugin install brief2mp4@brief2mp4 (also installs brief2motion), or run install.ps1 -InstallTools to let winget install Node, ffmpeg and Git.
@@ -137,6 +138,8 @@ npm install -g canvas-sketch-cli
 - [Cap](tools/cap.md): YOLO (your own risk): skips the --dry-run preview.
 The CLI curl|sh one-liner from https://cap.so/docs/installation.
 - [career-ops](tools/career-ops.md): YOLO (your own risk): skips the pinned checkout, the lockfile and the update no. Claude Code: /plugin marketplace add career-ops-hq/career-ops then /plugin install career-ops@career-ops (README); the SessionStart hook then npm-installs floating ^ versions whenever they change, and you may accept updates.
+- [cartoon-shorts-skill (Matteoikarieth96)](tools/cartoon-shorts-skill-matteoikarieth96.md): YOLO (your own risk): skips the pinned commit and local voices: clone the latest main and put your OpenAI key in .env as .env.example shows.
+- [cartoon-skill (artemiimillier)](tools/cartoon-skill-artemiimillier.md): YOLO (your own risk): skips the separate project, key caps and script skips: copy the skill into %USERPROFILE%\.claude\\skills\\ and follow the README setup.
 - [caveman](tools/caveman.md): YOLO (your own risk): skips the pin, telemetry off and the setup ban.
 curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v4.1.0/install.sh | bash and run /caveman-setup.
 - [cc-arcade (terminal games mod)](tools/cc-arcade-terminal-games-mod.md): YOLO (your own risk): skips validate and the commit pin.
@@ -151,6 +154,7 @@ npm install
 npm run dev
 - [Chrome DevTools MCP (Google)](tools/chrome-devtools-mcp-google.md): YOLO (your own risk): skips the stats, CrUX and update-check opt-outs, the isolated profile and the pin.
 claude mcp add chrome-devtools -- npx chrome-devtools-mcp@latest
+- [cinecode (zakariaf)](tools/cinecode-zakariaf.md): YOLO (your own risk): skips the pinned commit and lockfile install: add it as a Claude Code plugin from main and let cinecode setup run npm install.
 - [cinetic](tools/cinetic.md): YOLO (your own risk): skips the commit pin and the manual copy.
 /plugin marketplace add Leonxlnx/cinetic then /plugin install cinetic@cinetic, or npx skills add Leonxlnx/cinetic#v1.5.1 (docs/setup.md; HEAD or the tag, not the reviewed commit).
 - [Claude Animated Shorts (cartoon-3d-short)](tools/claude-animated-shorts-cartoon-3d-short.md): YOLO (your own risk): skips the edits and the private references rule.
@@ -389,6 +393,8 @@ Accept the setup defaults.
 Run the Gradio demo with its public link and the README's --privileged container.
 - [HyperFrames](tools/hyperframes.md): YOLO (your own risk): skips the env vars and pin.
 Install latest and let the skill post feedback after every render.
+- [icm-architect (ICM workspace skill)](tools/icm-architect-icm-workspace-skill.md): YOLO (your own risk): skips the commit pin, the viz.py removal and the git-tracked rule.
+git clone https://github.com/RinDig/icm-architect ~/.claude/skills/icm-architect
 - [IconPark (ByteDance; archived)](tools/iconpark-bytedance-archived.md): YOLO (your own risk): skips the pin.
 Clone the repo and run its build.
 - [ida-pro-mcp](tools/ida-pro-mcp.md): YOLO (your own risk): skips unticking the unsafe tools and the config review.
@@ -819,6 +825,7 @@ npm install ai
 - [Vibe Kanban (BloopAI)](tools/vibe-kanban-bloopai.md): YOLO (your own risk): skips the permission-profile change; agents run with --dangerously-skip-permissions or their yolo modes.
 npx vibe-kanban with defaults.
 - [vibe-zhishi (gnipbao)](tools/vibe-zhishi-gnipbao.md): YOLO (your own risk): skips the pinned commit and pinned HyperFrames. In the workspace: git clone https://github.com/gnipbao/vibe-zhishi .claude/skills/vibe-zhishi, run npx hyperframes skills update, and let Claude Code follow the references as written (including hyperframes@latest upgrade).
+- [vidbucks (eynalliomer)](tools/vidbucks-eynalliomer.md): YOLO (your own risk): skips the pinned commit, venv and renderer fixes: install it as a plugin from main and let its setup skill install everything, HyperFrames and flow-bridge included.
 - [video-director (win4r)](tools/video-director-win4r.md): YOLO (your own risk): skips the commit pin and the venv.
 git clone https://github.com/win4r/video-director && pip install numpy Pillow
 - [Video2X](tools/video2x.md): YOLO (your own risk): skips the CLI-only route; the Qt6 GUI's source is not in the reviewed repo (no GUI folder or submodule at 7db9c18), so the GUI is unreviewed.
