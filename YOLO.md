@@ -155,6 +155,8 @@ npm run dev
 - [Chrome DevTools MCP (Google)](tools/chrome-devtools-mcp-google.md): YOLO (your own risk): skips the stats, CrUX and update-check opt-outs, the isolated profile and the pin.
 claude mcp add chrome-devtools -- npx chrome-devtools-mcp@latest
 - [cinecode (zakariaf)](tools/cinecode-zakariaf.md): YOLO (your own risk): skips the pinned commit and lockfile install: add it as a Claude Code plugin from main and let cinecode setup run npm install.
+- [cinematic-skill (Moh4696)](tools/cinematic-skill-moh4696.md): YOLO (your own risk): skips the pinned commit, copy install and version pins: curl -fsSL https://raw.githubusercontent.com/Moh4696/cinematic-skill/main/install.sh | bash, then pip install -r requirements.txt.
+- [cinematic-video-skill (mylxsw)](tools/cinematic-video-skill-mylxsw.md): YOLO (your own risk): skips the pinned commit and exact versions: copy main into .claude/skills and let setup.sh run npm i with the ^ ranges.
 - [cinetic](tools/cinetic.md): YOLO (your own risk): skips the commit pin and the manual copy.
 /plugin marketplace add Leonxlnx/cinetic then /plugin install cinetic@cinetic, or npx skills add Leonxlnx/cinetic#v1.5.1 (docs/setup.md; HEAD or the tag, not the reviewed commit).
 - [Claude Animated Shorts (cartoon-3d-short)](tools/claude-animated-shorts-cartoon-3d-short.md): YOLO (your own risk): skips the edits and the private references rule.
@@ -177,6 +179,7 @@ Clone https://github.com/anthropics/claude-quickstarts and follow each sample's 
 git clone https://github.com/erimburak/claude-video-studio and add any folder in Settings.
 - [claude-3d-animated-shorts (thuann-vn)](tools/claude-3d-animated-shorts-thuann-vn.md): YOLO (your own risk): skips the commit pin.
 git clone https://github.com/thuann-vn/claude-3d-animated-shorts %USERPROFILE%\.claude\\skills\\claude-3d-animated-shorts, then scripts/fetch-assets.sh and npm install in engine/
+- [claude-animated-documentary-skill (generalizingai)](tools/claude-animated-documentary-skill-generalizingai.md): YOLO (your own risk): skips the pinned commit and lockfile install: clone main and run npm install as SKILL.md says.
 - [claude-animation-skills (artemnovitckii)](tools/claude-animation-skills-artemnovitckii.md): YOLO (your own risk): skips the commit pin and the 127.0.0.1 change.
 Windows (WSL2): ./install.sh && ./setup.sh --voice; the render server listens on all interfaces with no ../ check.
 - [claude-code-mods (hamzafer)](tools/claude-code-mods-hamzafer.md): YOLO (your own risk): skips the pin and the mod filter.

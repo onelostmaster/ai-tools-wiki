@@ -8,7 +8,7 @@
 - **Decision:** Skip
 - **Safety verdict:** caution
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-05
+- **Last checked:** 2026-12-06
 
 ## Safety reason
 
@@ -24,4 +24,5 @@ YOLO (your own risk): skips the separate project, key caps and script skips: cop
 
 ## Install notes
 
+Caution: read the Safety reason and ask the user before installing.
 Reviewed @e92360c (Claude, 2026-12-05): caution, because setup is gated on the third-party Viralex AI MCP. cartoon-shorts-skill (safe, no hosted gate) does the same job.

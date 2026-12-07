@@ -477,13 +477,13 @@
 | [ChatGPT Dots (OpenAI)](tools/chatgpt-dots-openai.md) | Skip | unreviewed |
 | [chatgpt-gif-cinema (antropos17)](tools/chatgpt-gif-cinema-antropos17.md) | Skip | unreviewed |
 | [cinecode (zakariaf)](tools/cinecode-zakariaf.md) | Skip | safe |
-| [cinematic-skill (Moh4696)](tools/cinematic-skill-moh4696.md) | Skip | unreviewed |
-| [cinematic-video-skill (mylxsw)](tools/cinematic-video-skill-mylxsw.md) | Skip | unreviewed |
+| [cinematic-skill (Moh4696)](tools/cinematic-skill-moh4696.md) | Skip | safe |
+| [cinematic-video-skill (mylxsw)](tools/cinematic-video-skill-mylxsw.md) | Skip | safe |
 | [Claude Animated Shorts (cartoon-3d-short)](tools/claude-animated-shorts-cartoon-3d-short.md) | Skip | safe |
 | [Claude Skins](tools/claude-skins.md) | Skip | safe |
 | [Claude Video Studio (erimburak)](tools/claude-video-studio-erimburak.md) | Skip | safe |
 | [claude-after-effects-skill (AnmolChandiok)](tools/claude-after-effects-skill-anmolchandiok.md) | Skip | unreviewed |
-| [claude-animated-documentary-skill (generalizingai)](tools/claude-animated-documentary-skill-generalizingai.md) | Skip | unreviewed |
+| [claude-animated-documentary-skill (generalizingai)](tools/claude-animated-documentary-skill-generalizingai.md) | Skip | safe |
 | [claude-code-video-studio (lewislf)](tools/claude-code-video-studio-lewislf.md) | Skip | unreviewed |
 | [claude-code-video-toolkit](tools/claude-code-video-toolkit.md) | Skip | safe |
 | [claude-edit (ctskool)](tools/claude-edit-ctskool.md) | Skip | unreviewed |

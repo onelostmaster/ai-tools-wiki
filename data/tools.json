@@ -783,7 +783,7 @@
    "Safe install": "Safe install (fixes applied):\nLocal: npx @apify/actors-mcp-server@0.21.11 --telemetry-enabled=false --tools actors,docs,apify/web-search,apify/web-fetch. Hosted: https://mcp.apify.com?telemetry-enabled=false&tools=actors,docs. Token in env/secrets. Price each Actor run before it starts (a project tip).",
    "YOLO install": "YOLO (your own risk): skips telemetry off, the tool allowlist and price checks.\nnpx @apify/actors-mcp-server with defaults.",
    "Install notes": "Ask the user before installing. Local: npx @apify/actors-mcp-server@0.21.11 --telemetry-enabled=false --tools actors,docs,apify/web-search,apify/web-fetch. Hosted: https://mcp.apify.com?telemetry-enabled=false&tools=actors,docs. Token in env/secrets. Price each Actor run before it starts (a project tip).",
-   "Last checked": "2026-12-04"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "Apktool",
@@ -1279,7 +1279,7 @@
    "Safe install": "Safe install (fixes applied): claude.ai: git clone https://github.com/moguzbulbul/blueprint-animation, git checkout 29aa30b, zip a blueprint-animation folder holding SKILL.md and example-scene.jsx only (README.md:55-59, media left out), then Customize > Skills > Upload a skill. Claude Code (Windows): copy the same two files to %USERPROFILE%\\.claude\\\\skills\\\\blueprint-animation\\. Non-commercial use only (CC BY-NC 4.0).",
    "YOLO install": "YOLO (your own risk): skips the pinned commit and your own build: download blueprint-animation.zip v1.3.1 from the repo's Releases (README.md:49) and upload it in Customize > Skills.",
    "Install notes": "Reviewed @29aa30b (Claude, 2026-12-05): use the Safe install. Animates before/after UX screens from Figma in Claude Design; not a video-channel tool. Non-commercial licence.",
-   "Last checked": "2026-12-05"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "Booking.com connector",
@@ -1599,7 +1599,7 @@
    "Safe install": "Safe install (fixes applied): Windows with python3, node, ffmpeg and espeak-ng installed by you: git clone https://github.com/Matteoikarieth96/cartoon-shorts-skill, git checkout 984fb65, copy the folder to one project's .claude\\\\skills\\\\cartoon-shorts\\\\ (or %USERPROFILE%\\.claude\\\\skills\\\\cartoon-shorts\\). Leave OPENAI_API_KEY unset and .env empty so voices stay local; add a spend-capped OpenAI key only if you want its voices. Android: no.",
    "YOLO install": "YOLO (your own risk): skips the pinned commit and local voices: clone the latest main and put your OpenAI key in .env as .env.example shows.",
    "Install notes": "Reviewed @984fb65 (Claude, 2026-12-05): use the Safe install. Interview-first animated shorts engine (anime, manga, paper, painted and comic styles) rendered with headless Chrome and ffmpeg.",
-   "Last checked": "2026-12-05"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "cartoon-skill (artemiimillier)",
@@ -1614,8 +1614,8 @@
    "Safety reason": "Claude code read @e92360c (2026-12-05). No fix: SKILL.md:15 and kit/scripts/onboarding.py:52,92 block all work until the closed, hosted Viralex AI MCP (the author's own service, README.md:41,114) is connected; it receives your niche and reference links and has no code to read. Rest checked: keys stay in gitignored cartoon/.env (scripts/_common.py:11-19); make_character.py sends your photo to OpenAI or Gemini (lines 57, 71).",
    "Safe install": "Safe install (fixes applied): only if you accept the Viralex gate: separate Windows project folder, git clone https://github.com/artemiimillier/cartoon-skill, git checkout e92360c, copy .claude/skills/cartoon into that project's .claude\\\\skills\\\\ only; spend-capped keys in cartoon/.env; skip make_character.py (uploads your photo) and send_telegram.py; keep Claude Code's permission prompts on. Android: no.",
    "YOLO install": "YOLO (your own risk): skips the separate project, key caps and script skips: copy the skill into %USERPROFILE%\\.claude\\\\skills\\\\ and follow the README setup.",
-   "Install notes": "Reviewed @e92360c (Claude, 2026-12-05): caution, because setup is gated on the third-party Viralex AI MCP. cartoon-shorts-skill (safe, no hosted gate) does the same job.",
-   "Last checked": "2026-12-05"
+   "Install notes": "Caution: read the Safety reason and ask the user before installing.\nReviewed @e92360c (Claude, 2026-12-05): caution, because setup is gated on the third-party Viralex AI MCP. cartoon-shorts-skill (safe, no hosted gate) does the same job.",
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "caveman",
@@ -1775,7 +1775,7 @@
    "Safe install": "Safe install (fixes applied): Windows with Node 20+ and ffmpeg on PATH: git clone https://github.com/zakariaf/cinecode, git checkout ccf3491, npm ci --omit=dev in the folder (lockfile pins @napi-rs/canvas 1.1.0), open Claude Code there; skills load from .claude/skills. No GEMINI_API_KEY unless you want voices, and then a spend-capped key set in your shell, never in chat. Android: no.",
    "YOLO install": "YOLO (your own risk): skips the pinned commit and lockfile install: add it as a Claude Code plugin from main and let cinecode setup run npm install.",
    "Install notes": "Reviewed @ccf3491 (Claude, 2026-12-05): use the Safe install. Code-drawn animated films from a storyboard; only voices use a cloud model.",
-   "Last checked": "2026-12-05"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "cinematic-skill (Moh4696)",
@@ -1785,13 +1785,13 @@
    "GitHub repo": "https://github.com/Moh4696/cinematic-skill @ bf43556 (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-10)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed by a review bot. A project Tool Scout (Claude, 2026-11-10) read it and called it safe, rated 2/5 (different format: archive-photo documentaries). Repo and commit confirmed from github.com metadata, 2026-11-10.",
-   "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: read it on GitHub first (https://github.com/Moh4696/cinematic-skill @ bf43556); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\\.claude\\\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
-   "Last checked": "2026-11-17"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @bf43556 (2026-12-06): no hooks or keys. Fixes: the README's curl|bash line (install.sh:5) clones main into ~/.cinematic-skill and links every agent found, so clone at the pin and run ./install.sh --claude --copy instead; requirements.txt:4-7 are unpinned, so install the versions given below. Scripts fetch fonts (get_fonts.py:23-24), maps (make_map.py:9) and Wikimedia Commons images (SKILL.md:23); ffmpeg runs as argument lists.",
+   "Safe install": "Safe install (fixes applied): Windows (Git Bash or WSL): git clone https://github.com/Moh4696/cinematic-skill, git checkout bf43556, ./install.sh --claude --copy (no curl|bash, no other agents). Python venv: pip install skia-python==144.1 \"numpy>=1.24,<3\" \"pillow>=10,<12\" \"scipy>=1.10,<2\"; ffmpeg on PATH. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pinned commit, copy install and version pins: curl -fsSL https://raw.githubusercontent.com/Moh4696/cinematic-skill/main/install.sh | bash, then pip install -r requirements.txt.",
+   "Install notes": "Reviewed @bf43556 (Claude, 2026-12-06): use the Safe install. Narrated documentary-style films drawn by code (skia), with archive photos, maps and captions.",
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "cinematic-video-skill (mylxsw)",
@@ -1801,13 +1801,13 @@
    "GitHub repo": "https://github.com/mylxsw/cinematic-video-skill @ 0fbcccc (MIT)",
    "Price": "Free on GitHub, MIT; Remotion needs a company license above small-team size (README, checked 2026-12-01)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. README: Claude Code picks the skill up automatically; rendering uses Remotion, which has its own license (free for individuals and small teams).",
-   "Safe install": "Unreviewed: contain it: copy the skill from the pinned commit 0fbcccc into one sandbox project (project scope, not ~/.claude/skills), no API keys, network off except the npm install for Remotion. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Claude Code: put the skill folder in .claude/skills (README).",
-   "Last checked": "2026-12-01"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @0fbcccc (2026-12-06): instructions plus a Remotion template, no hooks or keys. Fixes: template/video/package.json:9-17 uses ^ ranges with no lockfile, so remove the ^ before npm i; template/tools/setup.sh:10-12 downloads three Google Fonts files from github.com/google/fonts (expected). setup.sh is bash, so on Windows run it in WSL or Git Bash.",
+   "Safe install": "Safe install (fixes applied): Windows: git clone https://github.com/mylxsw/cinematic-video-skill, git checkout 0fbcccc, copy the folder to one project's .claude\\\\skills\\\\cinematic-video\\\\ (README). In each new project, delete every ^ in template/video/package.json (exact 4.0.529 Remotion versions) before setup.sh runs npm i; run setup.sh in WSL or Git Bash. Remotion is free for individuals and small teams. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pinned commit and exact versions: copy main into .claude/skills and let setup.sh run npm i with the ^ ranges.",
+   "Install notes": "Reviewed @0fbcccc (Claude, 2026-12-06): use the Safe install. Research-to-film skill for timeline-style explainer videos in Remotion.",
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "cinetic",
@@ -2073,13 +2073,13 @@
    "GitHub repo": "https://github.com/generalizingai/claude-animated-documentary-skill @ 70419b1 (MIT)",
    "Price": "Free on GitHub, MIT; Remotion license rules apply (README, checked 2026-12-01)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. README: install to ~/.claude/skills/animated-documentary; the starter runs npm install and npm run demo; Remotion needs a company license for larger companies.",
-   "Safe install": "Unreviewed: contain it: copy the skill from the pinned commit 70419b1 into one sandbox project (.claude/skills in that project, not ~/.claude/skills), run npm install with --ignore-scripts in the starter, no API keys. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Claude Code: ~/.claude/skills/animated-documentary (README); starter: cd animated-documentary/starter && npm install && npm run demo.",
-   "Last checked": "2026-12-01"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @70419b1 (2026-12-06): one skill plus a Remotion starter, no hooks. The only network call is ElevenLabs text-to-speech in starter/scripts/voice.py:25,38, using ELEVENLABS_API_KEY from your environment. SKILL.md:17 runs npm install although starter/package-lock.json is committed; fix: npm ci, so the locked versions install.",
+   "Safe install": "Safe install (fixes applied): Windows: git clone https://github.com/generalizingai/claude-animated-documentary-skill, git checkout 70419b1, copy the animated-documentary folder to %USERPROFILE%\\.claude\\\\skills\\\\animated-documentary\\\\ (README.md:12-13); for each film copy starter/ to a new folder and run npm ci there (not npm install). Set ELEVENLABS_API_KEY in your own shell, never in chat; Remotion licence rules apply. claude.ai: zip the same folder and upload it under Skills. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pinned commit and lockfile install: clone main and run npm install as SKILL.md says.",
+   "Install notes": "Reviewed @70419b1 (Claude, 2026-12-06): use the Safe install. Animated documentary films in Remotion with ElevenLabs narration.",
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "claude-animation-skills (artemnovitckii)",
@@ -3279,7 +3279,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows (Claude Code, PowerShell): `git clone https://github.com/Leonxlnx/earshot; cd earshot; git checkout 591fa3e` (the reviewed commit); `python -m venv .venv`; `.venv\\Scripts\\python -m pip install torch --index-url https://download.pytorch.org/whl/cpu`; `.venv\\Scripts\\python -m pip install -e \".[mcp]\"` (no llm extra); then `claude mcp add earshot --scope user -e EARSHOT_THREADS=3 -- C:\\path\\to\\earshot\\.venv\\Scripts\\python.exe -m earshot mcp`, and copy skills\\\\earshot into %USERPROFILE%\\.claude\\\\skills\\. Never set GEMINI_API_KEY (over MCP the agent gives consent for the Gemini upload itself). After the first run has downloaded the ~1.1 GB of pinned models, set EARSHOT_OFFLINE=1. Hermes: unconfirmed: the same MCP command under mcp_servers in ~/.hermes/config.yaml. Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the commit pin, the CPU-only torch index and offline mode.\n`git clone https://github.com/Leonxlnx/earshot` then `pip install -e \".[mcp]\"` and `claude mcp add earshot -- python -m earshot mcp` (still never set GEMINI_API_KEY).",
    "Install notes": "Claude Code (Windows PowerShell): `git clone https://github.com/Leonxlnx/earshot; cd earshot; python -m venv .venv; .venv\\Scripts\\python -m pip install torch --index-url https://download.pytorch.org/whl/cpu; .venv\\Scripts\\python -m pip install -e \".[mcp]\"` (skip the `llm` extra), then `claude mcp add earshot --scope user -e EARSHOT_THREADS=3 -- C:\\path\\to\\earshot\\.venv\\Scripts\\python.exe -m earshot mcp` (replace `C:\\path\\to\\earshot` with your clone's folder), and copy `skills\\earshot` (+ optional `skills\\real-sound`) into `%USERPROFILE%\\.claude\\skills\\` (README, per a review; Windows paths unconfirmed). Don't set `GEMINI_API_KEY`; never paste keys into chat.\nHermes: unconfirmed: the same earshot MCP command under `mcp_servers` in `~/.hermes/config.yaml`, and copy the skill folders into `~/.hermes/skills/` .",
-   "Last checked": "2026-11-18"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "easings.net (Easing Functions Cheat Sheet)",
@@ -3663,7 +3663,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code cloud / Hermes: preinstalled, nothing to do. Windows: ffmpeg.org ships source only; use a Windows build linked from https://ffmpeg.org/download.html, only after the user OKs it for that PC. Android: not used.",
    "YOLO install": "",
    "Install notes": "Claude Code: no confirmed command yet; follow the official docs at [https://ffmpeg.org/download.html](https://ffmpeg.org/download.html)\nHermes: no confirmed command yet; follow the official docs at [https://ffmpeg.org/download.html](https://ffmpeg.org/download.html)",
-   "Last checked": "2026-12-04"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "ffmpeg-mcp (yubraaj11)",
@@ -4207,7 +4207,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: in its own tools folder `npm install -D -E gltfjsx@6.5.2` (package.json 6.5.2 at the reviewed f4fbfa2; npm latest 6.5.3 was not read), then `npx gltfjsx model.glb`. Run it only on model files from the project: a .gltf that names external buffer or texture URLs gets them fetched (src/bin/GLTFLoader.js:1504); .glb files keep everything inside. Skip --transform unless needed, since only that path uses the optional sharp, whose install downloads a prebuilt libvips. Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the folder install and the exact reviewed version.\n`npx gltfjsx model.glb` (runs npm latest 6.5.3).",
    "Install notes": "Claude Code: `npx gltfjsx model.glb` (usage from the npm README; `model.glb` is your GLTF/GLB model file). Official docs: https://www.npmjs.com/package/gltfjsx\nNote: run it only on model files you trust, since a .gltf file can point to extra buffer or texture URLs that get fetched. The --transform option pulls in sharp, whose install downloads a prebuilt image library.\nTip (2026-11-08, from a project): 6.5.2 in its own folder; sharp needs its own install script for prebuilt libvips; output imports drei useGLTF.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "godot-mcp (Coding-Solo)",
@@ -4959,7 +4959,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (a project only): already listed in .claude/settings.json (PR #1); it loads in new threads only after tool-scout/setup-script-plugins.sh runs from the environment setup script (a project tool scout). Keep the reviewed v0.4.1 and leave its opt-in hook off unless you want it (local-only, Claude review 2026-10-30). Other projects and platforms: no install path, because no official repo or marketplace name is recorded; do not install a copy found by search. unverified: the source repo; contain it by using only a project marketplace entry Claude reviewed.",
    "YOLO install": "",
    "Install notes": "Claude Code (a project): listed in the project's `.claude/settings.json` (PR #1), but per a project tool scout it does not load in new threads until its marketplace is registered via `tool-scout/setup-script-plugins.sh` in the environment's setup script.\nClaude Code (other projects): no confirmed command yet; no marketplace name or repo URL is recorded.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "icm-architect (ICM workspace skill)",
@@ -5055,7 +5055,7 @@
    "Safe install": "Safe install (fixes applied):\nnpx --yes github:img2threejs/img2threejs#0c0c49b install, then the same with doctor. Never run img2 add img2glb; don't run integrations/vision. Hermes: same installer, then the README's ln -sfn line.",
    "YOLO install": "YOLO (your own risk): skips the pin and adds the hosted add-ons.\nnpx --yes img2threejs@latest install then img2 add img2glb --yes.",
    "Install notes": "Ask the user before installing.\nClaude Code: `npx --yes img2threejs@latest install`, check with `npx --yes img2threejs@latest doctor` (README).\nHermes: same installer (writes `~/.hermes/skills/`), then link it into your profile with the `ln -sfn` line in the README (README).\nPin 0c0c49b. Skip the unpinned npx installer; keep the mesh3d add-on (uploads images to a hosted space) and the vision add-on (downloads models) off.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "ImHex",
@@ -5135,7 +5135,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows), project-local (only that project gets it): `git clone https://github.com/Jakeschincariol/instagram-agent-skill.git`, `git -C instagram-agent-skill checkout d03c56b` (the reviewed commit, still HEAD on 2026-11-14), then copy `skills/ig-*` into the project's `.claude/skills/` (README Install). The plugin route `/plugin marketplace add Jakeschincariol/instagram-agent-skill` then `/plugin install instagram-agent` (README:40-41) installs it for your user in every project; use it only if you want that. a project: it is already listed in .claude/settings.json (PR #5); it loads in new threads only once tool-scout/setup-script-plugins.sh runs from the environment setup script. No network code and it never posts (code read d03c56b), so nothing else to switch off.",
    "YOLO install": "YOLO (your own risk): skips the commit pin and installs for your user in every project.\n/plugin marketplace add Jakeschincariol/instagram-agent-skill\n/plugin install instagram-agent",
    "Install notes": "Claude Code (a project): listed in the project's `.claude/settings.json` (PR #5), but per a project tool scout it does not load in new threads until the setup-script fix (`tool-scout/setup-script-plugins.sh`).\nClaude Code (other projects): no confirmed command yet; follow the official docs at [https://github.com/Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "Instagram Graph API (insights)",
@@ -5503,7 +5503,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: copy only the needed GLB files (plus the colormap) from the repo's models folder at commit 4535092 and keep LICENSE.md with them. No code runs; the Godot project is not needed.",
    "YOLO install": "",
    "Install notes": "Claude Code / Windows: copy the needed GLB files from the repo models folder at a pinned commit and keep LICENSE.md. kenney.nl is blocked from cloud runs; the GitHub copy works. The Godot project itself is not needed.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "Kokoro (hexgrad/kokoro)",
@@ -5759,7 +5759,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: inside the project's virtual environment `pip install librosa==1.0.0`. Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the virtual environment and the exact pin.\n`pip install librosa`",
    "Install notes": "Claude Code: `pip install librosa` (PyPI, checked 2026-10-31). In a project it runs inside `pipeline/audit_video.py`.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "LightCraft",
@@ -6911,7 +6911,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows: the LTS release only, `winget install OpenJS.NodeJS.LTS` or the LTS installer from https://nodejs.org/en/download. Claude Code cloud: preinstalled, nothing to do. Android: not used. Install project packages locally with exact pins, never `npm install -g`.",
    "YOLO install": "",
    "Install notes": "Claude Code: preinstalled in the Claude Code cloud container; elsewhere no confirmed command yet; follow the official docs at [https://nodejs.org/en/download](https://nodejs.org/en/download)",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "notebooklm-py (teng-lin)",
@@ -7487,7 +7487,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (cloud or Windows), Hermes: python -m pip install openpyxl==3.1.5 defusedxml, and leave OPENPYXL_DEFUSEDXML unset so the safe XML parser is used for files from outside. Cloud containers already have openpyxl 3.1.5; add defusedxml before opening any .xlsx you did not write. claude.ai, Android: no.",
    "YOLO install": "YOLO (your own risk): skips defusedxml and the version pin.\npython -m pip install openpyxl",
    "Install notes": "Safe, already in use (a project, a project).\nPython library: pip install openpyxl==3.1.5 defusedxml.",
-   "Last checked": "2026-12-04"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "OpenSandbox",
@@ -7951,7 +7951,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): py -m venv .venv, .venv\\\\Scripts\\\\pip install playwright==1.65.3 (security release of 2026-12-01: bundled cross-spawn 7.0.6 to 7.1.0 for an advisory and Node.js 26.14.0, per the playwright-python v1.65.3 release notes; PyPI latest, checked 2026-12-02), then .venv\\\\Scripts\\\\playwright install chromium so only Chromium downloads, not every browser (Playwright docs: playwright install <browser>). a project container: same commands inside the container; they last one session.",
    "YOLO install": "YOLO (your own risk): skips the venv and version pin, and downloads every browser.\npip install playwright\nplaywright install",
    "Install notes": "Claude Code: `pip install playwright` (PyPI), then `playwright install` to download the browsers (official Playwright docs); in a project container, installs last one session.",
-   "Last checked": "2026-12-02"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "Playwright CLI",
@@ -8319,7 +8319,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: inside the project's virtual environment `pip install scenedetect==0.7.2` (the version a project uses). Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the virtual environment and the exact pin.\n`pip install --upgrade scenedetect`",
    "Install notes": "Claude Code: `pip install --upgrade scenedetect` (PyPI; it suggests `scenedetect-headless` for servers). a project uses 0.7.2.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "pysubs2",
@@ -8351,7 +8351,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows: the installer from https://www.python.org/downloads/. Claude Code cloud / Hermes: preinstalled, nothing to do. Android: not used. Per project, `python -m venv .venv` and install packages only inside it with exact pins, never into the system Python.",
    "YOLO install": "",
    "Install notes": "Claude Code: preinstalled in the Claude Code cloud container; elsewhere no confirmed command yet; follow the official docs at [https://www.python.org/downloads/](https://www.python.org/downloads/)",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "r2ai",
@@ -8463,7 +8463,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: in the project folder `npm install -E @react-three/fiber@9.8.2 three@0.186.1` (the reviewed v9.8.2, d74622e; pairs with React 19). useLoader fetches any URL it is given (core/hooks.tsx:118, 139), so load models and textures only from project files. Android: runs in the browser, nothing to install.",
    "YOLO install": "YOLO (your own risk): skips the exact reviewed pins.\n`npm install three @react-three/fiber`",
    "Install notes": "Claude Code: `npm install three @react-three/fiber` (official R3F docs); version 9 pairs with React 19. a project pins `@react-three/fiber@9.8.2` with `three@0.186.1` (see the Remotion row).\nLoading: useLoader fetches whatever URL you pass through the three.js loader, so load models and textures from your own project files or trusted hosts. The repo's own postinstall (root package.json) is for working on R3F itself and is not in the published npm package.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "react-postprocessing (pmndrs)",
@@ -8623,7 +8623,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: in the project folder `npm install -E --no-fund --no-audit remotion@4.0.539 @remotion/cli@4.0.539 @remotion/three@4.0.539 @remotion/media-utils@4.0.539 react@19 react-dom@19 three@0.186.1 @react-three/fiber@9.8.2 typescript @types/react @types/three` (a project's pinned set, about 340 MB), never `npm install -g`. Unverified: the framework code (not reviewed): keep it local to the project folder, no API keys in its env. Cloud renders use software WebGL (set in remotion.config.ts). Licence: free for individuals and companies of up to 3 people. Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the exact pins.\n`npx create-video@latest`",
    "Install notes": "Claude Code: new project: `npx create-video@latest` (Remotion docs).\nClaude Code: a project's pinned install: `npm install --no-fund --no-audit remotion@4.0.539 @remotion/cli@4.0.539 @remotion/three@4.0.539 @remotion/media-utils@4.0.539 react@19 react-dom@19 three@0.186.1 @react-three/fiber@9.8.2 typescript @types/react @types/three` (rubber-short commands, a project Resources; about 340 MB of `node_modules`).\nClaude Code: no GPU in the cloud, so renders use software WebGL (SwiftShader, set in `remotion.config.ts`).\nClaude Code: for agent help, add the Remotion agent skills or the Remotion Claude Code plugin (separate rows).",
-   "Last checked": "2026-12-01"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "Remotion agent skills (official)",
@@ -8655,7 +8655,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): `claude plugin marketplace add remotion-dev/claude-code-plugin`, then `claude plugin install remotion@remotion`, then restart Claude Code (remotion.dev/docs/ai/claude-code-plugin). Before using Remotion itself in a for-profit company with 4+ employees, get the paid company license (Remotion license).",
    "YOLO install": "",
    "Install notes": "Claude Code: in a project it is listed in the project's `.claude/settings.json` (PR #1), but a project scout says it is not loading in new threads yet (marketplace not registered; a setup-script fix is pending).\nClaude Code: elsewhere, `claude plugin marketplace add remotion-dev/claude-code-plugin`, then `claude plugin install remotion@remotion`, then restart Claude Code (Remotion's docs: [https://www.remotion.dev/docs/ai/claude-code-plugin](https://www.remotion.dev/docs/ai/claude-code-plugin)).",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "Remotion Motion Graphics Skills",
@@ -9871,7 +9871,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: in the project folder `npm install -E three-bvh-csg@0.0.18 three-mesh-bvh@0.9.18` (the tarballs a review bot read; needs three >= 0.179), as a project pins them.",
    "YOLO install": "YOLO (your own risk): skips the exact pins on the reviewed versions.\n`npm install three-bvh-csg three-mesh-bvh`",
    "Install notes": "Claude Code / Windows: npm install three-bvh-csg@0.0.18 three-mesh-bvh@0.9.18 (pin exact, as a project does in its project package.json). Browser-side library; needs three >= 0.179.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "three.js (three@0.186.1)",
@@ -9887,7 +9887,7 @@
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: in the project folder `npm install -E three@0.186.1` (the reviewed r186 build a project pins); load models and textures only from project files, since FileLoader fetches any URL it is given (loaders/FileLoader.js:141). Android: runs in the browser, nothing to install.",
    "YOLO install": "YOLO (your own risk): skips the exact reviewed pin.\n`npm install three`",
    "Install notes": "Claude Code: `npm install three` (npm package `three`); a project pins `three@0.186.1` in its Remotion install (see the Remotion row). Official docs: https://threejs.org/docs/\nLoading: FileLoader and ImageBitmapLoader fetch whatever URL you pass them, so load models and textures from your own project files or trusted hosts. Note: npm 'latest' is now 0.187.0; a project stays pinned at 0.186.1 (the reviewed version).",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "Threejs-Awesome-Graphics-Agent-Skills (scottstts)",
@@ -9903,7 +9903,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code on Windows: copy only the skill folders you need from skills/ at commit 53eb5a2 into %USERPROFILE%\\.claude\\\\skills\\\\ (a project uses 7). Never copy code from the GPL-3.0 example folders into MIT projects.",
    "YOLO install": "YOLO (your own risk): skips the pinned commit and the hand-picked folders.\n`npx threejs-awesome-graphics-agent-skills install`",
    "Install notes": "Claude Code on Windows: the simplest route is to copy only the skill folders you want from skills/ into %USERPROFILE%\\.claude\\\\skills\\\\ (a project uses 7 Markdown guide skills pinned at 53eb5a2). The repo's Node installer (npx threejs-awesome-graphics-agent-skills install) also works: it uses only Node built-ins, makes no network calls, and only replaces skill folders it recorded in its own manifest unless you pass --force. Do not copy code from the GPL-3.0 example folders (they ship their own GPL-3.0.txt and THIRD_PARTY_LICENSES.md) into MIT projects. The .claude/CLAUDE.md file is the author's maintainer notes and only applies if you open the repo itself in Claude Code.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "TikTok Business API",
@@ -10511,7 +10511,7 @@
    "Safe install": "Safe install (fixes applied): Windows: install Node 20+, ffmpeg and Python 3.12 yourself (skills/vidbucks-setup/SKILL.md:43-45); git clone https://github.com/eynalliomer/vidbucks, git checkout 3ab86b1; python -m venv %USERPROFILE%\\.vidbucks-venv and set VIDBUCKS_PYTHON to its python.exe (SKILL.md:45); node scripts/setup.mjs; open Claude Code in the folder. Keep the default Remotion renderer (no HyperFrames), do not load flow-bridge, leave VIDBUCKS_MEDIA_API unset. Remotion is free for individuals and small teams (NOTICE:8). Android: no.",
    "YOLO install": "YOLO (your own risk): skips the pinned commit, venv and renderer fixes: install it as a plugin from main and let its setup skill install everything, HyperFrames and flow-bridge included.",
    "Install notes": "Reviewed @3ab86b1 (Claude, 2026-12-05): use the Safe install. Picked for a project reel breakdowns, and a project retired 2026-12-04, so no project needs it now.",
-   "Last checked": "2026-12-05"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "video-as-code (zenitlab)",
@@ -11103,7 +11103,7 @@
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): `/plugin marketplace add Jakeschincariol/youtube-agent-skill`, then `/plugin install youtube-agent`. No dependencies, hooks or network code (code read a2feb21), so there is nothing else to switch off. It writes only ~/.claude/youtube/voice.md. Hermes: unconfirmed path: copy skills/yt-* into a folder under ~/.hermes/skills/ and start a new session.",
    "YOLO install": "",
    "Install notes": "Claude Code: `/plugin marketplace add Jakeschincariol/youtube-agent-skill` then `/plugin install youtube-agent`, or copy `skills/yt-*` into `~/.claude/skills/`\nHermes: unconfirmed: copy the `skills/yt-*` folders into a category folder of your choice under `~/.hermes/skills/`, then start a new session",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "YouTube Analytics API (yt-analytics.readonly)",
@@ -11215,7 +11215,7 @@
    "Safe install": "Safe install (fixes applied):\nA download skill skill's pinned venv and the full 'Every run' command in Install notes. Never -U from agents, never cookies.",
    "YOLO install": "YOLO (your own risk): skips the pin, config and plugin blocks and the no-cookies rule.\npip install -U yt-dlp then yt-dlp --cookies-from-browser chrome URL.",
    "Install notes": "Caution: read the Safety reason and ask the user before installing.\nClaude Code: use a download skill skill (user's account skill): pinned venv with pip install --only-binary=\\:all\\: \"yt-dlp[default,pin,pin-deno,pin-curl-cffi]==2026.10.26\". Cloud projects must allow instagram.com, *.instagram.com, *.cdninstagram.com, *.fbcdn.net (TikTok: tiktok.com, *.tiktok.com, *.tiktokcdn.com, *.tiktokcdn-us.com, *.tiktokv.com; YouTube: youtube.com, *.youtube.com, *.googlevideo.com, *.ytimg.com) under Network access.\nOne Unix user per bot.\nEvery run: YTDLP_NO_PLUGINS=1 yt-dlp --ignore-config --no-config-locations --no-plugin-dirs --no-remote-components --no-cookies --no-cookies-from-browser --no-exec --no-exec-before-download --no-playlist -t sleep -P <own folder> -o \"%(id)s.%(ext)s\" -- URL\nStandalone binary check: sha256sum must equal 767ba9dce7052aa196f8b12652f433d76de128ba168966fa84b6394d5e6c6795 (yt-dlp_linux 2026.10.26) or e51e69e89489f199530f13d32a4342da3ddb2cf34842f364603a066db05afbf3 (zipimport yt-dlp), from the GPG-verified SHA2-256SUMS.\nRules: no -U from agents (a human updates within ~1 week of each stable, at once for Security releases); never a project's or any posting account's cookies; on a bot check, 403 or 429 stop and ask for the file; never re-upload third-party clips; only deno as JS runtime; no apt package. Hermes: not needed (its youtube-content skill uses youtube-transcript-api).\nTip (2026-11-01, from the wiki and a review bot): for captions use `--sub-langs en,en-orig`, not `en.*` (that hits HTTP 429). Private posts, Stories, Saved and DMs need sign-in, which the no-cookies rule rules out, so ask the user for the file.\nTip (2026-11-02, from the wiki): from a cloud container, Instagram and TikTok downloads work (TikTok needs the curl_cffi extra), but YouTube gives only info and captions; the video file itself returns HTTP 403, so ask the user for the file.",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-06"
   },
   {
    "Name": "yumurta-stili (kodlaciz)",
