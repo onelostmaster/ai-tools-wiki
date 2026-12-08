@@ -5,10 +5,10 @@
 - **Official URL:** https://github.com/pmndrs/gltfjsx
 - **GitHub repo:** https://github.com/pmndrs/gltfjsx @ f4fbfa2 (master, 2024-11-04, package.json 6.5.2, MIT). npm latest is 6.5.3, published the same day; its gitHead c7d88c9 is not on GitHub, so 6.5.3 itself was not read.
 - **Price:** Free (MIT)
-- **Decision:** Install
+- **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-06
+- **Last checked:** 2026-12-07
 
 ## Safety reason
 

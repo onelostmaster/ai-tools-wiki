@@ -1,5 +1,5 @@
 {
- "count": 706,
+ "count": 707,
  "tools": [
   {
    "Name": "/bro skill",
@@ -2057,13 +2057,13 @@
    "GitHub repo": "https://github.com/AnmolChandiok/claude-after-effects-skill @ 4c19026 (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-10)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-10) rated the other curated-list additions 0.5-1/5 for fit only (README only). Repo and latest commit confirmed from github.com metadata, 2026-11-10.",
-   "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: read it on GitHub first (https://github.com/AnmolChandiok/claude-after-effects-skill @ 4c19026); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\\.claude\\\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
-   "Last checked": "2026-11-17"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @4c19026 (2026-12-07): one skill plus ExtendScript helpers, no hooks, keys or network calls. run_in_ae.sh:4-5,14 needs After Effects' \"Allow Scripts to Write Files and Access Network\" on and drives AE with osascript (macOS only); fix: turn that setting on only for the build and off after. On Windows the skill hands you a build.jsx to run yourself (README.md:54).",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows): git clone https://github.com/AnmolChandiok/claude-after-effects-skill, git checkout 4c19026, copy plugins/ae-editable-project/skills/ae-editable-project to %USERPROFILE%\\.claude\\\\skills\\\\ae-editable-project\\. Run the build.jsx it writes yourself in After Effects (File > Scripts > Run Script File); switch on \"Allow Scripts to Write Files and Access Network\" only while it runs. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pinned commit and the scripting toggle: /plugin marketplace add AnmolChandiok/claude-after-effects-skill and leave AE's script network setting on.",
+   "Install notes": "Reviewed @4c19026 (Claude, 2026-12-07): use the Safe install. Turns a code-rendered video into an editable After Effects project; needs After Effects.",
+   "Last checked": "2026-12-07"
   },
   {
    "Name": "claude-animated-documentary-skill (generalizingai)",
@@ -2121,13 +2121,13 @@
    "GitHub repo": "https://github.com/lewislf/claude-code-video-studio @ 07ec7f7 (MIT)",
    "Price": "Free, MIT (github.com, checked 2026-11-14)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-14) listed it but did not read or rate it. Repo and commit confirmed from github.com metadata, 2026-11-14.",
-   "Safe install": "Unreviewed: contain it: WSL2 Ubuntu only, in a separate folder or devcontainer, with the venv the README names (~/.venvs/studio), pin commit 07ec7f7, no keys, and network only for the model downloads. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nREADME:144 requires an NVIDIA GPU, Linux with systemd-run (memory caps), ffmpeg and Node 22+; the skills run studio/ scripts with python3, ffmpeg and systemd-run (README:173). Not a native Windows tool. unverified: whether it works under WSL2.",
-   "Last checked": "2026-11-14"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @07ec7f7 (2026-12-07): no hooks or keys; README.md:162-170 lists every download. The skills run npx hyperframes@0.8.185 (studio/scenes.py:16,48), which sends telemetry unless switched off; fix: npx hyperframes@0.8.185 telemetry disable first. Models download from Hugging Face (studio/tts.py:60, music.py:21); MusicGen weights are non-commercial (README.md:176). Needs Linux with an NVIDIA GPU (systemd-run, CUDA).",
+   "Safe install": "Safe install (fixes applied): Linux or WSL2 with an NVIDIA GPU, Python venv, ffmpeg, Node: git clone https://github.com/lewislf/claude-code-video-studio, git checkout 07ec7f7, add the folder as a Claude Code plugin from that clone; run npx hyperframes@0.8.185 telemetry disable once before the first video. Use your own licensed music on monetized videos (MusicGen is CC-BY-NC). Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pinned commit and the telemetry switch-off: install the plugin from main and let HyperFrames run with its defaults.",
+   "Install notes": "Reviewed @07ec7f7 (Claude, 2026-12-07): use the Safe install. Local GPU studio: script to narrated video with OmniVoice voices, MusicGen music and HyperFrames scenes.",
+   "Last checked": "2026-12-07"
   },
   {
    "Name": "claude-code-video-toolkit",
@@ -2281,13 +2281,13 @@
    "GitHub repo": "https://github.com/cmak34/claude-remotion-skill @ bfcbaee (MIT)",
    "Price": "Free on GitHub, MIT (LICENSE file, checked 2026-11-20); Remotion has its own licence (free for individuals and small teams)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. Unverified: skill files and Remotion/npm dependencies -> Contain: separate project folder, pinned commit, no keys. Commit and LICENSE confirmed on github.com, 2026-11-20.",
-   "Safe install": "Unreviewed: contain it: clone into a separate project folder on Windows, git checkout bfcbaee, read SKILL.md and package.json first, npm install only from a lockfile with --ignore-scripts, add no API keys, keep Claude Code's normal permission prompts on (never --dangerously-skip-permissions). Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nContain it: clone into a separate project folder on Windows, git checkout bfcbaee, read SKILL.md and package.json first, npm install only from a lockfile with --ignore-scripts, add no API keys, keep Claude Code's normal permission prompts on (never --dangerously-skip-permissions).",
-   "Last checked": "2026-11-20"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @bfcbaee (2026-12-07): one skill, a Remotion template and 3 bash helpers; no hooks, keys or network calls of its own. scripts/cleanup.sh deletes only video_*.mp4 in ./output and has --dry-run. Fix: template/package.json:9-12 uses ^ ranges with no lockfile, so pin exact versions before npm install. scaffold.sh refuses a non-empty folder unless --force (lines 36-39).",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows, Git Bash or WSL for the .sh helpers): git clone https://github.com/cmak34/claude-remotion-skill, git checkout bfcbaee, copy the folder to %USERPROFILE%\\.claude\\\\skills\\\\claude-remotion-skill\\. In each scaffolded project, replace the ^ ranges in package.json with exact versions (e.g. remotion and @remotion/cli 4.0.539) before npm install; run cleanup.sh with --dry-run first. Remotion is free for individuals and small teams. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pinned commit and exact versions: copy main into your skills folder and npm install the template as shipped.",
+   "Install notes": "Reviewed @bfcbaee (Claude, 2026-12-07): use the Safe install. Manifest-driven Remotion template for product and screen-recording videos.",
+   "Last checked": "2026-12-07"
   },
   {
    "Name": "claude-seo (AgriciDaniel)",
@@ -2313,13 +2313,13 @@
    "GitHub repo": "https://github.com/SyedBahjat/claude-stickman-shorts @ 2fb64aa (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-12)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.",
-   "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: read it on GitHub first (https://github.com/SyedBahjat/claude-stickman-shorts @ 2fb64aa); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\\.claude\\\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
-   "Last checked": "2026-11-17"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @2fb64aa (2026-12-07): no hooks; package-lock.json committed and Remotion pinned to 4.0.539 (package.json:15-21). Voice goes to TTS_URL, default a local server at localhost:3900 (scripts/voiceover.mjs:29, scripts/audio/voice_takes.py:21); TTS_API_KEY is sent only to the TTS_URL you set (voiceover.mjs:73). Fix: requirements.txt:1-2 are unpinned, so pin numpy and scipy. Faceless-channel tool.",
+   "Safe install": "Safe install (fixes applied): Windows with Node 18+, ffmpeg, Python 3: git clone https://github.com/SyedBahjat/claude-stickman-shorts my-shorts, git checkout 2fb64aa, npm ci (lockfile), pip install \"numpy>=1.26,<3\" \"scipy>=1.11,<2\" in a venv, open Claude Code in the folder (skill in .claude/skills). Keep TTS_URL on a local TTS server, or a provider you trust with a spend-capped TTS_API_KEY. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pinned commit, lockfile and version pins: /plugin install stickman-shorts@claude-stickman-shorts, npm install and pip install -r requirements.txt.",
+   "Install notes": "Reviewed @2fb64aa (Claude, 2026-12-07): use the Safe install. Remotion stick-figure 'You Decide' story shorts for YouTube Shorts, TikTok and Reels.",
+   "Last checked": "2026-12-07"
   },
   {
    "Name": "claude-video-editing-skills (Viprasol-Tech)",
@@ -4200,14 +4200,14 @@
    "Official URL": "https://github.com/pmndrs/gltfjsx",
    "GitHub repo": "https://github.com/pmndrs/gltfjsx @ f4fbfa2 (master, 2024-11-04, package.json 6.5.2, MIT). npm latest is 6.5.3, published the same day; its gitHead c7d88c9 is not on GitHub, so 6.5.3 itself was not read.",
    "Price": "Free (MIT)",
-   "Decision": "Install",
+   "Decision": "Try",
    "Safety verdict": "safe",
    "Safety basis": "Code read",
    "Safety reason": "a review bot (code read of cli.js and src/ @f4fbfa2, 2026-11-02, hourly run with no new intake): Looks safe. It is a local command-line converter: it reads the model file you pass, writes one .jsx or .tsx file (and a -transformed.glb with --transform), and prints to the console. No telemetry, eval, new Function, child_process or shell calls in cli.js or src/. Network use only happens if a .gltf file references external buffers or textures by URL (bundled GLTFLoader uses three's FileLoader, src/bin/GLTFLoader.js:1504). No install scripts in the package itself (scripts are build and test only); the optional sharp dependency downloads a prebuilt libvips at install. Dependencies are mainstream (gltf-transform, three 0.159.0, prettier, meshoptimizer, draco3dgltf). MIT licence.",
    "Safe install": "Safe install (fixes applied):\nWindows/Claude Code: in its own tools folder `npm install -D -E gltfjsx@6.5.2` (package.json 6.5.2 at the reviewed f4fbfa2; npm latest 6.5.3 was not read), then `npx gltfjsx model.glb`. Run it only on model files from the project: a .gltf that names external buffer or texture URLs gets them fetched (src/bin/GLTFLoader.js:1504); .glb files keep everything inside. Skip --transform unless needed, since only that path uses the optional sharp, whose install downloads a prebuilt libvips. Android: not used.",
    "YOLO install": "YOLO (your own risk): skips the folder install and the exact reviewed version.\n`npx gltfjsx model.glb` (runs npm latest 6.5.3).",
    "Install notes": "Claude Code: `npx gltfjsx model.glb` (usage from the npm README; `model.glb` is your GLTF/GLB model file). Official docs: https://www.npmjs.com/package/gltfjsx\nNote: run it only on model files you trust, since a .gltf file can point to extra buffer or texture URLs that get fetched. The --transform option pulls in sharp, whose install downloads a prebuilt image library.\nTip (2026-11-08, from a project): 6.5.2 in its own folder; sharp needs its own install script for prebuilt libvips; output imports drei useGLTF.",
-   "Last checked": "2026-12-06"
+   "Last checked": "2026-12-07"
   },
   {
    "Name": "godot-mcp (Coding-Solo)",
@@ -6066,6 +6066,22 @@
    "Last checked": "2026-11-22"
   },
   {
+   "Name": "map-story-animation (treyscalez, Claude Maxxing)",
+   "Type": "skill",
+   "Category": "generating videos, voice and audio",
+   "Official URL": "https://trey-masterclass.netlify.app",
+   "GitHub repo": "No repo. Zip from trey-masterclass.netlify.app/skills/map-story-animation.zip, zip sha256 @40f1916fd813a58d (39,333 bytes, read 2026-12-07; no version, no license file)",
+   "Price": "Free download (no license file in the zip, checked 2026-12-07: personal use only until the author states a license)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read, zip @40f1916fd813a58d: safe with fixes. 8 files, ASCII only; no network calls, no keys, no hooks. Subprocess only runs ffmpeg (render.py:16,56,83,85). SKILL.md:22-27 curls 5 fonts from google/fonts main, unpinned, and lib.py:213 has no fallback; fix: bundle the 5 fonts pinned at commit 6c1dbe27 into scripts/fonts. SKILL.md:30 installs unpinned packages; fix: pin versions. Zip can change silently; fix: use our sha256-checked copy.",
+   "Safe install": "Safe install (fixes applied):\nReady-made: /mnt/project-files/skills-wiki/tool-picks/map-story-animation/map-story-animation-the wiki.zip (sha256 22f1fe8ada33d1e922b199efe49b190584f1f33e4d314f43706432db769a57d9) already has steps 1-3 done; upload it as in step 4.\n1. Or start from the wiki's reviewed copy: /mnt/project-files/skills-wiki/tool-picks/map-story-animation/map-story-animation-40f1916f.zip (sha256 40f1916fd813a58d0b3a60dc46c9b8a79b883b067dc9669ce50b861afa78f2ac). Unzip it.\n2. Put 5 fonts from google/fonts commit 6c1dbe27dcf7d817d4b62cec033ba77fa8e2a5ec into map-story-animation/scripts/fonts/ as caslon.ttf, caslon_i.ttf, marker.ttf, elite.ttf, anton.ttf (paths in SKILL.md:23-27; OFL and Apache licensed). Delete the curl block in SKILL.md:21-28.\n3. In SKILL.md:30 replace 'Install anything missing' with: pip install numpy==2.5.5 opencv-python-headless==4.14.0.94 pillow==13.0.0 (latest on PyPI 2026-12-07; OpenCV kept on 4.x; render not test-run).\n4. Zip the map-story-animation folder (folder at the zip root). claude.ai: Customize > Skills > upload. Claude Code: unzip into ~/.claude/skills/.",
+   "YOLO install": "YOLO (your own risk): skips the pinned copy, bundled fonts and pinned packages.\nDownload map-story-animation.zip from trey-masterclass.netlify.app and upload it in claude.ai Customize > Skills.",
+   "Install notes": "Ask the user before installing. The site's 'follow to unlock' gate is a localStorage flag with no check; following is not needed. On claude.ai the default egress list has github.com and PyPI but not raw.githubusercontent.com (support.claude.com article 12111783), so the stock font curl fails and the render stops; the bundled-fonts fix removes that. Each new story makes Claude rewrite atlas.py coastlines and mapscene.py beats by hand: expect a long Opus session per video. Voiceover from ElevenLabs uses its credits. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-07"
+  },
+  {
    "Name": "maquina-cortes-gta (pedroxcardoso)",
    "Type": "skill",
    "Category": "editing, 3D and games",
@@ -7576,14 +7592,14 @@
    "Official URL": "https://www.opus.pro",
    "GitHub repo": "unknown",
    "Price": "Pro $29/mo monthly (opus.pro, checked 2026-10-31)",
-   "Decision": "Install",
+   "Decision": "Skip",
    "Safety verdict": "safe",
    "Safety basis": "Official vendor",
    "Safety reason": "OpusClip (official vendor; not code-reviewed: a review bot recorded 'not vetted yet: closed hosted service, no repo to read', a project a review, 2026-10-30): safe. It holds connected social-account access and can post publicly; its official MCP signs in with OAuth (no API key).; a project: posts to all 3 apps since 2026-10-31; check each clip for overlays first (Claude, a review update, 2026-11-01).",
    "Safe install": "Safe install (fixes applied):\nclaude.ai (Windows browser): Settings > Connectors > add custom connector https://mcp.opus.pro/mcp (official MCP, OAuth sign-in, no API key). Claude Code (Windows): `claude mcp add --transport http opusclip https://mcp.opus.pro/mcp`. Android: official OpusClip app from Google Play. It holds your connected social accounts and posts publicly: a project needs your OK before each post; a project auto-posts since 2026-10-31, so check each clip for overlays first. unverified: closed hosted service (no repo); contain it by connecting only the social accounts each project uses.",
    "YOLO install": "",
    "Install notes": "[claude.ai](http://claude.ai): Settings > Connectors > add a custom connector with `https://mcp.opus.pro/mcp` (OpusClip's official MCP; OAuth sign-in, no API key).\nClaude Code: `claude mcp add --transport http opusclip https://mcp.opus.pro/mcp` (OpusClip's docs, via PyPI `opusclip-mcp`).\nAndroid: official OpusClip app on Google Play (Android 12+, some regions only, per OpusClip's help center).",
-   "Last checked": "2026-11-14"
+   "Last checked": "2026-12-07"
   },
   {
    "Name": "Orca (Stably AI)",

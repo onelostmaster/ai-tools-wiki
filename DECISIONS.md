@@ -18,7 +18,6 @@
 | [frontend-design (Anthropic)](tools/frontend-design-anthropic.md) | Install | safe |
 | [Gemini API (Google)](tools/gemini-api-google.md) | Install | safe |
 | [GitHub Actions (official actions/*)](tools/github-actions-official-actions.md) | Install | safe |
-| [gltfjsx](tools/gltfjsx.md) | Install | safe |
 | [Google Drive, Calendar and Gmail connectors](tools/google-drive-calendar-and-gmail-connectors.md) | Install | safe |
 | [Google Flow (Veo video clips)](tools/google-flow-veo-video-clips.md) | Install | safe |
 | [Google Fonts](tools/google-fonts.md) | Install | safe |
@@ -33,7 +32,6 @@
 | [Node.js](tools/node-js.md) | Install | safe |
 | [Notion connector](tools/notion-connector.md) | Install | safe |
 | [openpyxl](tools/openpyxl.md) | Install | safe |
-| [OpusClip](tools/opusclip.md) | Install | safe |
 | [OTO Navi app (The Japan Times)](tools/oto-navi-app-the-japan-times.md) | Install | safe |
 | [Playwright + Chromium](tools/playwright-chromium.md) | Install | safe |
 | [pykakasi](tools/pykakasi.md) | Install | safe |
@@ -193,6 +191,7 @@
 | [GhidraMCP (LaurieWired)](tools/ghidramcp-lauriewired.md) | Try | safe |
 | [GitHub MCP server (official)](tools/github-mcp-server-official.md) | Try | safe |
 | [GitHub Pages](tools/github-pages.md) | Try | safe |
+| [gltfjsx](tools/gltfjsx.md) | Try | safe |
 | [godot-mcp (Coding-Solo)](tools/godot-mcp-coding-solo.md) | Try | safe |
 | [Google ADK (adk-python)](tools/google-adk-adk-python.md) | Try | safe |
 | [gpu-io](tools/gpu-io.md) | Try | safe |
@@ -482,17 +481,17 @@
 | [Claude Animated Shorts (cartoon-3d-short)](tools/claude-animated-shorts-cartoon-3d-short.md) | Skip | safe |
 | [Claude Skins](tools/claude-skins.md) | Skip | safe |
 | [Claude Video Studio (erimburak)](tools/claude-video-studio-erimburak.md) | Skip | safe |
-| [claude-after-effects-skill (AnmolChandiok)](tools/claude-after-effects-skill-anmolchandiok.md) | Skip | unreviewed |
+| [claude-after-effects-skill (AnmolChandiok)](tools/claude-after-effects-skill-anmolchandiok.md) | Skip | safe |
 | [claude-animated-documentary-skill (generalizingai)](tools/claude-animated-documentary-skill-generalizingai.md) | Skip | safe |
-| [claude-code-video-studio (lewislf)](tools/claude-code-video-studio-lewislf.md) | Skip | unreviewed |
+| [claude-code-video-studio (lewislf)](tools/claude-code-video-studio-lewislf.md) | Skip | safe |
 | [claude-code-video-toolkit](tools/claude-code-video-toolkit.md) | Skip | safe |
 | [claude-edit (ctskool)](tools/claude-edit-ctskool.md) | Skip | unreviewed |
 | [claude-faceless-shorts-creator](tools/claude-faceless-shorts-creator.md) | Skip | unreviewed |
 | [claude-figma-stack (Ootto)](tools/claude-figma-stack-ootto.md) | Skip | safe |
 | [claude-instagram-autopilot (Ootto)](tools/claude-instagram-autopilot-ootto.md) | Skip | safe |
 | [claude-reflect](tools/claude-reflect.md) | Skip | safe |
-| [claude-remotion-skill (cmak34)](tools/claude-remotion-skill-cmak34.md) | Skip | unreviewed |
-| [claude-stickman-shorts (SyedBahjat)](tools/claude-stickman-shorts-syedbahjat.md) | Skip | unreviewed |
+| [claude-remotion-skill (cmak34)](tools/claude-remotion-skill-cmak34.md) | Skip | safe |
+| [claude-stickman-shorts (SyedBahjat)](tools/claude-stickman-shorts-syedbahjat.md) | Skip | safe |
 | [claude-video-editing-skills (Viprasol-Tech)](tools/claude-video-editing-skills-viprasol-tech.md) | Skip | unreviewed |
 | [claude-video-effects (Vibha-Ramprakash)](tools/claude-video-effects-vibha-ramprakash.md) | Skip | unreviewed |
 | [claude-video-kit (runesleo)](tools/claude-video-kit-runesleo.md) | Skip | safe |
@@ -564,6 +563,7 @@
 | [lyric-mv-kit (archerzjp-dev)](tools/lyric-mv-kit-archerzjp-dev.md) | Skip | unreviewed |
 | [magpie (yetone)](tools/magpie-yetone.md) | Skip | unreviewed |
 | [manimate (bassimeledath)](tools/manimate-bassimeledath.md) | Skip | unreviewed |
+| [map-story-animation (treyscalez, Claude Maxxing)](tools/map-story-animation-treyscalez-claude-maxxing.md) | Skip | safe |
 | [maquina-cortes-gta (pedroxcardoso)](tools/maquina-cortes-gta-pedroxcardoso.md) | Skip | unreviewed |
 | [Memory plugins (memory-agent, memory-toolkit and others)](tools/memory-plugins-memory-agent-memory-toolkit-and-others.md) | Skip | unreviewed |
 | [Metricool](tools/metricool.md) | Skip | unreviewed |
@@ -595,6 +595,7 @@
 | [OpenMausBot](tools/openmausbot.md) | Skip | safe |
 | [OpenMontage](tools/openmontage.md) | Skip | safe |
 | [openmotion (nexu-io)](tools/openmotion-nexu-io.md) | Skip | unreviewed |
+| [OpusClip](tools/opusclip.md) | Skip | safe |
 | [OrenCut (OrenFang)](tools/orencut-orenfang.md) | Skip | unreviewed |
 | [papertalk (AmirMakir)](tools/papertalk-amirmakir.md) | Skip | unreviewed |
 | [parallax-doc (sanskarprajapati)](tools/parallax-doc-sanskarprajapati.md) | Skip | unreviewed |

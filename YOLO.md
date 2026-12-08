@@ -179,11 +179,13 @@ Clone https://github.com/anthropics/claude-quickstarts and follow each sample's 
 git clone https://github.com/erimburak/claude-video-studio and add any folder in Settings.
 - [claude-3d-animated-shorts (thuann-vn)](tools/claude-3d-animated-shorts-thuann-vn.md): YOLO (your own risk): skips the commit pin.
 git clone https://github.com/thuann-vn/claude-3d-animated-shorts %USERPROFILE%\.claude\\skills\\claude-3d-animated-shorts, then scripts/fetch-assets.sh and npm install in engine/
+- [claude-after-effects-skill (AnmolChandiok)](tools/claude-after-effects-skill-anmolchandiok.md): YOLO (your own risk): skips the pinned commit and the scripting toggle: /plugin marketplace add AnmolChandiok/claude-after-effects-skill and leave AE's script network setting on.
 - [claude-animated-documentary-skill (generalizingai)](tools/claude-animated-documentary-skill-generalizingai.md): YOLO (your own risk): skips the pinned commit and lockfile install: clone main and run npm install as SKILL.md says.
 - [claude-animation-skills (artemnovitckii)](tools/claude-animation-skills-artemnovitckii.md): YOLO (your own risk): skips the commit pin and the 127.0.0.1 change.
 Windows (WSL2): ./install.sh && ./setup.sh --voice; the render server listens on all interfaces with no ../ check.
 - [claude-code-mods (hamzafer)](tools/claude-code-mods-hamzafer.md): YOLO (your own risk): skips the pin and the mod filter.
 npx claude-code-mods@latest and pick any mods.
+- [claude-code-video-studio (lewislf)](tools/claude-code-video-studio-lewislf.md): YOLO (your own risk): skips the pinned commit and the telemetry switch-off: install the plugin from main and let HyperFrames run with its defaults.
 - [claude-code-video-toolkit](tools/claude-code-video-toolkit.md): YOLO (your own risk): skips R2 and the patch, so your voice, photo and video inputs go to public hosts.
 Clone and run as the README says.
 - [claude-content-skills (Ootto)](tools/claude-content-skills-ootto.md): YOLO (your own risk): skips the skill filter, so the agent follows a live remote installer and wires 24/7 auto-replies.
@@ -198,8 +200,10 @@ Fork and add the secrets as the README says.
 Claude Code: /plugin marketplace add thedotmack/claude-mem, then /plugin install claude-mem; setup pipes the Bun and uv installers into PowerShell and analytics stay on.
 - [claude-reflect](tools/claude-reflect.md): YOLO (your own risk): skips the pin and the review, so every queued learning is applied.
 Install from the marketplace and use Apply all.
+- [claude-remotion-skill (cmak34)](tools/claude-remotion-skill-cmak34.md): YOLO (your own risk): skips the pinned commit and exact versions: copy main into your skills folder and npm install the template as shipped.
 - [claude-seo (AgriciDaniel)](tools/claude-seo-agricidaniel.md): YOLO (your own risk): skips the pin and scope limit.
 Run the curl install script and grant Indexing.
+- [claude-stickman-shorts (SyedBahjat)](tools/claude-stickman-shorts-syedbahjat.md): YOLO (your own risk): skips the pinned commit, lockfile and version pins: /plugin install stickman-shorts@claude-stickman-shorts, npm install and pip install -r requirements.txt.
 - [claude-video-kit (runesleo)](tools/claude-video-kit-runesleo.md): YOLO (your own risk): skips the pinned commit, pinned Python packages and local narration. In Claude Code: /plugin marketplace add runesleo/x-reader then /plugin install video-explainer-kit@runesleo (or npx skills add runesleo/claude-video-kit --skill video-explainer), clone the repo for rendering, npm ci --prefix remotion, pip install -r scripts/requirements.txt, and use the default CosyVoice backend with your DASHSCOPE_API_KEY.
 - [claude-video-watch (marques-hue)](tools/claude-video-watch-marques-hue.md): YOLO (your own risk): skips the pin, project scope and the Anthropic-only provider.
 npx skills add marques-hue/claude-video-watch (README) with VIDEO_PROVIDER=gemini.
@@ -476,6 +480,8 @@ pip install manim
 - [manim-skill](tools/manim-skill.md): YOLO (your own risk): skips the commit pin and venv.
 git clone https://github.com/Yusuke710/manim-skill and install the README packages globally (README:15-22).
 - [ManiSkill](tools/maniskill.md): YOLO (your own risk): skips the separate venv, version pin and asset folder: pip install --upgrade mani_skill torch (README.md:34-36) into your main Python, assets in ~/.maniskill.
+- [map-story-animation (treyscalez, Claude Maxxing)](tools/map-story-animation-treyscalez-claude-maxxing.md): YOLO (your own risk): skips the pinned copy, bundled fonts and pinned packages.
+Download map-story-animation.zip from trey-masterclass.netlify.app and upload it in claude.ai Customize > Skills.
 - [marketingskills (coreyhaines31)](tools/marketingskills-coreyhaines31.md): YOLO (your own risk): skips picking folders at the reviewed commit.
 /plugin marketplace add coreyhaines31/marketingskills, then install marketing-skills (all 53 skills, README.md:158-166), or npx skills add coreyhaines31/marketingskills -a claude-code (README.md:155).
 - [MarkItDown MCP (Microsoft)](tools/markitdown-mcp-microsoft.md): YOLO (your own risk): skips Docker, the read-only mount and the pin.

@@ -6,23 +6,22 @@
 - **GitHub repo:** https://github.com/cmak34/claude-remotion-skill @ bfcbaee (MIT)
 - **Price:** Free on GitHub, MIT (LICENSE file, checked 2026-11-20); Remotion has its own licence (free for individuals and small teams)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-20
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-07
 
 ## Safety reason
 
-Not code-reviewed for safety. Unverified: skill files and Remotion/npm dependencies -> Contain: separate project folder, pinned commit, no keys. Commit and LICENSE confirmed on github.com, 2026-11-20.
+Claude code read @bfcbaee (2026-12-07): one skill, a Remotion template and 3 bash helpers; no hooks, keys or network calls of its own. scripts/cleanup.sh deletes only video_*.mp4 in ./output and has --dry-run. Fix: template/package.json:9-12 uses ^ ranges with no lockfile, so pin exact versions before npm install. scaffold.sh refuses a non-empty folder unless --force (lines 36-39).
 
 ## Safe install
 
-Unreviewed: contain it: clone into a separate project folder on Windows, git checkout bfcbaee, read SKILL.md and package.json first, npm install only from a lockfile with --ignore-scripts, add no API keys, keep Claude Code's normal permission prompts on (never --dangerously-skip-permissions). Get a review before real use.
+Safe install (fixes applied): Claude Code (Windows, Git Bash or WSL for the .sh helpers): git clone https://github.com/cmak34/claude-remotion-skill, git checkout bfcbaee, copy the folder to %USERPROFILE%\.claude\\skills\\claude-remotion-skill\. In each scaffolded project, replace the ^ ranges in package.json with exact versions (e.g. remotion and @remotion/cli 4.0.539) before npm install; run cleanup.sh with --dry-run first. Remotion is free for individuals and small teams. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit and exact versions: copy main into your skills folder and npm install the template as shipped.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Contain it: clone into a separate project folder on Windows, git checkout bfcbaee, read SKILL.md and package.json first, npm install only from a lockfile with --ignore-scripts, add no API keys, keep Claude Code's normal permission prompts on (never --dangerously-skip-permissions).
+Reviewed @bfcbaee (Claude, 2026-12-07): use the Safe install. Manifest-driven Remotion template for product and screen-recording videos.

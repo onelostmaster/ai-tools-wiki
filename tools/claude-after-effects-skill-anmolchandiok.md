@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/AnmolChandiok/claude-after-effects-skill @ 4c19026 (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-10)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-07
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-10) rated the other curated-list additions 0.5-1/5 for fit only (README only). Repo and latest commit confirmed from github.com metadata, 2026-11-10.
+Claude code read @4c19026 (2026-12-07): one skill plus ExtendScript helpers, no hooks, keys or network calls. run_in_ae.sh:4-5,14 needs After Effects' "Allow Scripts to Write Files and Access Network" on and drives AE with osascript (macOS only); fix: turn that setting on only for the build and off after. On Windows the skill hands you a build.jsx to run yourself (README.md:54).
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/AnmolChandiok/claude-after-effects-skill @ 4c19026); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code (Windows): git clone https://github.com/AnmolChandiok/claude-after-effects-skill, git checkout 4c19026, copy plugins/ae-editable-project/skills/ae-editable-project to %USERPROFILE%\.claude\\skills\\ae-editable-project\. Run the build.jsx it writes yourself in After Effects (File > Scripts > Run Script File); switch on "Allow Scripts to Write Files and Access Network" only while it runs. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit and the scripting toggle: /plugin marketplace add AnmolChandiok/claude-after-effects-skill and leave AE's script network setting on.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @4c19026 (Claude, 2026-12-07): use the Safe install. Turns a code-rendered video into an editable After Effects project; needs After Effects.

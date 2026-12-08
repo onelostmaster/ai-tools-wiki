@@ -6,23 +6,22 @@
 - **GitHub repo:** https://github.com/lewislf/claude-code-video-studio @ 07ec7f7 (MIT)
 - **Price:** Free, MIT (github.com, checked 2026-11-14)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-14
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-07
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-14) listed it but did not read or rate it. Repo and commit confirmed from github.com metadata, 2026-11-14.
+Claude code read @07ec7f7 (2026-12-07): no hooks or keys; README.md:162-170 lists every download. The skills run npx hyperframes@0.8.185 (studio/scenes.py:16,48), which sends telemetry unless switched off; fix: npx hyperframes@0.8.185 telemetry disable first. Models download from Hugging Face (studio/tts.py:60, music.py:21); MusicGen weights are non-commercial (README.md:176). Needs Linux with an NVIDIA GPU (systemd-run, CUDA).
 
 ## Safe install
 
-Unreviewed: contain it: WSL2 Ubuntu only, in a separate folder or devcontainer, with the venv the README names (~/.venvs/studio), pin commit 07ec7f7, no keys, and network only for the model downloads. Get a review before real use.
+Safe install (fixes applied): Linux or WSL2 with an NVIDIA GPU, Python venv, ffmpeg, Node: git clone https://github.com/lewislf/claude-code-video-studio, git checkout 07ec7f7, add the folder as a Claude Code plugin from that clone; run npx hyperframes@0.8.185 telemetry disable once before the first video. Use your own licensed music on monetized videos (MusicGen is CC-BY-NC). Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit and the telemetry switch-off: install the plugin from main and let HyperFrames run with its defaults.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-README:144 requires an NVIDIA GPU, Linux with systemd-run (memory caps), ffmpeg and Node 22+; the skills run studio/ scripts with python3, ffmpeg and systemd-run (README:173). Not a native Windows tool. unverified: whether it works under WSL2.
+Reviewed @07ec7f7 (Claude, 2026-12-07): use the Safe install. Local GPU studio: script to narrated video with OmniVoice voices, MusicGen music and HyperFrames scenes.
