@@ -278,6 +278,7 @@
 | [MLflow](tools/mlflow.md) | Try | safe |
 | [Mobbin](tools/mobbin.md) | Try | safe |
 | [MoneyPrinterTurbo (harry0703)](tools/moneyprinterturbo-harry0703.md) | Try | safe |
+| [Monid (Free Social API free tier)](tools/monid-free-social-api-free-tier.md) | Try | safe |
 | [motion-pack (ANVEAI)](tools/motion-pack-anveai.md) | Try | safe |
 | [motionboard](tools/motionboard.md) | Try | safe |
 | [motionbrief (YahyaLendani/motionbrief-claude-skills)](tools/motionbrief-yahyalendani-motionbrief-claude-skills.md) | Try | safe |
@@ -474,7 +475,7 @@
 | [caveman](tools/caveman.md) | Skip | safe |
 | [cc-arcade (terminal games mod)](tools/cc-arcade-terminal-games-mod.md) | Skip | safe |
 | [ChatGPT Dots (OpenAI)](tools/chatgpt-dots-openai.md) | Skip | unreviewed |
-| [chatgpt-gif-cinema (antropos17)](tools/chatgpt-gif-cinema-antropos17.md) | Skip | unreviewed |
+| [chatgpt-gif-cinema (antropos17)](tools/chatgpt-gif-cinema-antropos17.md) | Skip | safe |
 | [cinecode (zakariaf)](tools/cinecode-zakariaf.md) | Skip | safe |
 | [cinematic-skill (Moh4696)](tools/cinematic-skill-moh4696.md) | Skip | safe |
 | [cinematic-video-skill (mylxsw)](tools/cinematic-video-skill-mylxsw.md) | Skip | safe |
@@ -493,12 +494,12 @@
 | [claude-remotion-skill (cmak34)](tools/claude-remotion-skill-cmak34.md) | Skip | safe |
 | [claude-stickman-shorts (SyedBahjat)](tools/claude-stickman-shorts-syedbahjat.md) | Skip | safe |
 | [claude-video-editing-skills (Viprasol-Tech)](tools/claude-video-editing-skills-viprasol-tech.md) | Skip | unreviewed |
-| [claude-video-effects (Vibha-Ramprakash)](tools/claude-video-effects-vibha-ramprakash.md) | Skip | unreviewed |
+| [claude-video-effects (Vibha-Ramprakash)](tools/claude-video-effects-vibha-ramprakash.md) | Skip | safe |
 | [claude-video-kit (runesleo)](tools/claude-video-kit-runesleo.md) | Skip | safe |
 | [claude-video-watch (marques-hue)](tools/claude-video-watch-marques-hue.md) | Skip | safe |
 | [claude-virality-skill (Ootto)](tools/claude-virality-skill-ootto.md) | Skip | safe |
-| [ClipIt (shasshhaank)](tools/clipit-shasshhaank.md) | Skip | unreviewed |
-| [ClipUGC CLI (clipugc)](tools/clipugc-cli-clipugc.md) | Skip | unreviewed |
+| [ClipIt (shasshhaank)](tools/clipit-shasshhaank.md) | Skip | safe |
+| [ClipUGC CLI (clipugc)](tools/clipugc-cli-clipugc.md) | Skip | safe |
 | [Codex plugin for Claude Code](tools/codex-plugin-for-claude-code.md) | Skip | safe |
 | [Composio Instagram MCP](tools/composio-instagram-mcp.md) | Skip | unreviewed |
 | [Content Skills (Blotato)](tools/content-skills-blotato.md) | Skip | unreviewed |

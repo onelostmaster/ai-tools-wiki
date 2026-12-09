@@ -3,27 +3,25 @@
 - **Type:** skill
 - **Category:** editing, generating videos
 - **Official URL:** https://github.com/Vibha-Ramprakash/claude-video-effects
-- **GitHub repo:** https://github.com/Vibha-Ramprakash/claude-video-effects @ a6c05c5 (license unclear (github.com reported NOASSERTION))
-- **Price:** Free on GitHub, license unclear (github.com reported NOASSERTION) (github.com, checked 2026-11-10)
+- **GitHub repo:** https://github.com/Vibha-Ramprakash/claude-video-effects @ 0d0b3aa (PolyForm Noncommercial 1.0.0, LICENSE file)
+- **Price:** Free for non-commercial use only, PolyForm Noncommercial 1.0.0 (LICENSE:1-8, checked 2026-12-08)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-08
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-10) rated the other curated-list additions 0.5-1/5 for fit only (README only). Repo and latest commit confirmed from github.com metadata, 2026-11-10.
+Claude code read @0d0b3aa (2026-12-08): no hooks, keys or network calls in scripts/fx.py (ffmpeg as argument lists, fx.py:2281-2290). Fixes: requirements.txt:1-4 are unpinned and scripts/words.py:21 pip-installs faster-whisper on first use, so install all of them up front with a date bound (below). Bundled models are MIT and Apache-2.0 (models/NOTICE.md). Licence is non-commercial (LICENSE:1-8).
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/Vibha-Ramprakash/claude-video-effects @ a6c05c5); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Windows: git clone https://github.com/Vibha-Ramprakash/claude-video-effects %USERPROFILE%\.claude\\skills\\effects, git checkout 0d0b3aa; in that folder: uv venv .venv, then uv pip install -p .venv --exclude-newer 2026-12-08 -r requirements.txt faster-whisper (so setup.sh and words.py find everything installed); ffmpeg via winget install ffmpeg. Non-commercial use only. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit and date-bounded install: clone main into ~/.claude/skills/effects and let the skill install what it wants.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @0d0b3aa (Claude, 2026-12-08): use the Safe install. 56 video effects (text behind subject, glitch, captions) on your own footage; non-commercial licence.

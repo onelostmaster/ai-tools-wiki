@@ -144,6 +144,7 @@ The CLI curl|sh one-liner from https://cap.so/docs/installation.
 curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v4.1.0/install.sh | bash and run /caveman-setup.
 - [cc-arcade (terminal games mod)](tools/cc-arcade-terminal-games-mod.md): YOLO (your own risk): skips validate and the commit pin.
 npx claude-code-templates@latest --mod games/cc-arcade
+- [chatgpt-gif-cinema (antropos17)](tools/chatgpt-gif-cinema-antropos17.md): YOLO (your own risk): skips the pinned commit and key cap: download the skill 0.4.3 release ZIP and use your main OpenAI key.
 - [Chatterbox (Resemble AI)](tools/chatterbox-resemble-ai.md): YOLO (your own risk): skips the venv and version pin.
 pip install chatterbox-tts into your main Python.
 - [Chatwoot](tools/chatwoot.md): YOLO (your own risk): skips the telemetry check.
@@ -204,6 +205,7 @@ Install from the marketplace and use Apply all.
 - [claude-seo (AgriciDaniel)](tools/claude-seo-agricidaniel.md): YOLO (your own risk): skips the pin and scope limit.
 Run the curl install script and grant Indexing.
 - [claude-stickman-shorts (SyedBahjat)](tools/claude-stickman-shorts-syedbahjat.md): YOLO (your own risk): skips the pinned commit, lockfile and version pins: /plugin install stickman-shorts@claude-stickman-shorts, npm install and pip install -r requirements.txt.
+- [claude-video-effects (Vibha-Ramprakash)](tools/claude-video-effects-vibha-ramprakash.md): YOLO (your own risk): skips the pinned commit and date-bounded install: clone main into ~/.claude/skills/effects and let the skill install what it wants.
 - [claude-video-kit (runesleo)](tools/claude-video-kit-runesleo.md): YOLO (your own risk): skips the pinned commit, pinned Python packages and local narration. In Claude Code: /plugin marketplace add runesleo/x-reader then /plugin install video-explainer-kit@runesleo (or npx skills add runesleo/claude-video-kit --skill video-explainer), clone the repo for rendering, npm ci --prefix remotion, pip install -r scripts/requirements.txt, and use the default CosyVoice backend with your DASHSCOPE_API_KEY.
 - [claude-video-watch (marques-hue)](tools/claude-video-watch-marques-hue.md): YOLO (your own risk): skips the pin, project scope and the Anthropic-only provider.
 npx skills add marques-hue/claude-video-watch (README) with VIDEO_PROVIDER=gemini.
@@ -213,6 +215,8 @@ git clone https://github.com/Ootto-AI/claude-virality-skill && copy claude-viral
 npx skills add statico/claudeweaver (README.md:20)
 - [clayducation (jjietay)](tools/clayducation-jjietay.md): YOLO (your own risk): skips the container, the commit pin and the uv pre-install.
 In WSL or Linux run npx clayducation (README.md:80) and accept its setup.
+- [ClipIt (shasshhaank)](tools/clipit-shasshhaank.md): YOLO (your own risk): skips the pinned commit and date-bounded install: /plugin install clipit from the repo marketplace and let install.sh fetch the latest packages.
+- [ClipUGC CLI (clipugc)](tools/clipugc-cli-clipugc.md): YOLO (your own risk): skips the version pin and env-var key: npm install -g clipugc, clipugc auth login, /plugin marketplace add clipugc/ClipUGC-CLI.
 - [Cloudflare Pages](tools/cloudflare-pages.md): YOLO (your own risk): skips single-repo GitHub access, the pinned project-local Wrangler, telemetry off and the No to the skills prompt.
 Connect GitHub with "All repositories"; `npm i -g wrangler` and accept its prompts.
 - [Cloudflare security-audit-skill](tools/cloudflare-security-audit-skill.md): YOLO (your own risk): skips the commit pin and the sandbox.
@@ -519,6 +523,8 @@ Run the Windows installer and trust the cert system-wide.
 Windows: pip install mlflow; usage telemetry stays on.
 - [MoneyPrinterTurbo (harry0703)](tools/moneyprinterturbo-harry0703.md): YOLO (your own risk): skips the 127.0.0.1 bind and the API key.
 Windows: one-click package or webui.bat with default config; the API listens on 0.0.0.0:8080 with no auth, so anyone on your network can use it and spend your API credits.
+- [Monid (Free Social API free tier)](tools/monid-free-social-api-free-tier.md): YOLO (your own risk): skips the connector-only route and the free-only check.
+Paste into the agent: set up https://monid.ai/SKILL.md (installs @monid-ai/cli@latest globally and lets the agent pick paid endpoints).
 - [Motion (React/JS animation library)](tools/motion-react-js-animation-library.md): YOLO (your own risk): skips the exact version pin.
 npm install motion (README.md:16; latest version).
 - [motion-director (sharbelxyz)](tools/motion-director-sharbelxyz.md): YOLO (your own risk): skips the pinned commit, the one-agent copy and the WSL fix. Inside WSL or Linux: curl -fsSL https://raw.githubusercontent.com/sharbelxyz/motion-director/main/install.sh | bash (README.md:26; installs the moving main branch into every agent folder it finds), then say "set up motion director" to your agent.

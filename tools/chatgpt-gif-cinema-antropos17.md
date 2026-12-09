@@ -3,27 +3,25 @@
 - **Type:** skill
 - **Category:** generating videos, editing
 - **Official URL:** https://github.com/antropos17/chatgpt-gif-cinema
-- **GitHub repo:** https://github.com/antropos17/chatgpt-gif-cinema @ 88262cd (license unclear (github.com reported NOASSERTION))
-- **Price:** Free on GitHub, license unclear (github.com reported NOASSERTION) (github.com, checked 2026-11-12)
+- **GitHub repo:** https://github.com/antropos17/chatgpt-gif-cinema @ e5f8968 (source-available evaluation licence, LICENSE file)
+- **Price:** Free for personal, non-commercial evaluation only (GIF Cinema Source-Available Evaluation License v1.0, LICENSE:1-5, checked 2026-12-08); OpenAI image API billed per use
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-08
 
 ## Safety reason
 
-Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.
+Claude code read @e5f8968 (2026-12-08): no hooks; the only network call is OpenAI image generation (gif_cinema/cli.py:20,291) using OPENAI_API_KEY from your environment (cli.py:356-358); ffmpeg runs with timeouts and no stdin (cli.py:233-236). Licence is evaluation-only, non-commercial (LICENSE:1-5). Fix: use a spend-capped OpenAI project key, set in your shell.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/antropos17/chatgpt-gif-cinema @ 88262cd); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Windows: git clone https://github.com/antropos17/chatgpt-gif-cinema, git checkout e5f8968, python -m venv .venv, .\.venv\\Scripts\\Activate.ps1, python -m pip install . (Pillow only, pyproject.toml:11); copy .agents/skills/gif-cinema to one project's .claude\\skills\. Set OPENAI_API_KEY to a spend-capped project key in your shell, never in chat. Personal, non-commercial evaluation only. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit and key cap: download the skill 0.4.3 release ZIP and use your main OpenAI key.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @e5f8968 (Claude, 2026-12-08): use the Safe install. Short animated films stitched from OpenAI-generated GIF shots; evaluation licence only.
