@@ -2,13 +2,13 @@
 
 - **Type:** app
 - **Category:** building a site, developer tools
-- **Official URL:** https://pages.cloudflare.com
+- **Official URL:** https://www.cloudflare.com/products/pages/
 - **GitHub repo:** unknown (hosted service); its CLI Wrangler: https://github.com/cloudflare/workers-sdk (Apache-2.0; skills-install flow read @4335eac)
 - **Price:** Free plan: 500 builds/month, 1 build at a time, 20,000 files per site, 25 MiB per file, 100 projects per account; Pro and Business raise build limits (developers.cloudflare.com/pages/platform/limits, checked 2026-11-14)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-11-14
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

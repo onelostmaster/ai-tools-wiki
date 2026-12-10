@@ -2,13 +2,13 @@
 
 - **Type:** skill
 - **Category:** messaging, automation
-- **Official URL:** https://kapso.ai
+- **Official URL:** https://kapso.com/
 - **GitHub repo:** [https://github.com/gokapso/agent-skills](https://github.com/gokapso/agent-skills)
 - **Price:** Kapso free plan: 2,000 WhatsApp messages/mo; paid tiers on its pricing page (`kapso.ai`, checked 2026-10-31)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-17
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

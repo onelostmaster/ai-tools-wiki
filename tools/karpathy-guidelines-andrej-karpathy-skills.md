@@ -2,13 +2,13 @@
 
 - **Type:** skill
 - **Category:** developer tools
-- **Official URL:** https://github.com/forrestchang/andrej-karpathy-skills
-- **GitHub repo:** https://github.com/forrestchang/andrej-karpathy-skills @ 2c60614 (MIT; GitHub redirects to multica-ai/andrej-karpathy-skills; written by a fan, not by Karpathy, `SKILL.md:9`)
+- **Official URL:** https://github.com/multica-ai/andrej-karpathy-skills
+- **GitHub repo:** [https://github.com/multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) @ 2c60614 (MIT; GitHub redirects to multica-ai/andrej-karpathy-skills; written by a fan, not by Karpathy, [SKILL.md:9](http://SKILL.md:9))
 - **Price:** Free, MIT (github.com, checked 2026-11-02)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

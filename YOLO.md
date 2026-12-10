@@ -7,6 +7,8 @@ The README curl one-liner or ./install.sh.
 - [2d-character-sketch (yenceesanjeev)](tools/2d-character-sketch-yenceesanjeev.md): YOLO (your own risk): skips the commit pin, the manual Rhubarb checksum and the WSL-only openvoice rule. Copy the skill folder into %USERPROFILE%\.claude\\skills\\ (or ~/.claude/skills), then let Claude run bash scripts/install-rhubarb.sh and bash scripts/install-openvoice.sh when it asks (SKILL.md:35,149).
 - [3D Engineering Video skills (davidalfasunarna)](tools/3d-engineering-video-skills-davidalfasunarna.md): YOLO (your own risk): skips the pinned commit in the skill clone lines and the low credit limit. README: upload the three ZIPs from dist/ in Customize > Skills and connect Higgsfield.
 - [3d-video-studio (codewithsiddique-04)](tools/3d-video-studio-codewithsiddique-04.md): YOLO (your own risk): skips the pinned commit, the pinned pip versions and the sandbox. README.md\:39-43\: git clone into ~/.claude/skills/3d-video-studio and bash setup.sh, or let Claude install and run setup for you.
+- [@tauri-apps/cli (npm)](tools/tauri-apps-cli-npm.md): YOLO (your own risk): skips the exact pin.
+npm install --save-dev @tauri-apps/cli
 - [Ace Data Cloud plugin](tools/ace-data-cloud-plugin.md): YOLO (your own risk): skips the key limits and toolset choice, so the model spends credits freely.
 Install from the catalog with your general key and all 17 toolsets.
 - [advisor-orchestrator-worker skill (awesome-llm-apps)](tools/advisor-orchestrator-worker-skill-awesome-llm-apps.md): YOLO (your own risk): skips the VM.
@@ -138,6 +140,14 @@ npm install -g canvas-sketch-cli
 - [Cap](tools/cap.md): YOLO (your own risk): skips the --dry-run preview.
 The CLI curl|sh one-liner from https://cap.so/docs/installation.
 - [career-ops](tools/career-ops.md): YOLO (your own risk): skips the pinned checkout, the lockfile and the update no. Claude Code: /plugin marketplace add career-ops-hq/career-ops then /plugin install career-ops@career-ops (README); the SessionStart hook then npm-installs floating ^ versions whenever they change, and you may accept updates.
+- [cargo-audit (RustSec)](tools/cargo-audit-rustsec.md): YOLO (your own risk): skips the version pin and --locked.
+cargo install cargo-audit
+- [cargo-deny](tools/cargo-deny.md): YOLO (your own risk): skips pinning Cargo.lock during the check, skips pinning the config file, and allows a bare cargo deny fetch that also downloads std-replacement-data into %TEMP%.
+cargo install cargo-deny --version 0.22.3 --locked
+cargo deny check
+- [cargo-nextest](tools/cargo-nextest.md): YOLO (your own risk): skips removing the built-in self-updater (and its TLS / aws-lc native build).
+cargo install cargo-nextest --version 0.9.152 --locked
+cargo nextest run --locked --workspace
 - [cartoon-shorts-skill (Matteoikarieth96)](tools/cartoon-shorts-skill-matteoikarieth96.md): YOLO (your own risk): skips the pinned commit and local voices: clone the latest main and put your OpenAI key in .env as .env.example shows.
 - [cartoon-skill (artemiimillier)](tools/cartoon-skill-artemiimillier.md): YOLO (your own risk): skips the separate project, key caps and script skips: copy the skill into %USERPROFILE%\.claude\\skills\\ and follow the README setup.
 - [caveman](tools/caveman.md): YOLO (your own risk): skips the pin, telemetry off and the setup ban.
@@ -249,6 +259,8 @@ Windows: npx copilotkit@latest and default npm install; telemetry to telemetry.c
 pip install TTS.
 - [Craft Anything (ArtCraft workbench)](tools/craft-anything-artcraft-workbench.md): YOLO (your own risk): skips Auto mode off.
 Let builds run in Auto mode with default approvals.
+- [create-tauri-app](tools/create-tauri-app.md): YOLO (your own risk): skips the version pin and --locked.
+cargo install create-tauri-app
 - [creator-generalist (codepawl)](tools/creator-generalist-codepawl.md): YOLO (your own risk): skips the commit pin, the local marketplace and the per-tool no answers.
 /plugin marketplace add codepawl/creator-generalist
 /plugin install <name>@creator-generalist (each of the five plugins)
@@ -306,6 +318,7 @@ pip install essentia (Linux/WSL2, README.md:23)
 npm i eva-icons
 - [everything-claude-trading](tools/everything-claude-trading.md): YOLO (your own risk): skips the commit pin and the skills-only copy.
 Install the whole repo at HEAD with the README's claude install-skill or plugin route (not confirmed to work), hooks included. Even here, do not add mcp-configs/mcp-servers.json: the two unregistered npm names are a takeover risk, not a setting.
+- [extract-taste (ibelick/skills)](tools/extract-taste-ibelick-skills.md): YOLO (your own risk): skips the pinned commit and installs all 14 skills: npx skills add ibelick/skills.
 - [F5-TTS (SWivid)](tools/f5-tts-swivid.md): YOLO (your own risk): skips the venv, version pin and the 127.0.0.1 bind.
 pip install f5-tts
 - [faster-whisper](tools/faster-whisper.md): YOLO (your own risk): skips the virtual environment, the exact pin and offline mode.
@@ -395,6 +408,8 @@ Set watchkit host to 0.0.0.0 on your home LAN.
 hermes plugins install TheSmokeDev/hermes-talk --enable (follows main).
 - [Hex (anomalyco/hex)](tools/hex-anomalyco-hex.md): YOLO (your own risk): skips the update switch.
 Install from releases and let it update itself hourly.
+- [Hex-Rays IDA MCP Server (official)](tools/hex-rays-ida-mcp-server-official.md): YOLO (your own risk): skips the installer version pin.
+uvx ida-hcli mcp install
 - [Hindsight (Hermes memory provider)](tools/hindsight-hermes-memory-provider.md): YOLO (your own risk): skips local mode and the template skip, so every retained turn goes to Hindsight Cloud.
 Accept the setup defaults.
 - [HookLab (CoolerGit)](tools/hooklab-coolergit.md): YOLO (your own risk): skips the venv, the 127.0.0.1 edit, session-only token and declining the Apify MCP server. Windows: git clone the repo, pip install -r requirements.txt, setx APIFY_TOKEN "<token>", open Claude Code in the folder and use /hooklab <url> and /hooklab-dashboard (dashboard reachable from any device on your Wi-Fi, which can delete library rows).
@@ -404,6 +419,8 @@ Accept the setup defaults.
 Run the Gradio demo with its public link and the README's --privileged container.
 - [HyperFrames](tools/hyperframes.md): YOLO (your own risk): skips the env vars and pin.
 Install latest and let the skill post feedback after every render.
+- [Hypothesi Tauri MCP (mcp-server-tauri)](tools/hypothesi-tauri-mcp-mcp-server-tauri.md): YOLO (your own risk): skips the version pins, the debug-only guard and the [localhost](http://localhost) bind.
+npx -y @a1st/aix add mcp tauri --command 'npx @hypothesi/tauri-mcp-server' --user, then cargo add tauri-plugin-mcp-bridge and .plugin(tauri_plugin_mcp_bridge::init())
 - [icm-architect (ICM workspace skill)](tools/icm-architect-icm-workspace-skill.md): YOLO (your own risk): skips the commit pin, the viz.py removal and the git-tracked rule.
 git clone https://github.com/RinDig/icm-architect ~/.claude/skills/icm-architect
 - [IconPark (ByteDance; archived)](tools/iconpark-bytedance-archived.md): YOLO (your own risk): skips the pin.
@@ -477,6 +494,7 @@ npm install github:pajama-studio/lowpoly-tree-generator.
 Windows: pip install -e .[inference] from the latest clone and use enhance_prompt; the prompt-enhancer model's remote code runs on your PC.
 - [Magnitude local inference engine (magnitudedev)](tools/magnitude-local-inference-engine-magnitudedev.md): YOLO (your own risk): skips the installer route, auto-update off and localhost-only.
 irm https://magnitude.dev/install.ps1 | iex (README.md:38), leave updates on, expose the server to other devices.
+- [make-interfaces-feel-better (jakubkrehel)](tools/make-interfaces-feel-better-jakubkrehel.md): YOLO (your own risk): skips the pinned commit: npx skills add jakubkrehel/make-interfaces-feel-better.
 - [make-sfx](tools/make-sfx.md): YOLO (your own risk): skips the version pin and the dedicated output folder.
 npx -y make-sfx-mcp (README), newest npm version on every start.
 - [Manim Community (animation engine)](tools/manim-community-animation-engine.md): YOLO (your own risk): skips the version pin, the update-check opt-out and reading scenes first.
@@ -711,6 +729,8 @@ curl -fsSL https://raw.githubusercontent.com/playlikemen/roblox-reels-skill/main
 Install the rolling distro from docs.ros.org.
 - [Rune Icons (SVG library and local MCP)](tools/rune-icons-svg-library-and-local-mcp.md): YOLO (your own risk): skips the version pin and the local node path.
 claude mcp add runeicons -- npx -y runeicons-mcp
+- [rust-analyzer-mcp (zeenix)](tools/rust-analyzer-mcp-zeenix.md): YOLO (your own risk): skips the version pin, --locked and the per-project scope.
+cargo install rust-analyzer-mcp, then add it user-wide in ~/.claude.json (README "Configuration", Option 2).
 - [RustDesk](tools/rustdesk.md): YOLO (your own risk): skips 2FA and the Tailscale whitelist.
 Default install with the public ID server and one-time passwords.
 - [RVC WebUI (Retrieval-based Voice Conversion)](tools/rvc-webui-retrieval-based-voice-conversion.md): YOLO (your own risk): skips the firewall rule and the own-voices rule.
@@ -770,6 +790,24 @@ Windows (PowerShell): the README's irm | iex install from the latest release; ST
 Install with the one-line installer and keep full access.
 - [taste-skill](tools/taste-skill.md): YOLO (your own risk): skips the commit pin, the ban on install.sh, and deleting the Stop hook, so gate.mjs can run on every Claude Code stop.
 Run the repo's `install.sh` from HEAD, leaving the hooks block in SKILL.md.
+- [tauri](tools/tauri.md): YOLO (your own risk): skips the exact pin.
+Cargo.toml: tauri = "2"
+- [tauri-cli](tools/tauri-cli.md): YOLO (your own risk): skips the version pin and --locked.
+cargo install tauri-cli
+- [tauri-plugin-autostart](tools/tauri-plugin-autostart.md): YOLO (your own risk): skips the exact pin.
+Cargo.toml: tauri-plugin-autostart = "2"
+- [tauri-plugin-deep-link](tools/tauri-plugin-deep-link.md): YOLO (your own risk): skips the exact pin.
+Cargo.toml: tauri-plugin-deep-link = "2"
+- [tauri-plugin-log](tools/tauri-plugin-log.md): YOLO (your own risk): skips the exact pin.
+Cargo.toml: tauri-plugin-log = "2"
+- [tauri-plugin-single-instance](tools/tauri-plugin-single-instance.md): YOLO (your own risk): skips the exact pin.
+Cargo.toml: tauri-plugin-single-instance = "2"
+- [tauri-plugin-store](tools/tauri-plugin-store.md): YOLO (your own risk): skips the exact pin.
+Cargo.toml: tauri-plugin-store = "2"
+- [tauri-plugin-updater](tools/tauri-plugin-updater.md): YOLO (your own risk): skips the exact pin.
+Cargo.toml: tauri-plugin-updater = "2"
+- [tauri-plugin-window-state](tools/tauri-plugin-window-state.md): YOLO (your own risk): skips the exact pin.
+Cargo.toml: tauri-plugin-window-state = "2"
 - [teardown skill](tools/teardown-skill.md): YOLO (your own risk): skips the commit pin and the lockfile install, and installs globally.
 npx skills add elvarofficial/teardown -g -a claude-code, then npm install && npx playwright install chromium in the folder (package.json setup script).
 - [Terminal Browser](tools/terminal-browser.md): YOLO (your own risk): skips telemetry off and the script read.
@@ -807,6 +845,9 @@ Windows: pip install trulens; still leave the OpenCode connector off unless you 
 npm install ts-fsrs @open-spaced-repetition/binding
 - [tstack (t3dotgg)](tools/tstack-t3dotgg.md): YOLO (your own risk): skips the commit pin and the deny rules that block `gh pr merge` and the GitHub MCP merge tool, so full-send can merge PRs and force-push.
 Copy the skills as the README says, without those deny rules.
+- [typos-cli](tools/typos-cli.md): YOLO (your own risk): skips forcing crash reports to stderr instead of %TEMP%, ignoring parent-folder typos configs, and skipping the global gitignore lookup in .gitconfig.
+cargo install typos-cli --version 1.53.0 --locked
+typos
 - [UI SDK (vercel-labs/ui)](tools/ui-sdk-vercel-labs-ui.md): YOLO (your own risk): skips the pin, --ignore-scripts, and the pin-or-self-host rule for web.js.
 `npm install @ui-sdk/react @ui-sdk/core` (or the adapter) and `npx skills add vercel-labs/ui --skill ui-sdk` (README).
 - [ui-ux-pro-max skill](tools/ui-ux-pro-max-skill.md): YOLO (your own risk): skips leaving out the stack/ template (auto-enables its project MCP servers and allows reading your home folder).
@@ -880,6 +921,10 @@ Windows: pip install whisperx; diarization runs send usage events to otel.pyanno
 `npm install @wllama/wllama` (official npm package, latest 3.13.0 on 2026-11-14).
 - [WordCraft](tools/wordcraft.md): YOLO (your own risk): skips working on copies and backups and the update containment.
 Windows: download from https://getartcraft.com/apps/wordcraft, open your real files, connect its MCP in Claude Code and accept in-app updates.
+- [worker-build (workers-rs)](tools/worker-build-workers-rs.md): YOLO (your own risk): skips the version pin and --locked.
+cargo install worker-build
+- [Wrangler (Cloudflare CLI)](tools/wrangler-cloudflare-cli.md): YOLO (your own risk): skips the exact pin.
+npm install --save-dev wrangler
 - [x64dbg](tools/x64dbg.md): YOLO (your own risk): skips the plugin and VM limits.
 Unzip the latest snapshot and run x96dbg.exe.
 - [yt-dlp](tools/yt-dlp.md): YOLO (your own risk): skips the pin, config and plugin blocks and the no-cookies rule.

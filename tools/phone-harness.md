@@ -2,13 +2,13 @@
 
 - **Type:** plugin
 - **Category:** Hermes add-ons, automation
-- **Official URL:** https://github.com/ShawnPana/phone-harness
-- **GitHub repo:** [https://github.com/ShawnPana/phone-harness](https://github.com/ShawnPana/phone-harness)
+- **Official URL:** https://github.com/phone-harness/phone-harness
+- **GitHub repo:** [https://github.com/phone-harness/phone-harness](https://github.com/phone-harness/phone-harness)
 - **Price:** unknown
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

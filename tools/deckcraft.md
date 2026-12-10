@@ -7,7 +7,7 @@
 - **Price:** Standalone app free, verified online 2026-11-07 at https://getartcraft.com/apps and individual app pages. Optional separate ArtCraft cloud-generation subscriptions not required for local editing. License MIT OR Apache-2.0 (Cargo.toml; GitHub detects Apache-2.0).
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-18
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

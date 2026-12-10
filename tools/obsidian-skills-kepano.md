@@ -2,13 +2,13 @@
 
 - **Type:** skill
 - **Category:** Notion and productivity
-- **Official URL:** https://github.com/kepano/obsidian-skills
-- **GitHub repo:** https://github.com/kepano/obsidian-skills @ 3ccff53 (MIT; by Obsidian's CEO)
+- **Official URL:** https://github.com/obsidianmd/obsidian-skills
+- **GitHub repo:** [https://github.com/obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) @ 3ccff53 (MIT; by Obsidian's CEO)
 - **Price:** Free, MIT (github.com, checked 2026-11-02)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

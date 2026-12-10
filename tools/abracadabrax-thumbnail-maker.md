@@ -2,12 +2,13 @@
 
 - **Type:** MCP
 - **Category:** design
+- **Official URL:** https://abracadabrax.app/mcp
 - **GitHub repo:** unknown
 - **Price:** unknown
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
 - **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-15
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

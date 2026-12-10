@@ -8,7 +8,7 @@
 - **Decision:** Avoid
 - **Safety verdict:** avoid
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-17
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

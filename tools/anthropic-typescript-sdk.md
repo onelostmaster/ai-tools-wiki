@@ -7,7 +7,7 @@
 - **Price:** SDK code free; reviewed current version 1.6.0 Apache-2.0 (README.md:58-60, package.json:11). Earlier releases/contributions retain MIT via LICENSE-MIT; do not blindly call current SDK MIT. API requests billed separately; official pricing https://platform.claude.com/docs/en/about-claude/pricing checked online 2026-11-08. Existing Claude subscription does not imply API quota. No model-rate quote needed.
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-18
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

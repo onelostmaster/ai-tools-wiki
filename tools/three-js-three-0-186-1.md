@@ -3,12 +3,12 @@
 - **Type:** library
 - **Category:** 3D and games, generating videos
 - **Official URL:** https://threejs.org
-- **GitHub repo:** https://github.com/mrdoob/three.js @ 9b4a2ac (tag r186, "r186 (bis)", 2026-09-24, MIT; repo and commit confirmed by the npm registry entry for three 0.186.1)
+- **GitHub repo:** [https://github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) @ 9b4a2ac29c63ccb43fd51c5661f2f873ac2c39b8 (tag r186, "r186 (bis)", 2026-09-24, MIT; repo and commit confirmed by the npm registry entry for three 0.186.1)
 - **Price:** Free (MIT, per npm, checked 2026-10-31)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-06
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

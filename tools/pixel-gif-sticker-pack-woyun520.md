@@ -2,13 +2,13 @@
 
 - **Type:** skill
 - **Category:** generating videos
-- **Official URL:** https://github.com/WoYun520/pixel-gif-sticker-pack
-- **GitHub repo:** https://github.com/WoYun520/pixel-gif-sticker-pack @ 94561fe (MIT)
+- **Official URL:** https://github.com/WoYun520/gif-factory
+- **GitHub repo:** [https://github.com/WoYun520/gif-factory](https://github.com/WoYun520/gif-factory) @ 94561fe (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-05)
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
 - **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

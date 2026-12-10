@@ -3,12 +3,12 @@
 - **Type:** app
 - **Category:** developer tools
 - **Official URL:** https://github.com/l0ng-ai/openidea
-- **GitHub repo:** https://github.com/l0ng-ai/openidea @ 4b1614a (Apache-2.0, `README.md:48-50`; Rust/Tauri)
+- **GitHub repo:** [https://github.com/l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) @ 4b1614af1ff8c6cb062210646c78edb6a3075c02 (Apache-2.0, [README.md:48](http://README.md:48)-50; Rust/Tauri)
 - **Price:** Free, Apache-2.0 (github.com, checked 2026-11-03)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-15
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

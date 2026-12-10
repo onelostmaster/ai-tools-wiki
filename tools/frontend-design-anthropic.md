@@ -3,12 +3,12 @@
 - **Type:** plugin
 - **Category:** design, building a site
 - **Official URL:** https://claude.com/plugins/frontend-design
-- **GitHub repo:** https://github.com/anthropics/claude-plugins-official (source linked from the official plugin page); also anthropics/skills @ 2c5958e, folder skills/frontend-design
+- **GitHub repo:** [https://github.com/anthropics/skills](https://github.com/anthropics/skills) @ 2c5958ecac7cee2b583967a2c4981d0f4a75c579 (folder skills/frontend-design; the reviewed source). Plugin distribution: [https://github.com/anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) (source linked from the official plugin page)
 - **Price:** Free (Apache-2.0)
 - **Decision:** Install
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-02
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

@@ -2,13 +2,13 @@
 
 - **Type:** plugin
 - **Category:** developer tools, automation
-- **Official URL:** https://reasonmachines.com
+- **Official URL:** https://reason.bot/
 - **GitHub repo:** https://github.com/reason-machines/reason-network @ bcf045c (2026-10-30, MIT/Apache-2.0) · https://github.com/reason-machines/reason-plugins @ a6c511e (2026-10-16, MIT); the cloud agent is closed source
 - **Price:** Network and plugin free; cloud sessions use Reason plan credits, no plan prices published (`reasonmachines.com`, checked 2026-11-01); your own Claude/ChatGPT plan pays for turns run on it
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-17
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

@@ -2,13 +2,13 @@
 
 - **Type:** plugin
 - **Category:** generating videos
-- **Official URL:** https://github.com/digitalsamba/claude-code-video-toolkit
-- **GitHub repo:** [https://github.com/digitalsamba/claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit)
+- **Official URL:** https://github.com/digitalsamba/agent-video-toolkit
+- **GitHub repo:** [https://github.com/digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit)
 - **Price:** Free code; many paid API keys (not verified)
 - **Decision:** Skip
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-01
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

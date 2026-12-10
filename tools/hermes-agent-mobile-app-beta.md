@@ -2,13 +2,13 @@
 
 - **Type:** app
 - **Category:** Hermes add-ons
-- **Official URL:** https://hermes-agent.nousresearch.com/mobile
+- **Official URL:** https://hermesagent.com/mobile
 - **GitHub repo:** unknown
 - **Price:** Free beta per a review bot ; the official page shows no price (hermes-agent.nousresearch.com, checked 2026-10-31)
 - **Decision:** Try
 - **Safety verdict:** unreviewed
 - **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-18
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

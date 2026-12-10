@@ -2,13 +2,13 @@
 
 - **Type:** library
 - **Category:** research, 3D and games
-- **Official URL:** http://bulletphysics.org
+- **Official URL:** https://pybullet.org/
 - **GitHub repo:** https://github.com/bulletphysics/bullet3 @ d3afe76 (zlib, `LICENSE.txt:2`; pushed 2026-10-09)
 - **Price:** Free, zlib (github.com, checked 2026-11-02)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

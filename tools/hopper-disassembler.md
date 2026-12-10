@@ -7,7 +7,7 @@
 - **Price:** Paid proprietary license; exact current official price not verified. https://www.hopperapp.com/faq.html confirms license/update policy and no Windows version; do not use third-party prices as confirmed.
 - **Safety verdict:** unreviewed
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-11-17
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

@@ -2,13 +2,13 @@
 
 - **Type:** API
 - **Category:** developer tools
-- **Official URL:** https://ai.google.dev/gemini-api/docs
+- **Official URL:** https://aistudio.google.com/docs
 - **GitHub repo:** unknown
 - **Price:** Free tier on some models (content used to improve Google's products); paid tier per 1M tokens, e.g. Gemini 4 Argon $2 input / $10 output through 2026-11-30, then $4 / $20 (`ai.google.dev`, checked 2026-10-31)
 - **Decision:** Install
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-11-17
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

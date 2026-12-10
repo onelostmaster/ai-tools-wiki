@@ -2,13 +2,13 @@
 
 - **Type:** library
 - **Category:** voice and audio, 3D and games
-- **Official URL:** http://essentia.upf.edu
+- **Official URL:** https://essentia.upf.edu/
 - **GitHub repo:** https://github.com/MTG/essentia @ 33108c7 (AGPL-3.0; last push 2026-10-22)
 - **Price:** Free, AGPL-3.0 (github.com, checked 2026-11-02)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

@@ -8,7 +8,7 @@
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-12-02
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

@@ -2,13 +2,13 @@
 
 - **Type:** app
 - **Category:** automation, research
-- **Official URL:** http://agenticseek.tech
+- **Official URL:** https://fosowl.github.io/agenticSeek.html
 - **GitHub repo:** https://github.com/Fosowl/agenticSeek @ 4f5f924 (GPL-3.0)
 - **Price:** Free, open source (GPL-3.0) (github.com, checked 2026-11-01); needs a 12-24 GB VRAM GPU
 - **Decision:** Skip
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-14
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

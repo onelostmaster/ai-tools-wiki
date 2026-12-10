@@ -2,13 +2,13 @@
 
 - **Type:** skill
 - **Category:** developer tools
-- **Official URL:** https://github.com/netresearch/file-search-skill
-- **GitHub repo:** https://github.com/netresearch/file-search-skill @ bc99455 (MIT and CC-BY-SA-4.0; plugin 1.8.4; HEAD on 2026-11-12)
+- **Official URL:** https://github.com/lufox-digital/file-search-skill
+- **GitHub repo:** [https://github.com/lufox-digital/file-search-skill](https://github.com/lufox-digital/file-search-skill) @ bc99455 (MIT and CC-BY-SA-4.0; plugin 1.8.4; HEAD on 2026-11-12)
 - **Price:** Free (LICENSE-MIT and LICENSE-CC-BY-SA-4.0 files, checked at commit bc99455 on 2026-11-12)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

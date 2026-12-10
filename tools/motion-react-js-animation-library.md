@@ -7,7 +7,7 @@
 - **Price:** Free MIT library verified online 2026-11-08 at https://motion.dev/docs/react and official GitHub README/license. Motion+ paid extras are separate and not required; no Motion+ price claimed.
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-17
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

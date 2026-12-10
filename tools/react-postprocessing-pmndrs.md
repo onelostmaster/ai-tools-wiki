@@ -2,13 +2,13 @@
 
 - **Type:** library
 - **Category:** 3D and games, design
-- **Official URL:** https://docs.pmnd.rs/react-postprocessing
+- **Official URL:** https://react-postprocessing.docs.pmnd.rs/
 - **GitHub repo:** https://github.com/pmndrs/react-postprocessing @ e07ef9a (MIT; 3.2.2 per a project)
 - **Price:** Free, MIT (github.com, checked 2026-11-03)
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
 - **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

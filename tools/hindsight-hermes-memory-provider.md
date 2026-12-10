@@ -2,13 +2,13 @@
 
 - **Type:** plugin
 - **Category:** Hermes add-ons, Notion and productivity
-- **Official URL:** https://hindsight.vectorize.io/sdks/integrations/hermes
-- **GitHub repo:** [https://github.com/vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+- **Official URL:** https://hindsight.ai/oss/sdks/integrations/hermes
+- **GitHub repo:** [https://github.com/hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 - **Price:** Hermes plugin free (MIT); local mode free with your own LLM key. Hindsight Cloud (the setup default) is pay-as-you-go credits, e.g. Retain $10 and Recall $0.75 per million tokens, Reflect $0.05 per call (`docs.hindsight.vectorize.io`, checked 2026-10-31).
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-15
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

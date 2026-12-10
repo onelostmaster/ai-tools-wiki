@@ -3,16 +3,16 @@
 - **Type:** MCP
 - **Category:** developer tools, research
 - **Official URL:** https://context7.com
-- **GitHub repo:** https://github.com/upstash/context7 @ ceaf5f9 (MIT; pushed 2026-11-02)
+- **GitHub repo:** [https://github.com/upstash/context7](https://github.com/upstash/context7) @ ceaf5f9 (MIT; pushed 2026-11-02); re-read @ 1d1ee6e on 2026-12-09 (telemetry found)
 - **Price:** Free $0 with 1,000 API calls a month (then 20 bonus calls a day); Pro $10 per seat a month with 2,000 calls per seat, then $5 per 1,000 (context7.com/plans, checked 2026-11-02)
 - **Decision:** Try
-- **Safety verdict:** safe
+- **Safety verdict:** caution
 - **Safety basis:** Code read
-- **Last checked:** 2026-12-02
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 
-a review bot (light read @ceaf5f9, a review, 2026-11-02): safe. Sends library names and your question to context7.com (hosted endpoint mcp.context7.com, `README.md:59`). Telemetry is metrics on its own HTTP server, off with OTEL_SDK_DISABLED (`packages/mcp/src/lib/telemetry-config.ts:1-3`).
+Codex Sol (re-read upstash/context7 @ 1d1ee6e on 2026-12-09 for the Purrsist Rust scan): caution. The MCP source initializes telemetry and records tool-call outcomes; the Claude and Codex plugin configs point at the hosted HTTPS endpoint and declare no shell start command. Hosted service revision, retention and full telemetry payload are unverified. Send generic API queries only.
 
 ## Safe install
 
@@ -26,7 +26,7 @@ claude mcp add context7 -- npx -y @upstash/context7-mcp
 
 ## Install notes
 
-Safe, but ask the user before installing.
-Claude Code: add the hosted MCP (mcp.context7.com) or run it locally via npx, per its README.
+Caution: read the Safety reason and ask the user before installing.
+Claude Code: add the hosted MCP ([mcp.context7.com](http://mcp.context7.com)) or run it locally via npx, per its README.
 Hermes: works as a plain MCP server.
 Windows: npx on Windows. Android: no.

@@ -7,7 +7,7 @@
 - **Price:** Free non-commercial IDA Free; Home $365/year per official https://hex-rays.com/pricing checked online 2026-11-07. Professional tiers differ. Proprietary license; Free lacks some SDK/automation capabilities.
 - **Safety verdict:** unreviewed
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-11-18
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

@@ -2,13 +2,13 @@
 
 - **Type:** app
 - **Category:** automation, developer tools
-- **Official URL:** https://www.openmausbot.com/
+- **Official URL:** https://mausbot.com/
 - **GitHub repo:** https://github.com/milind-soni/OpenMausBot @ 6ae15f25 (v0.1.157, Apache-2.0)
 - **Price:** Free, open source (Apache-2.0); uses your existing agent subscriptions; unverified: whether boat.dev cloud computers and Composio connections charge, and how much (unknown); containment: stay on local runs and your existing subscriptions (github.com, checked 2026-11-01)
 - **Decision:** Skip
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-18
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

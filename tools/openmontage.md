@@ -2,13 +2,13 @@
 
 - **Type:** app
 - **Category:** generating videos
-- **Official URL:** https://github.com/calesthio/OpenMontage
-- **GitHub repo:** [https://github.com/calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) (not in any Notion source; a web search names it the original repo, checked 2026-10-31)
+- **Official URL:** https://github.com/OpenMontageInc/OpenMontage
+- **GitHub repo:** [https://github.com/OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (not in any Notion source; a web search names it the original repo, checked 2026-10-31)
 - **Price:** Free (open source); license unconfirmed (not in any Notion source)
 - **Decision:** Skip
 - **Safety verdict:** safe
 - **Safety basis:** Code read
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 

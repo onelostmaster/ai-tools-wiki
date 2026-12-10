@@ -2,13 +2,13 @@
 
 - **Type:** CLI
 - **Category:** developer tools
-- **Official URL:** https://developers.openai.com/codex
+- **Official URL:** https://learn.chatgpt.com/docs/codex/cli
 - **GitHub repo:** https://github.com/openai/codex @ 67f0994 (Apache-2.0; latest commit on 2026-10-30)
 - **Price:** Included in ChatGPT plans: Free $0, Go $8/month, Plus $20/month, Pro from $100/month; API-key use billed per token (`learn.chatgpt.com`, checked 2026-11-01)
 - **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
-- **Last checked:** 2026-11-16
+- **Last checked:** 2026-12-09
 
 ## Safety reason
 
