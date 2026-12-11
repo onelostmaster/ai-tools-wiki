@@ -25,4 +25,4 @@ Not written yet.
 
 ## Install notes
 
-Not written yet.
+Nothing to install: documentation site; read https://v2.tauri.app/ in a browser or give Claude the page link.

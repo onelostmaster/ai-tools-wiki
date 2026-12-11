@@ -145,6 +145,7 @@ cargo install cargo-audit
 - [cargo-deny](tools/cargo-deny.md): YOLO (your own risk): skips pinning Cargo.lock during the check, skips pinning the config file, and allows a bare cargo deny fetch that also downloads std-replacement-data into %TEMP%.
 cargo install cargo-deny --version 0.22.3 --locked
 cargo deny check
+- [cargo-machete](tools/cargo-machete.md): YOLO (your own risk): skips the version pin and lockfile: cargo install cargo-machete, then cargo machete --fix straight away.
 - [cargo-nextest](tools/cargo-nextest.md): YOLO (your own risk): skips removing the built-in self-updater (and its TLS / aws-lc native build).
 cargo install cargo-nextest --version 0.9.152 --locked
 cargo nextest run --locked --workspace
@@ -270,6 +271,7 @@ Windows: uv curl | sh installer then uv tool install crewai (README); anonymous 
 Install latest and use it commercially against its licence.
 - [Cua Spaces plugin](tools/cua-spaces-plugin.md): YOLO (your own risk): skips reading the installer and the telemetry opt-out.
 Hermes: curl -fsSL https://cua.ai/install.sh | sh, cua auth login, then hermes plugins install https://github.com/trycua/hermes-cua-spaces.
+- [cut-on-the-one](tools/cut-on-the-one.md): YOLO (your own risk): skips the pinned commit: git clone https://github.com/fangdididi/cut-on-the-one ~/.claude/skills/cut-on-the-one.
 - [DeckCraft](tools/deckcraft.md): YOLO (your own risk): skips working on copies and backups and the update containment.
 Windows: download from https://getartcraft.com/apps/deckcraft, open your real files, connect its MCP in Claude Code and accept in-app updates.
 - [DeepEval (Confident AI)](tools/deepeval-confident-ai.md): YOLO (your own risk): skips the version pin and the telemetry opt-out.
@@ -290,6 +292,7 @@ Clone, log to wandb and run the downloaded pretrained checkpoints.
 Windows: latest dnSpyEx release zip; startup update check stays on.
 - [doc-coauthoring (Anthropic)](tools/doc-coauthoring-anthropic.md): YOLO (your own risk): skips copying only the one folder at the reviewed commit.
 /plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD, .claude-plugin/marketplace.json).
+- [dramacanvas-ai-filmmaking-mcp (echoD886)](tools/dramacanvas-ai-filmmaking-mcp-echod886.md): YOLO (your own risk): skips the env-var header: run configs/claude-code.sh as written, which stores the raw key in your Claude config.
 - [dsh-superagent (deepseek-ai/dsh-superagent-prototype)](tools/dsh-superagent-deepseek-ai-dsh-superagent-prototype.md): YOLO (your own risk): skips the test repo and observe mode.
 Point it at real repos in auto mode.
 - [E2B](tools/e2b.md): YOLO (your own risk): skips the version pin (gets 2.64.0 from 2026-11-13, unreviewed) and the venv.

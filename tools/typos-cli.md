@@ -5,7 +5,7 @@
 - **Official URL:** https://crates.io/crates/typos-cli/1.53.0
 - **GitHub repo:** [https://github.com/crate-ci/typos](https://github.com/crate-ci/typos) @ v1.53.0 = 530a344 (MIT OR Apache-2.0; [crates.io](http://crates.io) release 2026-12-01; .crate sha256 125695b8…290f67)
 - **Price:** Free (MIT OR Apache-2.0)
-- **Decision:** Try
+- **Decision:** Install
 - **Safety verdict:** safe
 - **Safety basis:** Code read
 - **Last checked:** 2026-12-09

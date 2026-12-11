@@ -5,7 +5,7 @@
 - **Official URL:** https://github.com/zeenix/rust-analyzer-mcp
 - **GitHub repo:** [https://github.com/zeenix/rust-analyzer-mcp](https://github.com/zeenix/rust-analyzer-mcp) @ 6b0e839 (MIT; pushed 2026-10-30)
 - **Price:** Free (MIT)
-- **Decision:** Later
+- **Decision:** Try
 - **Safety verdict:** caution
 - **Safety basis:** Code read
 - **Last checked:** 2026-12-09

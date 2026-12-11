@@ -5,7 +5,7 @@
 - **Official URL:** https://github.com/hypothesi/mcp-server-tauri
 - **GitHub repo:** [https://github.com/hypothesi/mcp-server-tauri](https://github.com/hypothesi/mcp-server-tauri) @ 44a67e3 (MIT; pushed 2026-12-09)
 - **Price:** Free (MIT)
-- **Decision:** Later
+- **Decision:** Try
 - **Safety verdict:** caution
 - **Safety basis:** Code read
 - **Last checked:** 2026-12-09

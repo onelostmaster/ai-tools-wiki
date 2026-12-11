@@ -5,7 +5,7 @@
 - **Official URL:** https://crates.io/crates/tauri/2.13.0
 - **GitHub repo:** [https://github.com/tauri-apps/tauri](https://github.com/tauri-apps/tauri) @ tauri 2.13.0 (Apache-2.0 OR MIT; [crates.io](http://crates.io) release 2026-11-28)
 - **Price:** Free (Apache-2.0 OR MIT)
-- **Decision:** Try
+- **Decision:** Install
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
 - **Last checked:** 2026-12-09

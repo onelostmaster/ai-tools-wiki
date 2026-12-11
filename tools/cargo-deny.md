@@ -5,7 +5,7 @@
 - **Official URL:** https://crates.io/crates/cargo-deny/0.22.3
 - **GitHub repo:** [https://github.com/EmbarkStudios/cargo-deny](https://github.com/EmbarkStudios/cargo-deny) @ 0.22.3 = ad2e4bf (MIT OR Apache-2.0; [crates.io](http://crates.io) release 2026-12-03; .crate sha256 39c10a2c…cfd506)
 - **Price:** Free (MIT OR Apache-2.0)
-- **Decision:** Try
+- **Decision:** Install
 - **Safety verdict:** safe
 - **Safety basis:** Code read
 - **Last checked:** 2026-12-09

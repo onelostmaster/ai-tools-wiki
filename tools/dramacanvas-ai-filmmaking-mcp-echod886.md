@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/echoD886/dramacanvas-ai-filmmaking-mcp @ 0c536f3 (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-05)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-10
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-05) rated the curated-list additions ❌ or 🔀 ★0.5-1.5 for fit only. Repo and latest commit confirmed from github.com metadata, 2026-11-05.
+Claude code read @0c536f3 (2026-12-10): no code, only MCP configs for the paid hosted DramaCanvas service (README:5). configs/claude-code.sh:5 runs claude mcp add with the key expanded into the header, which saves the raw key in your Claude config. Fix: put the server in a project .mcp.json with the header as Bearer $\{DRAMACANVA_API_KEY\} (Claude Code expands env vars there, code.claude.com/docs/en/mcp) and set the key in your shell.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/echoD886/dramacanvas-ai-filmmaking-mcp @ 0c536f3); if you try it, install it at that exact commit only in a throwaway Claude Code project in a devcontainer or WSL sandbox (not your main Claude Code config on Windows), no API keys in its env, no network unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code: in one project's .mcp.json add server dramacanva, type http, url https://dramacanva.com/api/mcp, header Authorization: Bearer $\{DRAMACANVA_API_KEY\}; set DRAMACANVA_API_KEY in your user environment (never in chat, never typed into claude mcp add). Use a key you can revoke at dramacanva.com/access-keys. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the env-var header: run configs/claude-code.sh as written, which stores the raw key in your Claude config.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @0c536f3 (Claude, 2026-12-10): use the Safe install. Hosted AI filmmaking MCP (scripts, storyboards, shots) on DramaCanvas credits.

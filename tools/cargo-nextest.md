@@ -5,7 +5,7 @@
 - **Official URL:** https://crates.io/crates/cargo-nextest/0.9.152
 - **GitHub repo:** [https://github.com/nextest-rs/nextest](https://github.com/nextest-rs/nextest) @ cargo-nextest-0.9.152 = 26ebeda (Apache-2.0 OR MIT; [crates.io](http://crates.io) release 2026-11-13; .crate sha256 19ce45bd…3503f)
 - **Price:** Free (Apache-2.0 OR MIT)
-- **Decision:** Try
+- **Decision:** Install
 - **Safety verdict:** safe
 - **Safety basis:** Code read
 - **Last checked:** 2026-12-09

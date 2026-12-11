@@ -5,7 +5,7 @@
 - **Official URL:** https://crates.io/crates/cargo-llvm-cov/0.9.4
 - **GitHub repo:** [https://github.com/taiki-e/cargo-llvm-cov](https://github.com/taiki-e/cargo-llvm-cov) @ cargo-llvm-cov 0.9.4 (Apache-2.0 OR MIT; [crates.io](http://crates.io) release 2026-12-06)
 - **Price:** Free (Apache-2.0 OR MIT)
-- **Decision:** Later
+- **Decision:** Try
 - **Safety verdict:** unreviewed
 - **Safety basis:** Inferred (unreviewed)
 - **Last checked:** 2026-12-09

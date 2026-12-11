@@ -3,8 +3,11 @@
 | Tool | Decision | Safety |
 |---|---|---|
 | [Android build tools (Gradle, Android Gradle plugin, NDK)](tools/android-build-tools-gradle-android-gradle-plugin-ndk.md) | Install | safe |
+| [Android SDK command-line tools (sdkmanager, platform-tools, emulator)](tools/android-sdk-command-line-tools-sdkmanager-platform-tools-emu.md) | Install | safe |
 | [Canva connector](tools/canva-connector.md) | Install | safe |
 | [cargo-audit (RustSec)](tools/cargo-audit-rustsec.md) | Install | safe |
+| [cargo-deny](tools/cargo-deny.md) | Install | safe |
+| [cargo-nextest](tools/cargo-nextest.md) | Install | safe |
 | [Claude Artifacts (hosting, built in)](tools/claude-artifacts-hosting-built-in.md) | Install | safe |
 | [Claude Docs tools (built in)](tools/claude-docs-tools-built-in.md) | Install | safe |
 | [Claude Duet](tools/claude-duet.md) | Install | safe |
@@ -30,6 +33,7 @@
 | [Kenney City Builder kit (CC0 3D models)](tools/kenney-city-builder-kit-cc0-3d-models.md) | Install | safe |
 | [librosa](tools/librosa.md) | Install | safe |
 | [llama.cpp](tools/llama-cpp.md) | Install | safe |
+| [Microsoft Build of OpenJDK](tools/microsoft-build-of-openjdk.md) | Install | safe |
 | [Node.js](tools/node-js.md) | Install | safe |
 | [Notion connector](tools/notion-connector.md) | Install | safe |
 | [openpyxl](tools/openpyxl.md) | Install | safe |
@@ -41,11 +45,16 @@
 | [Remotion (framework, v4)](tools/remotion-framework-v4.md) | Install | safe |
 | [Remotion agent skills (official)](tools/remotion-agent-skills-official.md) | Install | safe |
 | [Remotion Claude Code plugin (official)](tools/remotion-claude-code-plugin-official.md) | Install | safe |
+| [rustup (Rust toolchain and cross-compile targets)](tools/rustup-rust-toolchain-and-cross-compile-targets.md) | Install | safe |
 | [skill-creator (Anthropic)](tools/skill-creator-anthropic.md) | Install | safe |
 | [Tailscale](tools/tailscale.md) | Install | safe |
+| [tauri](tools/tauri.md) | Install | safe |
 | [tauri-cli](tools/tauri-cli.md) | Install | safe |
+| [tauri-plugin-single-instance](tools/tauri-plugin-single-instance.md) | Install | safe |
+| [tauri-plugin-store](tools/tauri-plugin-store.md) | Install | safe |
 | [three-bvh-csg (with three-mesh-bvh)](tools/three-bvh-csg-with-three-mesh-bvh.md) | Install | safe |
 | [Transformers.js (@huggingface/transformers)](tools/transformers-js-huggingface-transformers.md) | Install | safe |
+| [typos-cli](tools/typos-cli.md) | Install | safe |
 | [vidIQ connector](tools/vidiq-connector.md) | Install | safe |
 | [Vite](tools/vite.md) | Install | safe |
 | [web-artifacts-builder (Anthropic)](tools/web-artifacts-builder-anthropic.md) | Install | safe |
@@ -113,8 +122,8 @@
 | [canvas-sketch](tools/canvas-sketch.md) | Try | safe |
 | [Cap](tools/cap.md) | Try | safe |
 | [career-ops](tools/career-ops.md) | Try | safe |
-| [cargo-deny](tools/cargo-deny.md) | Try | safe |
-| [cargo-nextest](tools/cargo-nextest.md) | Try | safe |
+| [cargo-llvm-cov](tools/cargo-llvm-cov.md) | Try | unreviewed |
+| [cargo-machete](tools/cargo-machete.md) | Try | safe |
 | [CelesTrak GP data (TLE/OMM)](tools/celestrak-gp-data-tle-omm.md) | Try | safe |
 | [Chatterbox (Resemble AI)](tools/chatterbox-resemble-ai.md) | Try | safe |
 | [Chatwoot](tools/chatwoot.md) | Try | safe |
@@ -224,6 +233,7 @@
 | [Hindsight (Hermes memory provider)](tools/hindsight-hermes-memory-provider.md) | Try | safe |
 | [Hugging Face skills (huggingface/skills)](tools/hugging-face-skills-huggingface-skills.md) | Try | safe |
 | [HunyuanVideo-Avatar (Tencent)](tools/hunyuanvideo-avatar-tencent.md) | Try | safe |
+| [Hypothesi Tauri MCP (mcp-server-tauri)](tools/hypothesi-tauri-mcp-mcp-server-tauri.md) | Try | caution |
 | [icm-architect (ICM workspace skill)](tools/icm-architect-icm-workspace-skill.md) | Try | safe |
 | [ida-pro-mcp](tools/ida-pro-mcp.md) | Try | safe |
 | [ILSpy](tools/ilspy.md) | Try | safe |
@@ -365,6 +375,7 @@
 | [robosuite](tools/robosuite.md) | Try | safe |
 | [ROS 2](tools/ros-2.md) | Try | safe |
 | [Rune Icons (SVG library and local MCP)](tools/rune-icons-svg-library-and-local-mcp.md) | Try | safe |
+| [rust-analyzer-mcp (zeenix)](tools/rust-analyzer-mcp-zeenix.md) | Try | caution |
 | [RustDesk](tools/rustdesk.md) | Try | safe |
 | [RVC WebUI (Retrieval-based Voice Conversion)](tools/rvc-webui-retrieval-based-voice-conversion.md) | Try | safe |
 | [satellite.js](tools/satellite-js.md) | Try | safe |
@@ -397,11 +408,10 @@
 | [Synfig Studio](tools/synfig-studio.md) | Try | safe |
 | [Tadoku graded readers](tools/tadoku-graded-readers.md) | Try | unreviewed |
 | [taste-skill](tools/taste-skill.md) | Try | safe |
-| [tauri](tools/tauri.md) | Try | safe |
 | [Tauri v2 documentation](tools/tauri-v2-documentation.md) | Try | safe |
+| [tauri-plugin-autostart](tools/tauri-plugin-autostart.md) | Try | safe |
+| [tauri-plugin-deep-link](tools/tauri-plugin-deep-link.md) | Try | safe |
 | [tauri-plugin-log](tools/tauri-plugin-log.md) | Try | safe |
-| [tauri-plugin-single-instance](tools/tauri-plugin-single-instance.md) | Try | safe |
-| [tauri-plugin-store](tools/tauri-plugin-store.md) | Try | safe |
 | [tauri-plugin-updater](tools/tauri-plugin-updater.md) | Try | safe |
 | [tauri-plugin-window-state](tools/tauri-plugin-window-state.md) | Try | safe |
 | [teardown skill](tools/teardown-skill.md) | Try | safe |
@@ -419,7 +429,6 @@
 | [TruLens](tools/trulens.md) | Try | safe |
 | [ts-fsrs](tools/ts-fsrs.md) | Try | safe |
 | [TubeAlfred YouTube plugin](tools/tubealfred-youtube-plugin.md) | Try | unreviewed |
-| [typos-cli](tools/typos-cli.md) | Try | safe |
 | [ui-ux-pro-max skill](tools/ui-ux-pro-max-skill.md) | Try | safe |
 | [UltraUI three-instanced-crowds skill](tools/ultraui-three-instanced-crowds-skill.md) | Try | safe |
 | [Understand Anything](tools/understand-anything.md) | Try | safe |
@@ -448,6 +457,7 @@
 | [what-if-animation](tools/what-if-animation.md) | Try | safe |
 | [WhisperX](tools/whisperx.md) | Try | safe |
 | [Whop Content Rewards](tools/whop-content-rewards.md) | Try | safe |
+| [worker-build (workers-rs)](tools/worker-build-workers-rs.md) | Try | safe |
 | [Wrangler (Cloudflare CLI)](tools/wrangler-cloudflare-cli.md) | Try | safe |
 | [X Chat plugin (official Hermes)](tools/x-chat-plugin-official-hermes.md) | Try | safe |
 | [x64dbg](tools/x64dbg.md) | Try | safe |
@@ -534,10 +544,10 @@
 | [cool-particles and fun-isometric skills (kelvinkn17)](tools/cool-particles-and-fun-isometric-skills-kelvinkn17.md) | Skip | safe |
 | [Coqui TTS](tools/coqui-tts.md) | Skip | caution |
 | [css.gg (current restricted license)](tools/css-gg-current-restricted-license.md) | Skip | safe |
-| [cut-on-the-one](tools/cut-on-the-one.md) | Skip | unreviewed |
+| [cut-on-the-one](tools/cut-on-the-one.md) | Skip | safe |
 | [CutVoke (frankShan001)](tools/cutvoke-frankshan001.md) | Skip | unreviewed |
 | [DeepSeek-V4.1-Flash Uncensored GGUF (AtomicChat)](tools/deepseek-v4-1-flash-uncensored-gguf-atomicchat.md) | Skip | unreviewed |
-| [dramacanvas-ai-filmmaking-mcp (echoD886)](tools/dramacanvas-ai-filmmaking-mcp-echod886.md) | Skip | unreviewed |
+| [dramacanvas-ai-filmmaking-mcp (echoD886)](tools/dramacanvas-ai-filmmaking-mcp-echod886.md) | Skip | safe |
 | [dsh-remotion (STARDUSTLC666)](tools/dsh-remotion-stardustlc666.md) | Skip | unreviewed |
 | [ecommerce-video-skills (iart-ai)](tools/ecommerce-video-skills-iart-ai.md) | Skip | unreviewed |
 | [effectcraft-motion-skills (kasfulk)](tools/effectcraft-motion-skills-kasfulk.md) | Skip | unreviewed |
@@ -716,8 +726,6 @@
 | [zack-d-films generator](tools/zack-d-films-generator.md) | Avoid | avoid |
 | [Anthropic TypeScript SDK](tools/anthropic-typescript-sdk.md) |  | safe |
 | [CADCraft](tools/cadcraft.md) |  | safe |
-| [cargo-llvm-cov](tools/cargo-llvm-cov.md) | Later | unreviewed |
-| [cargo-machete](tools/cargo-machete.md) | Later | unreviewed |
 | [code-cartoon (famfamfam)](tools/code-cartoon-famfamfam.md) | Later | safe |
 | [coolray-video-qc (ShakeJ)](tools/coolray-video-qc-shakej.md) | Later | safe |
 | [DeckCraft](tools/deckcraft.md) |  | safe |
@@ -726,7 +734,6 @@
 | [FilmCraft](tools/filmcraft.md) |  | safe |
 | [GridCraft](tools/gridcraft.md) |  | safe |
 | [Hopper Disassembler](tools/hopper-disassembler.md) |  | unreviewed |
-| [Hypothesi Tauri MCP (mcp-server-tauri)](tools/hypothesi-tauri-mcp-mcp-server-tauri.md) | Later | caution |
 | [IDA (Hex-Rays)](tools/ida-hex-rays.md) |  | unreviewed |
 | [JEB Decompiler](tools/jeb-decompiler.md) |  | unreviewed |
 | [LightCraft](tools/lightcraft.md) |  | safe |
@@ -736,11 +743,7 @@
 | [PdfCraft](tools/pdfcraft.md) |  | safe |
 | [PhotoCraft](tools/photocraft.md) |  | safe |
 | [remotion-qa (GroMarketing)](tools/remotion-qa-gromarketing.md) | Later | safe |
-| [rust-analyzer-mcp (zeenix)](tools/rust-analyzer-mcp-zeenix.md) | Later | caution |
 | [Sherlock (username OSINT CLI)](tools/sherlock-username-osint-cli.md) |  | safe |
 | [SoundCraft](tools/soundcraft.md) |  | safe |
-| [tauri-plugin-autostart](tools/tauri-plugin-autostart.md) | Later | safe |
-| [tauri-plugin-deep-link](tools/tauri-plugin-deep-link.md) | Later | safe |
 | [VectorCraft](tools/vectorcraft.md) |  | safe |
 | [WordCraft](tools/wordcraft.md) |  | safe |
-| [worker-build (workers-rs)](tools/worker-build-workers-rs.md) | Later | safe |

@@ -5,7 +5,7 @@
 - **Official URL:** https://crates.io/crates/tauri-plugin-deep-link/2.6.3
 - **GitHub repo:** [https://github.com/tauri-apps/plugins-workspace](https://github.com/tauri-apps/plugins-workspace) @ tauri-plugin-deep-link 2.6.3 (Apache-2.0 OR MIT; [crates.io](http://crates.io) release 2026-10-28)
 - **Price:** Free (Apache-2.0 OR MIT)
-- **Decision:** Later
+- **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
 - **Last checked:** 2026-12-09

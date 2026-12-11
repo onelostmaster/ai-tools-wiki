@@ -5,7 +5,7 @@
 - **Official URL:** https://developers.cloudflare.com/workers/languages/rust/
 - **GitHub repo:** [https://github.com/cloudflare/workers-rs](https://github.com/cloudflare/workers-rs) @ worker-build 0.9.0 (Apache-2.0; [crates.io](http://crates.io) release 2026-11-11)
 - **Price:** Free (Apache-2.0)
-- **Decision:** Later
+- **Decision:** Try
 - **Safety verdict:** safe
 - **Safety basis:** Official vendor
 - **Last checked:** 2026-12-09
