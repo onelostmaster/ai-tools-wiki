@@ -26,4 +26,4 @@ Not offered.
 ## Install notes
 
 Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: `tadoku.org` is blocked in a project's cloud sandbox; allow the host in the environment's network settings or upload the PDFs to the project (a project tool scout). Official docs: [https://tadoku.org/japanese/en/free-books-en/note-en/](https://tadoku.org/japanese/en/free-books-en/note-en/)
+Claude Code: <span color="default">`tadoku.org`</span> is blocked in a project's cloud sandbox; allow the host in the environment's network settings or upload the PDFs to the project (a project tool scout). Official docs: [https://tadoku.org/japanese/en/free-books-en/note-en/](https://tadoku.org/japanese/en/free-books-en/note-en/)

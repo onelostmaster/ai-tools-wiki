@@ -3,27 +3,25 @@
 - **Type:** skill
 - **Category:** generating videos
 - **Official URL:** https://github.com/iart-ai/ecommerce-video-skills
-- **GitHub repo:** https://github.com/iart-ai/ecommerce-video-skills @ a430fbb (MIT)
+- **GitHub repo:** https://github.com/iart-ai/ecommerce-video-skills @ 18bdc66 (MIT; HEAD on 2026-12-08)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-12)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-12-09
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-11
 
 ## Safety reason
 
-Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.
+Claude code read @18bdc66 (2026-12-11): 3 markdown skills and 3 short ffmpeg/ffprobe scripts; no hooks, MCP servers, keys or network calls (.claude-plugin/plugin.json). Fixes: scripts/seek-shot.sh:18 runs npx -y playwright unpinned, so pin playwright@1.66.0; the slideshow references install packages unpinned (timing-and-audio.md:20, templating-folder.md:13), so install them with a date bound.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/iart-ai/ecommerce-video-skills @ a430fbb); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code (Windows): git clone https://github.com/iart-ai/ecommerce-video-skills, git checkout 18bdc66, copy the folders under skills\\ to one project's .claude\\skills\. In seek-shot.sh use npx -y playwright@1.66.0. For the slideshow beat sync: uv pip install --exclude-newer 2026-12-11 librosa soundfile; for folder templating: npm install --save-exact sharp@0.35.6 exifr@7.1.3. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit and package pins: /plugin marketplace add iart-ai/ecommerce-video-skills, then /plugin install ecommerce-video-skills.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @18bdc66 (Claude, 2026-12-11): use the Safe install. Product demo, sale promo and photo slideshow videos built in an existing Remotion project.

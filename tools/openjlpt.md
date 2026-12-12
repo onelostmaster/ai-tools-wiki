@@ -25,4 +25,4 @@ Not offered.
 ## Install notes
 
 Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: `pip install openjlpt` (PyPI dataset loader, CC BY-SA 4.0); container installs last one session.
+Claude Code: <span color="default">`pip install openjlpt`</span> (PyPI dataset loader, CC BY-SA 4.0); container installs last one session.

@@ -26,4 +26,4 @@ Not offered.
 ## Install notes
 
 Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: `pip install genanki` (PyPI; genanki only, the Anki MCP servers are unnamed in the source).
+Claude Code: <span color="default">`pip install genanki`</span> (PyPI; genanki only, the Anki MCP servers are unnamed in the source).

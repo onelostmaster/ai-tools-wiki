@@ -145,6 +145,7 @@ cargo install cargo-audit
 - [cargo-deny](tools/cargo-deny.md): YOLO (your own risk): skips pinning Cargo.lock during the check, skips pinning the config file, and allows a bare cargo deny fetch that also downloads std-replacement-data into %TEMP%.
 cargo install cargo-deny --version 0.22.3 --locked
 cargo deny check
+- [cargo-llvm-cov](tools/cargo-llvm-cov.md): YOLO (your own risk): skips the version pin: cargo install cargo-llvm-cov and let it set up llvm-tools-preview with CARGO_LLVM_COV_SETUP=yes.
 - [cargo-machete](tools/cargo-machete.md): YOLO (your own risk): skips the version pin and lockfile: cargo install cargo-machete, then cargo machete --fix straight away.
 - [cargo-nextest](tools/cargo-nextest.md): YOLO (your own risk): skips removing the built-in self-updater (and its TLS / aws-lc native build).
 cargo install cargo-nextest --version 0.9.152 --locked
@@ -301,6 +302,7 @@ pip install e2b
 `git clone https://github.com/Leonxlnx/earshot` then `pip install -e ".[mcp]"` and `claude mcp add earshot -- python -m earshot mcp` (still never set GEMINI_API_KEY).
 - [ECC (affaan-m/ECC, formerly everything-claude-code)](tools/ecc-affaan-m-ecc-formerly-everything-claude-code.md): YOLO (your own risk): skips the pin, the minimal profile, the LLM-summary switch and the MCP edit.
 /plugin marketplace add affaan-m/ECC, then /plugin install ecc@ecc (tracks main; 28 hooks on standard; 328 skills).
+- [ecommerce-video-skills (iart-ai)](tools/ecommerce-video-skills-iart-ai.md): YOLO (your own risk): skips the pinned commit and package pins: /plugin marketplace add iart-ai/ecommerce-video-skills, then /plugin install ecommerce-video-skills.
 - [EffectCraft](tools/effectcraft.md): YOLO (your own risk): skips copies, backups and manual updates.
 Install from getartcraft.com, open your real files and accept in-app updates.
 - [Element 84 Earth Search (STAC API)](tools/element-84-earth-search-stac-api.md): YOLO (your own risk): skips the venv and the version pin.
@@ -321,6 +323,7 @@ pip install essentia (Linux/WSL2, README.md:23)
 npm i eva-icons
 - [everything-claude-trading](tools/everything-claude-trading.md): YOLO (your own risk): skips the commit pin and the skills-only copy.
 Install the whole repo at HEAD with the README's claude install-skill or plugin route (not confirmed to work), hooks included. Even here, do not add mcp-configs/mcp-servers.json: the two unregistered npm names are a takeover risk, not a setting.
+- [explainer-skill (jdrurka)](tools/explainer-skill-jdrurka.md): YOLO (your own risk): skips the pins and env-var key: npx skills add jdrurka/explainer-skill -g -a claude-code, key in a .env file.
 - [extract-taste (ibelick/skills)](tools/extract-taste-ibelick-skills.md): YOLO (your own risk): skips the pinned commit and installs all 14 skills: npx skills add ibelick/skills.
 - [F5-TTS (SWivid)](tools/f5-tts-swivid.md): YOLO (your own risk): skips the venv, version pin and the 127.0.0.1 bind.
 pip install f5-tts

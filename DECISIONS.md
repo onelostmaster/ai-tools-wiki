@@ -122,7 +122,7 @@
 | [canvas-sketch](tools/canvas-sketch.md) | Try | safe |
 | [Cap](tools/cap.md) | Try | safe |
 | [career-ops](tools/career-ops.md) | Try | safe |
-| [cargo-llvm-cov](tools/cargo-llvm-cov.md) | Try | unreviewed |
+| [cargo-llvm-cov](tools/cargo-llvm-cov.md) | Try | safe |
 | [cargo-machete](tools/cargo-machete.md) | Try | safe |
 | [CelesTrak GP data (TLE/OMM)](tools/celestrak-gp-data-tle-omm.md) | Try | safe |
 | [Chatterbox (Resemble AI)](tools/chatterbox-resemble-ai.md) | Try | safe |
@@ -549,10 +549,10 @@
 | [DeepSeek-V4.1-Flash Uncensored GGUF (AtomicChat)](tools/deepseek-v4-1-flash-uncensored-gguf-atomicchat.md) | Skip | unreviewed |
 | [dramacanvas-ai-filmmaking-mcp (echoD886)](tools/dramacanvas-ai-filmmaking-mcp-echod886.md) | Skip | safe |
 | [dsh-remotion (STARDUSTLC666)](tools/dsh-remotion-stardustlc666.md) | Skip | unreviewed |
-| [ecommerce-video-skills (iart-ai)](tools/ecommerce-video-skills-iart-ai.md) | Skip | unreviewed |
+| [ecommerce-video-skills (iart-ai)](tools/ecommerce-video-skills-iart-ai.md) | Skip | safe |
 | [effectcraft-motion-skills (kasfulk)](tools/effectcraft-motion-skills-kasfulk.md) | Skip | unreviewed |
 | [ElevenLabs Python SDK](tools/elevenlabs-python-sdk.md) | Skip | safe |
-| [explainer-skill (jdrurka)](tools/explainer-skill-jdrurka.md) | Skip | unreviewed |
+| [explainer-skill (jdrurka)](tools/explainer-skill-jdrurka.md) | Skip | safe |
 | [explainer-video (manoletre)](tools/explainer-video-manoletre.md) | Skip | unreviewed |
 | [explainer-video (SpeedPainter)](tools/explainer-video-speedpainter.md) | Skip | unreviewed |
 | [ffmpeg-mcp (yubraaj11)](tools/ffmpeg-mcp-yubraaj11.md) | Skip | safe |
