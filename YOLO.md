@@ -342,6 +342,7 @@ claude plugin marketplace add Marius-Adam/claude-files-pane, then claude plugin 
 Install from the marketplace as the README says.
 - [FilmCraft](tools/filmcraft.md): YOLO (your own risk): skips copies, backups and manual updates.
 Install from getartcraft.com, open your real files and accept in-app updates.
+- [final-phase-lite (Jadouminou)](tools/final-phase-lite-jadouminou.md): YOLO (your own risk): skips the deny rules and pin: clone main and say install this for me.
 - [find-skills (vercel-labs/skills)](tools/find-skills-vercel-labs-skills.md): YOLO (your own risk): skips the deny and telemetry off.
 npx skills add vercel-labs/skills@find-skills -g -y.
 - [foleykit (rudqlsdla)](tools/foleykit-rudqlsdla.md): YOLO (your own risk): skips the pin, self-hosted audio and the repo copy of the skill.
@@ -354,6 +355,7 @@ Let the launcher run the vendor installers and use the desktop app.
 pip install frida-tools
 - [Game-Sound-Effect (Game-Sound-Effect-for-Claude)](tools/game-sound-effect-game-sound-effect-for-claude.md): YOLO (your own risk): skips the commit pin.
 /plugin marketplace add GhazaGG/Game-Sound-Effect-for-Claude then /plugin install game-sfx@game-sfx (README) at HEAD.
+- [gary-pixel-diary (garycaogan)](tools/gary-pixel-diary-garycaogan.md): YOLO (your own risk): skips the date bound and telemetry switch: pip install -e . from main and render with HyperFrames defaults.
 - [Gemini API (Google)](tools/gemini-api-google.md): YOLO (your own risk): skips the paid-tier key and spend cap.
 Use a free-tier key from Google AI Studio; your prompts and uploads will then be used to improve Google's products.
 - [genjutsu (AThevon)](tools/genjutsu-athevon.md): YOLO (your own risk): skips the commit pin (gets v4.2.0, unreviewed) and the global install from the website.

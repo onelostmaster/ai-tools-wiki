@@ -559,13 +559,13 @@
 | [fframes (dmtrKovalenko)](tools/fframes-dmtrkovalenko.md) | Skip | unreviewed |
 | [Figma MCP server](tools/figma-mcp-server.md) | Skip | safe |
 | [Filetree (claude-code-filetree)](tools/filetree-claude-code-filetree.md) | Skip | safe |
-| [final-phase-lite (Jadouminou)](tools/final-phase-lite-jadouminou.md) | Skip | unreviewed |
+| [final-phase-lite (Jadouminou)](tools/final-phase-lite-jadouminou.md) | Skip | safe |
 | [find-skills (vercel-labs/skills)](tools/find-skills-vercel-labs-skills.md) | Skip | safe |
 | [Flashcard/tutor plugins (Loopky, Tutor, learning-tutor, MasterKi, Nibomo, Noteflix, StudyPath)](tools/flashcard-tutor-plugins-loopky-tutor-learning-tutor-masterki.md) | Skip | unreviewed |
 | [FlashProve (Anthropic)](tools/flashprove-anthropic.md) | Skip | safe |
 | [foldline (alireza12t)](tools/foldline-alireza12t.md) | Skip | unreviewed |
 | [foleykit (rudqlsdla)](tools/foleykit-rudqlsdla.md) | Skip | safe |
-| [gary-pixel-diary (garycaogan)](tools/gary-pixel-diary-garycaogan.md) | Skip | unreviewed |
+| [gary-pixel-diary (garycaogan)](tools/gary-pixel-diary-garycaogan.md) | Skip | safe |
 | [genanki / Anki MCP servers](tools/genanki-anki-mcp-servers.md) | Skip | unreviewed |
 | [gflow-cli (ffroliva)](tools/gflow-cli-ffroliva.md) | Skip | unreviewed |
 | [GitHub CLI (gh)](tools/github-cli-gh.md) | Skip | safe |

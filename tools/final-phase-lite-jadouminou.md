@@ -6,23 +6,22 @@
 - **GitHub repo:** https://github.com/Jadouminou/final-phase-lite @ bf3114a (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-18)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-18
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-12
 
 ## Safety reason
 
-Not code-reviewed for safety. README: install is done by asking Claude to "install this for me" (it checks Node 20+, Claude Code or OpenCode and FFmpeg and adds the final-phase-lite skill); removal runs node install.mjs --remove; it reads your Claude Code session to follow it. Tested by the author on a Mac; Windows not stated. Repo, license and latest commit confirmed from github.com metadata, 2026-11-18.
+Claude code read @bf3114a (2026-12-12): local window on 127.0.0.1 only, with host and origin checks (server.mjs:406,433,509). It drives headless claude -p in dontAsk mode with Bash, Write and Edit allowed (lib/agents/claude.mjs:39-46), so Bash runs without prompts; your own deny rules still apply (claude.mjs:37-38). Fix: put deny rules in the video project first. install.mjs writes its skill into your global skills folder (install.mjs:81-83).
 
 ## Safe install
 
-Unreviewed: contain it: clone at the pinned commit bf3114a, read install.mjs yourself before letting Claude run it, run it in a test project inside a devcontainer or sandbox, no API keys (it needs none with your Claude Code plan). Get a review before real use.
+Safe install (fixes applied): Windows, Node 20+, Claude Code: git clone https://github.com/Jadouminou/final-phase-lite, git checkout bf3114a. Before first use, copy the wiki's safe-defaults/claude-settings.json into the video project's .claude\\settings.json so its deny rules bind the headless Bash. Run node install.mjs only if you accept a global skill; otherwise start it with node server.mjs <video folder>. Pin hyperframes in the project's package.json. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the deny rules and pin: clone main and say install this for me.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: open the cloned folder in Claude Code and say "install this for me" (README); needs Node 20+ and FFmpeg.
+Reviewed @bf3114a (Claude, 2026-12-12): use the Safe install. Local preview window for videos Claude edits (HyperFrames): watch, pause, tell Claude what to change.
