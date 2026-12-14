@@ -553,8 +553,8 @@
 | [effectcraft-motion-skills (kasfulk)](tools/effectcraft-motion-skills-kasfulk.md) | Skip | unreviewed |
 | [ElevenLabs Python SDK](tools/elevenlabs-python-sdk.md) | Skip | safe |
 | [explainer-skill (jdrurka)](tools/explainer-skill-jdrurka.md) | Skip | safe |
-| [explainer-video (manoletre)](tools/explainer-video-manoletre.md) | Skip | unreviewed |
-| [explainer-video (SpeedPainter)](tools/explainer-video-speedpainter.md) | Skip | unreviewed |
+| [explainer-video (manoletre)](tools/explainer-video-manoletre.md) | Skip | safe |
+| [explainer-video (SpeedPainter)](tools/explainer-video-speedpainter.md) | Skip | safe |
 | [ffmpeg-mcp (yubraaj11)](tools/ffmpeg-mcp-yubraaj11.md) | Skip | safe |
 | [fframes (dmtrKovalenko)](tools/fframes-dmtrkovalenko.md) | Skip | unreviewed |
 | [Figma MCP server](tools/figma-mcp-server.md) | Skip | safe |

@@ -324,6 +324,8 @@ npm i eva-icons
 - [everything-claude-trading](tools/everything-claude-trading.md): YOLO (your own risk): skips the commit pin and the skills-only copy.
 Install the whole repo at HEAD with the README's claude install-skill or plugin route (not confirmed to work), hooks included. Even here, do not add mcp-configs/mcp-servers.json: the two unregistered npm names are a takeover risk, not a setting.
 - [explainer-skill (jdrurka)](tools/explainer-skill-jdrurka.md): YOLO (your own risk): skips the pins and env-var key: npx skills add jdrurka/explainer-skill -g -a claude-code, key in a .env file.
+- [explainer-video (manoletre)](tools/explainer-video-manoletre.md): YOLO (your own risk): skips the pinned commit and lockfile: clone main into ~/.claude/skills/explainer-video and run every setup script.
+- [explainer-video (SpeedPainter)](tools/explainer-video-speedpainter.md): YOLO (your own risk): skips the pin and project scope: npx --yes github:SpeedPainterOrg/explainer-video.
 - [extract-taste (ibelick/skills)](tools/extract-taste-ibelick-skills.md): YOLO (your own risk): skips the pinned commit and installs all 14 skills: npx skills add ibelick/skills.
 - [F5-TTS (SWivid)](tools/f5-tts-swivid.md): YOLO (your own risk): skips the venv, version pin and the 127.0.0.1 bind.
 pip install f5-tts

@@ -3,27 +3,25 @@
 - **Type:** plugin
 - **Category:** generating videos
 - **Official URL:** https://www.speedpainter.org
-- **GitHub repo:** https://github.com/SpeedPainterOrg/explainer-video @ e89ba7e (no licence file)
+- **GitHub repo:** https://github.com/SpeedPainterOrg/explainer-video @ b227af8 (no licence file; client for the hosted SpeedPainter service)
 - **Price:** unknown (no licence on github.com; SpeedPainter pricing not checked)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-12-09
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-13
 
 ## Safety reason
 
-Not code-reviewed for safety. Codex plugin with no licence on GitHub; a project Tool Scout (Claude, 2026-11-03) rated it for fit only. Repo and homepage confirmed from github.com metadata, 2026-11-03.
+Claude code read @b227af8 (2026-12-13): a client only; videos are made by the closed hosted MCP at api.speedpainter.org with Google sign-in, and extracted text from your files is sent there (README:59-60). The npx installer pulls the latest commit and adds the MCP at user scope plus a global skill (bin/install.mjs:81,118-127). Fixes: add it per project at the pinned commit; send no private documents. No licence file, so do not redistribute.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/SpeedPainterOrg/explainer-video @ e89ba7e); if you try it, install it at that exact commit only in a throwaway Claude Code project in a devcontainer or WSL sandbox (not your main Claude Code config on Windows), no API keys in its env, no network unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code: git clone https://github.com/SpeedPainterOrg/explainer-video, git checkout b227af8, copy plugins\\explainer-video\\skills\\create-explainer-video to one project's .claude\\skills\\, then in that project run claude mcp add --transport http --scope project explainer-video https://api.speedpainter.org/mcp. Use only documents you are fine sending to SpeedPainter. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pin and project scope: npx --yes github:SpeedPainterOrg/explainer-video.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Built for Codex, not Claude Code; no licence, so reuse rights are unclear.
+Reviewed @b227af8 (Claude, 2026-12-13): use the Safe install. Hand-drawn explainer videos from your documents, made on SpeedPainter's hosted service.

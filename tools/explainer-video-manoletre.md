@@ -3,26 +3,25 @@
 - **Type:** skill
 - **Category:** generating videos, voice and audio, education
 - **Official URL:** https://github.com/manoletre/explainer-video
-- **GitHub repo:** https://github.com/manoletre/explainer-video @ 9a5facd (MIT)
+- **GitHub repo:** https://github.com/manoletre/explainer-video @ cea0674 (MIT; HEAD on 2026-12-05)
 - **Price:** Free, MIT (github.com, checked 2026-11-16)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-12-09
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-13
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-16) listed it but did not read or rate it (skipped by description). Repo and commit confirmed from github.com metadata, 2026-11-16.
+Claude code read @cea0674 (2026-12-13): no hooks, keys or network calls in the Python scripts; setup scripts pin their packages (setup_voice.sh:20, setup_manim_ce.sh:11) and download voice models, fonts and Blender from their official hosts. Fix: scripts/remotion.py:84 runs npm install without a lockfile, so commit the package-lock.json from the first render. Setup scripts are bash, so on Windows run them in WSL.
 
 ## Safe install
 
-Unreviewed: contain it: WSL2 Ubuntu only, clone pinned to commit 9a5facd in a separate folder, install uv from your package manager or `pip install uv` instead of curl | sh, no keys needed, network only for model downloads. Get a review before real use.
+Safe install (fixes applied): Claude Code in WSL (Ubuntu): git clone https://github.com/manoletre/explainer-video ~/.claude/skills/explainer-video, git checkout cea0674, then run scripts/setup_voice.sh (and setup_fonts.sh as needed); keep each video's remotion/package-lock.json after the first render so later renders use npm ci. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pinned commit and lockfile: clone main into ~/.claude/skills/explainer-video and run every setup script.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-README:77: macOS or Linux only. README:118: uv via `curl -LsSf https://astral.sh/uv/install.sh | sh`; README:124 git clone into ~/.claude/skills/explainer-video; README:150 `uv tool install manimgx`; README:95: no-GPU Linux renders slowly.
+Reviewed @cea0674 (Claude, 2026-12-13): use the Safe install. Narrated explainer videos (Kokoro voice) with Manim, Motion Canvas, Remotion or Blender scenes.
