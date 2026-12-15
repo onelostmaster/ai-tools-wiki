@@ -305,6 +305,7 @@ pip install e2b
 - [ecommerce-video-skills (iart-ai)](tools/ecommerce-video-skills-iart-ai.md): YOLO (your own risk): skips the pinned commit and package pins: /plugin marketplace add iart-ai/ecommerce-video-skills, then /plugin install ecommerce-video-skills.
 - [EffectCraft](tools/effectcraft.md): YOLO (your own risk): skips copies, backups and manual updates.
 Install from getartcraft.com, open your real files and accept in-app updates.
+- [effectcraft-motion-skills (kasfulk)](tools/effectcraft-motion-skills-kasfulk.md): YOLO (your own risk): skips every fix: run bin/install from main, which links it into all agent skill folders, and install any effectcraft-cli you find.
 - [Element 84 Earth Search (STAC API)](tools/element-84-earth-search-stac-api.md): YOLO (your own risk): skips the venv and the version pin.
 pip install pystac-client
 - [ElevenLabs agent skills](tools/elevenlabs-agent-skills.md): YOLO (your own risk): skips the key and pin, so the skill runs the latest CLI sign-in.

@@ -550,7 +550,7 @@
 | [dramacanvas-ai-filmmaking-mcp (echoD886)](tools/dramacanvas-ai-filmmaking-mcp-echod886.md) | Skip | safe |
 | [dsh-remotion (STARDUSTLC666)](tools/dsh-remotion-stardustlc666.md) | Skip | unreviewed |
 | [ecommerce-video-skills (iart-ai)](tools/ecommerce-video-skills-iart-ai.md) | Skip | safe |
-| [effectcraft-motion-skills (kasfulk)](tools/effectcraft-motion-skills-kasfulk.md) | Skip | unreviewed |
+| [effectcraft-motion-skills (kasfulk)](tools/effectcraft-motion-skills-kasfulk.md) | Skip | caution |
 | [ElevenLabs Python SDK](tools/elevenlabs-python-sdk.md) | Skip | safe |
 | [explainer-skill (jdrurka)](tools/explainer-skill-jdrurka.md) | Skip | safe |
 | [explainer-video (manoletre)](tools/explainer-video-manoletre.md) | Skip | safe |
