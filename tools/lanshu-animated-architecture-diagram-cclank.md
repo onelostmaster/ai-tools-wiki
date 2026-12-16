@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/cclank/lanshu-animated-architecture-diagram @ c17f5b4 (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-12)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-15
 
 ## Safety reason
 
-Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.
+Claude code read @c17f5b4 (2026-12-15): one Python script using Pillow only (scripts/render_animated_diagram.py:9); no network calls, keys or hooks; it writes PNG, GIF and Excalidraw JSON into the --outdir you pass (render_animated_diagram.py:280,659-662,755). Fix: requirements.txt has Pillow>=10.0.0 with no upper bound, so pin it.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/cclank/lanshu-animated-architecture-diagram @ c17f5b4); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code (Windows): git clone https://github.com/cclank/lanshu-animated-architecture-diagram, git checkout c17f5b4, uv venv .venv, uv pip install -p .venv pillow==13.0.0; copy the folder to one project's .claude\\skills\. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pins: clone main and python3 -m pip install -r requirements.txt into your system Python.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @c17f5b4 (Claude, 2026-12-15): use the Safe install. Animated architecture diagrams (GIF, PNG, Excalidraw JSON) from a JSON spec.

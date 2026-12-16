@@ -4,6 +4,8 @@ The tool's own defaults: no fixes, no sandbox, at your own risk. Never offered f
 
 - [/bro skill](tools/bro-skill.md): YOLO (your own risk): skips the manual copy.
 The README curl one-liner or ./install.sh.
+- [100x (100x-engineer-skill)](tools/100x-100x-engineer-skill.md): YOLO (your own risk): skips the checksum and the review.command rule.
+git clone https://github.com/DeadInternetStudios/100x-engineer-skill && ./100x-engineer-skill/scripts/install.sh
 - [2d-character-sketch (yenceesanjeev)](tools/2d-character-sketch-yenceesanjeev.md): YOLO (your own risk): skips the commit pin, the manual Rhubarb checksum and the WSL-only openvoice rule. Copy the skill folder into %USERPROFILE%\.claude\\skills\\ (or ~/.claude/skills), then let Claude run bash scripts/install-rhubarb.sh and bash scripts/install-openvoice.sh when it asks (SKILL.md:35,149).
 - [3D Engineering Video skills (davidalfasunarna)](tools/3d-engineering-video-skills-davidalfasunarna.md): YOLO (your own risk): skips the pinned commit in the skill clone lines and the low credit limit. README: upload the three ZIPs from dist/ in Customize > Skills and connect Higgsfield.
 - [3d-video-studio (codewithsiddique-04)](tools/3d-video-studio-codewithsiddique-04.md): YOLO (your own risk): skips the pinned commit, the pinned pip versions and the sandbox. README.md\:39-43\: git clone into ~/.claude/skills/3d-video-studio and bash setup.sh, or let Claude install and run setup for you.
@@ -67,12 +69,16 @@ pip install angr
 npm install animejs
 - [Anthropic TypeScript SDK](tools/anthropic-typescript-sdk.md): YOLO (your own risk): skips the version pin, telemetry off, debug-log and secret-scrubbing steps and the spend limit.
 Windows: npm install @anthropic-ai/sdk in your project and call the API with your key and default settings.
+- [antialgorithm (creative default-breaker)](tools/antialgorithm-creative-default-breaker.md): YOLO (your own risk): skips the commit pin and the pinned packages.
+claude plugin marketplace add mankidev/antialgorithm && claude plugin install antialgorithm@antialgorithm
 - [Apify (API + MCP)](tools/apify-api-mcp.md): YOLO (your own risk): skips telemetry off, the tool allowlist and price checks.
 npx @apify/actors-mcp-server with defaults.
 - [Apktool](tools/apktool.md): YOLO (your own risk): skips the pinned version.
 Download the newest apktool jar and run java -jar apktool.jar.
 - [app-3d-video-skill (huypham85)](tools/app-3d-video-skill-huypham85.md): YOLO (your own risk): skips the pinned commit (README.md:27-31 clones main and copies both folders into the skills folder). Same platform limit: no Windows or Android install exists.
 - [app-launch-video (renthelautomations)](tools/app-launch-video-renthelautomations.md): YOLO (your own risk): skips the pinned commit, the kept lockfile and the asset checksums. README: git clone https://github.com/renthelautomations/app-launch-video.git ; cp -R app-launch-video/app-launch-video ~/.claude/skills/ , then let Claude run bun install and the fetch scripts.
+- [Archify (diagram and explainer skill)](tools/archify-diagram-and-explainer-skill.md): YOLO (your own risk): skips the commit pin and uses the committed zip.
+Upload archify.zip from the repo root under Customize > Skills.
 - [Aria (Abhinav-murugan1)](tools/aria-abhinav-murugan1.md): YOLO (your own risk): skips the pinned commit and the manual raea install. INSTALL.md:13-16 and 31-34: git clone (main), ./install.ps1 -EngineOnly -Voice (runs irm https://raea.io/install.ps1 | iex, which installs the newest raea and its skills), then /plugin marketplace add Abhinav-murugan1/Aria and /plugin install aria@aria.
 - [Arize Phoenix](tools/arize-phoenix.md): YOLO (your own risk): skips telemetry off and the pin.
 pip install -U arize-phoenix with the pixel on.
@@ -405,6 +411,8 @@ conda install habitat-sim withbullet -c conda-forge -c aihabitat && pip install 
 npx skills add nutlope/hallmark -g --agent claude-code (README; unpinned third-party installer) or /plugin marketplace add nutlope/hallmark then /plugin install hallmark@hallmark, at HEAD, plus node scripts/install-hook.mjs --global.
 - [Handy](tools/handy.md): YOLO (your own risk): skips the v0.9.8 pin and turning update checks off.
 winget install cjpais.Handy (README), which gets the latest release, and let it update itself.
+- [Headroom (context compression proxy)](tools/headroom-context-compression-proxy.md): YOLO (your own risk): skips the beacon, update-check and offline switches and the version pin.
+pip install "headroom-ai[all]" && headroom proxy --port 8787
 - [Helicone](tools/helicone.md): YOLO (your own risk): skips changing the default secrets and the localhost-only ports.
 git clone https://github.com/Helicone/helicone.git; cd docker; cp .env.example .env; ./helicone-compose.sh helicone up
 - [herdr](tools/herdr.md): YOLO (your own risk): skips the SHA-256 check, the ban on piped installers, and turning off background version and manifest checks.
@@ -424,12 +432,14 @@ uvx ida-hcli mcp install
 - [Hindsight (Hermes memory provider)](tools/hindsight-hermes-memory-provider.md): YOLO (your own risk): skips local mode and the template skip, so every retained turn goes to Hindsight Cloud.
 Accept the setup defaults.
 - [HookLab (CoolerGit)](tools/hooklab-coolergit.md): YOLO (your own risk): skips the venv, the 127.0.0.1 edit, session-only token and declining the Apify MCP server. Windows: git clone the repo, pip install -r requirements.txt, setx APIFY_TOKEN "<token>", open Claude Code in the folder and use /hooklab <url> and /hooklab-dashboard (dashboard reachable from any device on your Wi-Fi, which can delete library rows).
+- [html-to-mp4 (Universaljojo)](tools/html-to-mp4-universaljojo.md): YOLO (your own risk): skips the pin and the local-HTML rule: npm install from template/package.json and record any page.
 - [Hugging Face skills (huggingface/skills)](tools/hugging-face-skills-huggingface-skills.md): YOLO (your own risk): skips the pinned pip install, telemetry and update-check opt-outs and the read-only token.
 /plugin marketplace add huggingface/skills; /plugin install hf-cli@huggingface/skills; let it run the curl | bash installer.
 - [HunyuanVideo-Avatar (Tencent)](tools/hunyuanvideo-avatar-tencent.md): YOLO (your own risk): skips CLI-only, torch 2.6 and the Docker trims.
 Run the Gradio demo with its public link and the README's --privileged container.
 - [HyperFrames](tools/hyperframes.md): YOLO (your own risk): skips the env vars and pin.
 Install latest and let the skill post feedback after every render.
+- [hyperframes-video-polish (rocksstarcode)](tools/hyperframes-video-polish-rocksstarcode.md): YOLO (your own risk): skips the pin and telemetry switch: npx skills add rocksstarcode/hyperframes-video-polish.
 - [Hypothesi Tauri MCP (mcp-server-tauri)](tools/hypothesi-tauri-mcp-mcp-server-tauri.md): YOLO (your own risk): skips the version pins, the debug-only guard and the [localhost](http://localhost) bind.
 npx -y @a1st/aix add mcp tauri --command 'npx @hypothesi/tauri-mcp-server' --user, then cargo add tauri-plugin-mcp-bridge and .plugin(tauri_plugin_mcp_bridge::init())
 - [icm-architect (ICM workspace skill)](tools/icm-architect-icm-workspace-skill.md): YOLO (your own risk): skips the commit pin, the viz.py removal and the git-tracked rule.
@@ -475,6 +485,7 @@ uv add langchain
 Windows: docker compose up with the repo defaults; self-host telemetry stays on.
 - [LangGraph](tools/langgraph.md): YOLO (your own risk): skips the version pin (gets 1.2.22 from 2026-11-14, unreviewed), the venv and the CLI analytics opt-out.
 pip install -U langgraph
+- [lanshu-animated-architecture-diagram (cclank)](tools/lanshu-animated-architecture-diagram-cclank.md): YOLO (your own risk): skips the pins: clone main and python3 -m pip install -r requirements.txt into your system Python.
 - [last30days skill](tools/last30days-skill.md): YOLO (your own risk): skips the pin and the cookie switches, so it reads your browser's X cookies.
 Install the latest skill as its README says and run setup with --allow-browser-cookies.
 - [lemo-opuscar](tools/lemo-opuscar.md): YOLO (your own risk): skips the commit pin and skipping setup.sh.
@@ -570,6 +581,8 @@ pip install moviepy
 pip install mujoco (README.md:93)
 - [muse-tan X reader (nyanshiba)](tools/muse-tan-x-reader-nyanshiba.md): YOLO (your own risk): skips the single-file copy, the proxy rule and the no-polling rule.
 Clone the whole repo at HEAD and use every skill, with --direct-network.
+- [n8n Nod (personal agent)](tools/n8n-nod-personal-agent.md): YOLO (your own risk): skips analytics off, the self-hosted pin and the Open at login change.
+Download nod-Setup-x64.exe from https://github.com/n8n-io/nod/releases/latest and run it.
 - [n8n-skills (czlonkowski/n8n-skills)](tools/n8n-skills-czlonkowski-n8n-skills.md): YOLO (your own risk): skips the pin and self-hosting.
 Install from main and use the hosted n8n-mcp.
 - [Neat Icons (SVG library and paid MCP)](tools/neat-icons-svg-library-and-paid-mcp.md): YOLO (your own risk): skips the free-files-only rule and connects the paid hosted MCP.
@@ -707,6 +720,8 @@ Download the latest radare2-<version>-w64.zip (6.2.6 on 2026-11-16) and install 
 Windows: latest clone, setup.cmd, and the optional vault script (runs PowerShell with -ExecutionPolicy Bypass).
 - [REA (Reverse Engineer Anything) MCP + skill](tools/rea-reverse-engineer-anything-mcp-skill.md): YOLO (your own risk): skips the version pin and the per-change config review.
 Claude Code: npx rea-agents setup with the defaults.
+- [rea-video (video breakdown skill)](tools/rea-video-video-breakdown-skill.md): YOLO (your own risk): skips the commit pin and the no-VLM rule.
+git clone https://github.com/JuneYaooo/rea-video && bash rea-video/scripts/install_skill.sh
 - [React Three Fiber (R3F)](tools/react-three-fiber-r3f.md): YOLO (your own risk): skips the exact reviewed pins.
 `npm install three @react-three/fiber`
 - [Real SFX (Clipwing skills/real-sfx)](tools/real-sfx-clipwing-skills-real-sfx.md): YOLO (your own risk): skips the commit pin and the optional-step limits.
@@ -772,6 +787,8 @@ npx shadcn@latest init, and npx shadcn@latest mcp for Claude Code
 - [Sherlock (username OSINT CLI)](tools/sherlock-username-osint-cli.md): YOLO (your own risk): skips the proxy, manifest and consent rules.
 pipx install sherlock-project and look anyone up from your IP.
 - [Shotkit (whystrohm)](tools/shotkit-whystrohm.md): YOLO (your own risk): skips the pinned commit, project scope and pinned validators. In Claude Code: /plugin install shotkit --marketplace whystrohm/shotkit (older: /plugin marketplace add whystrohm/shotkit then /plugin install shotkit@shotkit), or clone and ./install.sh (installs to ~/.claude). Put your FAL_KEY in .env and generate with --yes.
+- [skill-distill (teach cheaper models a skill)](tools/skill-distill-teach-cheaper-models-a-skill.md): YOLO (your own risk): skips the commit pin and the throwaway VM.
+git clone https://github.com/sybil-solutions/skill-distill && ln -s "$PWD/skill-distill/skills/skill-distill" ~/.claude/skills/skill-distill
 - [SkillEvaluator (NVIDIA)](tools/skillevaluator-nvidia.md): YOLO (your own risk): skips the version pin, --no-llm and the key unsetting.
 `uv tool install skillevaluator` then `skillevaluator tier1 ./skill` (sends skill text to whichever model key is set).
 - [Social Media Skills (charlie947)](tools/social-media-skills-charlie947.md): YOLO (your own risk): skips the commit pin and the folder copy.
@@ -785,6 +802,8 @@ pip install "stable-audio-tools[train]" (README.md:37)
 Windows: clone, install and load any checkpoint or config you find; a malicious one runs code on your PC.
 - [Stageshow skill (benjitaylor/skills)](tools/stageshow-skill-benjitaylor-skills.md): YOLO (your own risk): skips the commit pin and the per-command approval.
 npx skills add benjitaylor/skills --skill stageshow (README; unpinned third-party installer), at HEAD, with commands auto-approved.
+- [STE80 Humanizer (Dodaios)](tools/ste80-humanizer-dodaios.md): YOLO (your own risk): skips the commit pin.
+claude plugin marketplace add Dodaios/ste80-humanizer && claude plugin install ste80-humanizer@ste80-humanizer
 - [stickman-video-director (kaomei)](tools/stickman-video-director-kaomei.md): YOLO (your own risk): skips the commit pin, the hand copy and the credit cap. npx skills add kaomei/stickman-video-director --skill directing-stickman-videos (installation-troubleshooting.md:10; third-party installer, moving main branch, asks which agent and scope), or paste the README's "Help me install this skill" prompt and let the agent set up what is missing.
 - [Stitch skills](tools/stitch-skills.md): YOLO (your own risk): skips copying single folders, the SKILL.md key edit and the own-site rule.
 Claude Code (Windows): run the README's npx plugins add command and let upload-to-stitch pull the key from ~/.claude.json.
@@ -871,6 +890,8 @@ The README route npx skills add (CLAUDE.md line 15; third-party installer, not r
 - [underthesea](tools/underthesea.md): YOLO (your own risk): skips the hash check, version pins and function limits: pip install underthesea (latest, any extras), and use download-model, deep models and the agent as documented.
 - [Unslop (UI design skill)](tools/unslop-ui-design-skill.md): YOLO (your own risk): skips the commit pin, project-only scope and audit-first step.
 git clone https://github.com/heydamir/unslop && mkdir -p ~/.claude/skills && cp -r unslop/skills/unslop ~/.claude/skills/
+- [unslop-anything (AI-looking UI fixer)](tools/unslop-anything-ai-looking-ui-fixer.md): YOLO (your own risk): skips the commit pin and adds the edit hook.
+npx unslop-anything && npx unslop-anything hook
 - [Unsloth](tools/unsloth.md): YOLO (your own risk): skips the version pin, the script-installer ban and UNSLOTH_DISABLE_STATISTICS.
 Windows: irm | iex installer from the README; the load-time stats download stays on.
 - [Upload-Post MCP](tools/upload-post-mcp.md): YOLO (your own risk): skips the hosted-only rule (local npx mode can upload any absolute local file path, src/tools/upload.ts:625).
@@ -928,6 +949,10 @@ Clone at HEAD as in the README.
 pip install -U openai-whisper (PyPI) into your main Python, plus ffmpeg.
 - [WhisperX](tools/whisperx.md): YOLO (your own risk): skips the version pin and PYANNOTE_METRICS_ENABLED=0.
 Windows: pip install whisperx; diarization runs send usage events to otel.pyannote.ai.
+- [wigolo (local web search MCP)](tools/wigolo-local-web-search-mcp.md): YOLO (your own risk): skips the empty key vars and the version pin.
+npx wigolo init --agents=claude-code
+- [Windows-MCP (CursorTouch)](tools/windows-mcp-cursortouch.md): YOLO (your own risk): skips telemetry off, the PowerShell and Registry exclusion and the version pin.
+claude mcp add --transport stdio windows-mcp -- uvx windows-mcp serve
 - [wllama](tools/wllama.md): YOLO (your own risk): skips the source build at the reviewed commit c10c211.
 `npm install @wllama/wllama` (official npm package, latest 3.13.0 on 2026-11-14).
 - [WordCraft](tools/wordcraft.md): YOLO (your own risk): skips working on copies and backups and the update containment.

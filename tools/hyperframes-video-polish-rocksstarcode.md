@@ -6,23 +6,22 @@
 - **GitHub repo:** https://github.com/rocksstarcode/hyperframes-video-polish @ 6a17e1a (MIT)
 - **Price:** Free, MIT (github.com, checked 2026-11-16)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-16
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-15
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-16) listed it but did not read or rate it (skipped by description). Repo and commit confirmed from github.com metadata, 2026-11-16.
+Claude code read @6a17e1a (2026-12-15): SKILL.md plus a verify script that only runs ffmpeg and ffprobe on local files (scripts/verify-video.mjs:124-131); no hooks, keys or network calls. Fixes: SKILL.md:40-44 calls npx hyperframes without a version, so keep HyperFrames pinned in the project and use the --no-install form (SKILL.md:83); HyperFrames telemetry goes off with HYPERFRAMES_NO_TELEMETRY=1 (HyperFrames telemetry/policy.ts:6-32).
 
 ## Safe install
 
-Unreviewed: contain it: git clone into %USERPROFILE%\.claude\\skills\\video-polish-qa pinned to commit 6a17e1a (README:66) instead of npx skills add, run it only on test renders, no keys needed. Get a review before real use.
+Safe install (fixes applied): Claude Code (Windows): git clone https://github.com/rocksstarcode/hyperframes-video-polish, git checkout 6a17e1a, copy it to one project's .claude\\skills\\video-polish-qa\. In that project pin hyperframes in package.json and set HYPERFRAMES_NO_TELEMETRY=1 and DO_NOT_TRACK=1 in your user environment; ffmpeg via winget install ffmpeg. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pin and telemetry switch: npx skills add rocksstarcode/hyperframes-video-polish.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-README:58: `npx skills add rocksstarcode/hyperframes-video-polish`; README:66: or git clone into your skills folder as video-polish-qa. README:51: PowerShell 5.1+ for the bundled .ps1 verifier on Windows.
+Reviewed @6a17e1a (Claude, 2026-12-15): use the Safe install. QA pass that turns a rough HyperFrames render into a polished product film, with frame checks.

@@ -1,5 +1,5 @@
 {
- "count": 745,
+ "count": 776,
  "tools": [
   {
    "Name": "/bro skill",
@@ -16,6 +16,22 @@
    "YOLO install": "YOLO (your own risk): skips the manual copy.\nThe README curl one-liner or ./install.sh.",
    "Install notes": "Claude Code: `git clone https://github.com/luchasarie/bro-skill.git && cd bro-skill && ./install.sh` (only copies `SKILL.md`), then restart the session\nHermes: unconfirmed: the same `install.sh` if it detects Hermes, or copy `SKILL.md` to `~/.hermes/skills/<category>/bro/` (`<category>` is any Hermes skill category folder)",
    "Last checked": "2026-11-17"
+  },
+  {
+   "Name": "100x (100x-engineer-skill)",
+   "Type": "skill",
+   "Category": "coding, developer tools",
+   "Official URL": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "GitHub repo": "https://github.com/DeadInternetStudios/100x-engineer-skill @ 4cb0858 (main, 2026-12-16; MIT; release v0.1.8)",
+   "Price": "Free (MIT, LICENSE in the repo, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @4cb0858 (package.json, lib/, plugin, install docs): safe with fixes. No runtime dependencies and no telemetry; local servers bind 127.0.0.1 (lib/morning-server.mjs:58,268). The optional review.command judge runs the project's npm test, build and lint with your permissions (plugins/100x/README.md:66); fix: set it only on projects you wrote. Release tarball has a published SHA-256 (docs/install.md:31-39).",
+   "Safe install": "Safe install (fixes applied):\nNeeds Node 22+. macOS/Linux: curl -fsSLO https://github.com/DeadInternetStudios/100x-engineer-skill/releases/download/v0.1.8/100x-engineer-skill-0.1.8.tgz && echo \"de36d8e807046b9cfa96eeb0780e8398fbc2b232a0294284952c487565afa588 100x-engineer-skill-0.1.8.tgz\" | shasum -a 256 -c - && npm install -g ./100x-engineer-skill-0.1.8.tgz && 100x install\nWindows PowerShell: download the same file, check it with Get-FileHash 100x-engineer-skill-0.1.8.tgz -Algorithm SHA256 against the hash above, then npm install -g .\\\\100x-engineer-skill-0.1.8.tgz and 100x install.\nSet review.command only on projects you wrote.",
+   "YOLO install": "YOLO (your own risk): skips the checksum and the review.command rule.\ngit clone https://github.com/DeadInternetStudios/100x-engineer-skill && ./100x-engineer-skill/scripts/install.sh",
+   "Install notes": "Ask the user before installing. Not test-run. `100x install` links skills into ~/.agents/skills, which 23 apps read (README). Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "2d-character-sketch (yenceesanjeev)",
@@ -176,6 +192,22 @@
    "YOLO install": "Not offered",
    "Install notes": "Caution: read the Safety reason and ask the user before installing.\nSkip the plugin. Read single skill texts as reference only.",
    "Last checked": "2026-12-09"
+  },
+  {
+   "Name": "Addy Osmani agent-skills",
+   "Type": "skill",
+   "Category": "coding",
+   "Official URL": "https://github.com/addyosmani/agent-skills",
+   "GitHub repo": "https://github.com/addyosmani/agent-skills (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (selan.ai top Claude Code skills). GitHub shows 125k stars, licence MIT, last push 2026-12-03. No code read yet.",
+   "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "Advanced Delegation plugin (official Hermes)",
@@ -448,6 +480,22 @@
    "YOLO install": "YOLO (your own risk): skips the pinned commit, the dry run and the permission-prompt and key rules. README: npx agents-video-editing-skills --agent claude --rules",
    "Install notes": "Safe with fixes: install from a clone at commit 981466b with python scripts/install.py (not npx, which takes the newest release); dry-run first, because it replaces same-named skill folders; --rules edits CLAUDE.md, so leave it out if unwanted; approve the packages skills ask to install one by one. No keys needed except optional ElevenLabs TTS. Fits the faceless video channel: FFmpeg, Remotion, captions, voiceover and vertical Shorts playbooks.",
    "Last checked": "2026-12-09"
+  },
+  {
+   "Name": "Agnes Harness (AgnesAI)",
+   "Type": "app",
+   "Category": "agents",
+   "Official URL": "https://github.com/AgnesAI-Labs/agnes-harness",
+   "GitHub repo": "https://github.com/AgnesAI-Labs/agnes-harness (not pinned: not reviewed)",
+   "Price": "Free (Apache-2.0 per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-14). GitHub shows 4.6k stars, licence Apache-2.0, last push 2026-12-16. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "Agno",
@@ -818,6 +866,22 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "antialgorithm (creative default-breaker)",
+   "Type": "skill",
+   "Category": "creative tools, design, writing",
+   "Official URL": "https://github.com/mankidev/antialgorithm",
+   "GitHub repo": "https://github.com/mankidev/antialgorithm @ 8e00a8e (main, 2026-12-13; MIT; v1.1.0 in plugin.json)",
+   "Price": "Free (MIT, LICENSE in the repo, checked 2026-12-15)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @8e00a8e: safe with fixes. Markdown plus 5 local Python scripts; no network; subprocess only for rsvg-convert and fc-list (scripts/check.py:57,380). seed.py keeps a seed history in ~/.local/state (scripts/history.py:12); fix: --no-log, or ANTIALGORITHM_HISTORY set to a path you choose. numpy and Pillow are unpinned (scripts/pyproject.toml); fix: pin both.",
+   "Safe install": "Safe install (fixes applied):\ngit clone https://github.com/mankidev/antialgorithm && git -C antialgorithm checkout 8e00a8ef02820454e02553e4af3f2ab597122455, then remove antialgorithm/.git and antialgorithm/docs.\nScripts need: pip install numpy==2.5.5 pillow==13.0.0 (latest on PyPI 2026-12-15).\nClaude Code: move the folder to ~/.claude/skills/antialgorithm. claude.ai: zip the folder (folder as zip root) and upload it under Customize > Skills. Hermes: move it to ~/.hermes/skills/.\nRoll seeds with --no-log when you want no history file.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin and the pinned packages.\nclaude plugin marketplace add mankidev/antialgorithm && claude plugin install antialgorithm@antialgorithm",
+   "Install notes": "Ask the user before installing. Not test-run. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "Apify (API + MCP)",
    "Type": "MCP",
    "Category": "research, scraping",
@@ -898,6 +962,22 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "Archify (diagram and explainer skill)",
+   "Type": "skill",
+   "Category": "documentation, design",
+   "Official URL": "https://github.com/tt-a1i/archify",
+   "GitHub repo": "https://github.com/tt-a1i/archify @ 694919b (main, 2026-12-16; Apache-2.0; v3.3.4)",
+   "Price": "Free (Apache-2.0, LICENSE in the repo, checked 2026-12-15)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @694919b (archify/ folder): safe with fixes. No CDN, analytics or beacon in archify/; the code-analysis server posts only to its own local routes with a token (modules/code-analysis/bin/serve.mjs:431-465); PR analysis calls api.github.com (lib/pull-request.mjs:36). A prebuilt archify.zip sits at the repo root; fix: zip archify/ yourself at the pinned commit.",
+   "Safe install": "Safe install (fixes applied):\ngit clone --depth 1 https://github.com/tt-a1i/archify && git -C archify fetch --depth 1 origin 694919b8b402137380e97b4f65f0f9ae244cf622 && git -C archify checkout 694919b8b402137380e97b4f65f0f9ae244cf622\nClaude Code: copy archify/archify to ~/.claude/skills/archify (needs Node).\nclaude.ai: zip the archify/archify folder yourself (folder as zip root) and upload it under Customize > Skills; skip the committed archify.zip.\nTo stop page offers, add [archify explainer: on-demand] to CLAUDE.md (SKILL.md description).",
+   "YOLO install": "YOLO (your own risk): skips the commit pin and uses the committed zip.\nUpload archify.zip from the repo root under Customize > Skills.",
+   "Install notes": "Ask the user before installing. Not test-run. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "Aria (Abhinav-murugan1)",
    "Type": "skill",
    "Category": "generating videos, voice and audio",
@@ -928,6 +1008,22 @@
    "YOLO install": "YOLO (your own risk): skips telemetry off and the pin.\npip install -U arize-phoenix with the pixel on.",
    "Install notes": "Ask the user before installing.\nWindows: pip or Docker (not tested). Android: dashboard in a phone browser once hosted.",
    "Last checked": "2026-12-09"
+  },
+  {
+   "Name": "arjun988 blender-skills (94 Blender skills)",
+   "Type": "skill",
+   "Category": "3D and games",
+   "Official URL": "https://github.com/arjun988/blender-skills",
+   "GitHub repo": "https://github.com/arjun988/blender-skills (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-15). GitHub shows 8.2k stars, licence MIT, last push 2026-12-10. No code read yet.",
+   "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "ASCII art skill",
@@ -1266,6 +1362,22 @@
    "Last checked": "2026-11-15"
   },
   {
+   "Name": "Bifrost AI gateway (Maxim)",
+   "Type": "app",
+   "Category": "developer tools",
+   "Official URL": "https://github.com/maximhq/bifrost",
+   "GitHub repo": "https://github.com/maximhq/bifrost (not pinned: not reviewed)",
+   "Price": "Free (Apache-2.0 per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-10). GitHub shows 10.5k stars, licence Apache-2.0, last push 2026-12-15. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "Blast Radius (Anthropic example mod)",
    "Type": "plugin",
    "Category": "developer tools, security",
@@ -1344,6 +1456,22 @@
    "YOLO install": "",
    "Install notes": "claude.ai: already connected on the Claude account; elsewhere open the connectors directory at `claude.com/connectors`, find Booking.com and select Connect; no sign-in needed to search (official Booking.com developer docs).\nAndroid: the Claude app uses the same connector once it is added (Booking.com docs list Claude Mobile).\nClaude Code: not supported (Booking.com docs).",
    "Last checked": "2026-11-18"
+  },
+  {
+   "Name": "boring-marketing-skills",
+   "Type": "skill",
+   "Category": "social posting, research",
+   "Official URL": "https://github.com/boringmarketer/boring-marketing-skills",
+   "GitHub repo": "https://github.com/boringmarketer/boring-marketing-skills (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StackPicks best new skills 2026-12-08). GitHub shows 1.1k stars, licence MIT, last push 2026-11-17. No code read yet.",
+   "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "brand-guidelines (Anthropic)",
@@ -2754,6 +2882,22 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "Codewhale (Rust coding agent)",
+   "Type": "CLI",
+   "Category": "coding",
+   "Official URL": "https://github.com/codewhale-hq/Codewhale",
+   "GitHub repo": "https://github.com/codewhale-hq/Codewhale (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 41.3k stars, licence MIT, last push 2026-12-16. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "Codex CLI (OpenAI)",
    "Type": "CLI",
    "Category": "developer tools",
@@ -2784,6 +2928,22 @@
    "YOLO install": "",
    "Install notes": "Claude Code: `npm install -g @openai/codex` first, then `/plugin marketplace add openai/codex-plugin-cc`, `/plugin install codex@openai-codex` and `/codex:setup`. Needs your paid OpenAI/ChatGPT login; never paste keys into chat.",
    "Last checked": "2026-11-17"
+  },
+  {
+   "Name": "codex-host (multi-agent coding GUI)",
+   "Type": "app",
+   "Category": "coding, agents",
+   "Official URL": "https://github.com/BytePioneer-AI/codex-host",
+   "GitHub repo": "https://github.com/BytePioneer-AI/codex-host (not pinned: not reviewed)",
+   "Price": "Free (LGPL-3.0 per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-10). GitHub shows 4.2k stars, licence LGPL-3.0, last push 2026-12-15. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "Cognee (topoteretes)",
@@ -2978,6 +3138,22 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "CowAgent (zhayujie)",
+   "Type": "app",
+   "Category": "agents, messaging",
+   "Official URL": "https://github.com/zhayujie/CowAgent",
+   "GitHub repo": "https://github.com/zhayujie/CowAgent (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 48.3k stars, licence MIT, last push 2026-12-16. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "Craft Anything (ArtCraft workbench)",
    "Type": "app",
    "Category": "developer tools, automation",
@@ -3120,6 +3296,22 @@
    "YOLO install": "Not offered.",
    "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nFollow the repo README; review first.",
    "Last checked": "2026-12-09"
+  },
+  {
+   "Name": "Decepticon (red-team agent)",
+   "Type": "app",
+   "Category": "security",
+   "Official URL": "https://github.com/BitterSecurity/Decepticon",
+   "GitHub repo": "https://github.com/BitterSecurity/Decepticon (not pinned: not reviewed)",
+   "Price": "Free (Apache-2.0 per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 16.2k stars, licence Apache-2.0, last push 2026-12-16. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it only in an isolated lab network against targets you own or have written permission to test, with no personal accounts or keys on that machine. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "DeckCraft",
@@ -3360,6 +3552,22 @@
    "YOLO install": "",
    "Install notes": "Safe, but ask the user before installing.\nclaude.ai: already available on paid plans (anthropics/skills `README.md:55`).\nClaude Code: `/plugin marketplace add anthropics/skills` then `/plugin install document-skills@anthropic-agent-skills` (`.claude-plugin/marketplace.json`).",
    "Last checked": "2026-12-09"
+  },
+  {
+   "Name": "dontbemichael (multi-agent office)",
+   "Type": "app",
+   "Category": "agents, coding",
+   "Official URL": "https://github.com/agentvivekkumar/dontbemichael",
+   "GitHub repo": "https://github.com/agentvivekkumar/dontbemichael (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-10). GitHub shows 1.5k stars, licence MIT, last push 2026-12-15. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use. unverified: whether driving a Claude subscription from this harness fits Anthropic's terms; check before use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "dramacanvas-ai-filmmaking-mcp (echoD886)",
@@ -4338,6 +4546,22 @@
    "Last checked": "2026-11-16"
   },
   {
+   "Name": "GitDiagram",
+   "Type": "app",
+   "Category": "documentation",
+   "Official URL": "https://github.com/ahmedkhaleel2004/gitdiagram",
+   "GitHub repo": "https://github.com/ahmedkhaleel2004/gitdiagram (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-10). GitHub shows 20.1k stars, licence MIT, last push 2026-12-15. No code read yet.",
+   "Safe install": "Unreviewed: contain it: use the hosted site only on public repos and never give it a GitHub token; self-host only in a throwaway container. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "GitHub Actions (official actions/*)",
    "Type": "library",
    "Category": "automation, developer tools",
@@ -4738,6 +4962,22 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "Headroom (context compression proxy)",
+   "Type": "library",
+   "Category": "developer tools, Hermes add-ons",
+   "Official URL": "https://docs.headroomlabs.ai",
+   "GitHub repo": "https://github.com/headroomlabs-ai/headroom @ 7969f3b (main, 2026-12-15; Apache-2.0; PyPI headroom-ai 0.46.0)",
+   "Price": "Free (Apache-2.0, LICENSE in the repo, checked 2026-12-15)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @7969f3b: safe with fixes. A session beacon to Headroom Labs is on by default (headroom/telemetry/beacon.py:9-11); fix: HEADROOM_BEACON=off, DO_NOT_TRACK=1. Update check calls PyPI (update_check.py:15,37); fix: HEADROOM_UPDATE_CHECK=off. First run downloads models (offline.py:12); fix: HEADROOM_OFFLINE=1 once cached. Proxy binds 127.0.0.1 (cli/proxy.py:355).",
+   "Safe install": "Safe install (fixes applied):\nSet first (Windows PowerShell: setx NAME VALUE; Linux/macOS: export NAME=VALUE): HEADROOM_BEACON=off, DO_NOT_TRACK=1, HEADROOM_UPDATE_CHECK=off.\nInstall pinned in its own venv: python -m venv headroom-venv, then headroom-venv/bin/pip install \"headroom-ai[proxy]==0.46.0\" (Windows: headroom-venv\\\\Scripts\\\\pip install \"headroom-ai[proxy]==0.46.0\").\nRun: headroom proxy --port 8787 (binds 127.0.0.1 by default) and point the client's base URL at http://127.0.0.1:8787.\nHermes: copy plugins/hermes/headroom_retrieve from the repo at commit 7969f3b16b657f5a7538a089eeca218f8643fc9e to ~/.hermes/plugins/ and list it under plugins.enabled in ~/.hermes/config.yaml (that key is an allowlist: list the plugins you already use too).\nOnce models are cached, add HEADROOM_OFFLINE=1.",
+   "YOLO install": "YOLO (your own risk): skips the beacon, update-check and offline switches and the version pin.\npip install \"headroom-ai[all]\" && headroom proxy --port 8787",
+   "Install notes": "Ask the user before installing. Not test-run. README also offers `headroom wrap hermes`; we did not read wrap.py (4,600+ lines), so use the manual base-URL setup above. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "Helicone",
    "Type": "app",
    "Category": "developer tools",
@@ -5065,13 +5305,13 @@
    "GitHub repo": "https://github.com/Universaljojo/html-to-mp4 @ ce5aea0 (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-25)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. README: needs Node 18+, ffmpeg, Python 3 only for overlay_slogan.py; npm install then npx playwright install chromium downloads Chromium; run node record.mjs. Install steps in the README are macOS/Linux (brew/apt); Windows ffmpeg comes from winget. Repo, license and latest commit confirmed from github.com metadata, 2026-11-25.",
-   "Safe install": "Unreviewed: contain it: clone at the pinned commit ce5aea0 inside a devcontainer or sandbox, npm ci there, no API keys (it needs none), network on only for npm and the Chromium download. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nWindows: winget install ffmpeg; in an example folder: npm install, npx playwright install chromium, node record.mjs (README).",
-   "Last checked": "2026-11-26"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @ce5aea0 (2026-12-15): records a local HTML page with Playwright, then ffmpeg (template/record.mjs:33-42,68-71); no hooks, keys or network calls of its own. Fixes: Chromium starts with --disable-web-security (record.mjs:33), so record only HTML you wrote, with no remote scripts; package.json takes playwright ^1.59.0, so pin 1.66.0.",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows, Node 20+, ffmpeg): git clone https://github.com/Universaljojo/html-to-mp4, git checkout ce5aea0, copy it to one project's .claude\\\\skills\\\\html-to-mp4\\. In each video folder: npm install --save-exact playwright@1.66.0, then npx playwright install chromium. Record only your own local HTML (no remote script tags). Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pin and the local-HTML rule: npm install from template/package.json and record any page.",
+   "Install notes": "Reviewed @ce5aea0 (Claude, 2026-12-15): use the Safe install. Records an HTML animation to a 9:16 MP4 with Playwright and ffmpeg.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "Hugging Face skills (huggingface/skills)",
@@ -5145,13 +5385,13 @@
    "GitHub repo": "https://github.com/rocksstarcode/hyperframes-video-polish @ 6a17e1a (MIT)",
    "Price": "Free, MIT (github.com, checked 2026-11-16)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-16) listed it but did not read or rate it (skipped by description). Repo and commit confirmed from github.com metadata, 2026-11-16.",
-   "Safe install": "Unreviewed: contain it: git clone into %USERPROFILE%\\.claude\\\\skills\\\\video-polish-qa pinned to commit 6a17e1a (README:66) instead of npx skills add, run it only on test renders, no keys needed. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nREADME:58: `npx skills add rocksstarcode/hyperframes-video-polish`; README:66: or git clone into your skills folder as video-polish-qa. README:51: PowerShell 5.1+ for the bundled .ps1 verifier on Windows.",
-   "Last checked": "2026-11-16"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @6a17e1a (2026-12-15): SKILL.md plus a verify script that only runs ffmpeg and ffprobe on local files (scripts/verify-video.mjs:124-131); no hooks, keys or network calls. Fixes: SKILL.md:40-44 calls npx hyperframes without a version, so keep HyperFrames pinned in the project and use the --no-install form (SKILL.md:83); HyperFrames telemetry goes off with HYPERFRAMES_NO_TELEMETRY=1 (HyperFrames telemetry/policy.ts:6-32).",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows): git clone https://github.com/rocksstarcode/hyperframes-video-polish, git checkout 6a17e1a, copy it to one project's .claude\\\\skills\\\\video-polish-qa\\. In that project pin hyperframes in package.json and set HYPERFRAMES_NO_TELEMETRY=1 and DO_NOT_TRACK=1 in your user environment; ffmpeg via winget install ffmpeg. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pin and telemetry switch: npx skills add rocksstarcode/hyperframes-video-polish.",
+   "Install notes": "Reviewed @6a17e1a (Claude, 2026-12-15): use the Safe install. QA pass that turns a rough HyperFrames render into a polished product film, with frame checks.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "Hypothesi Tauri MCP (mcp-server-tauri)",
@@ -5881,13 +6121,13 @@
    "GitHub repo": "https://github.com/cclank/lanshu-animated-architecture-diagram @ c17f5b4 (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-12)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.",
-   "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: read it on GitHub first (https://github.com/cclank/lanshu-animated-architecture-diagram @ c17f5b4); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\\.claude\\\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
-   "Last checked": "2026-11-17"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @c17f5b4 (2026-12-15): one Python script using Pillow only (scripts/render_animated_diagram.py:9); no network calls, keys or hooks; it writes PNG, GIF and Excalidraw JSON into the --outdir you pass (render_animated_diagram.py:280,659-662,755). Fix: requirements.txt has Pillow>=10.0.0 with no upper bound, so pin it.",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows): git clone https://github.com/cclank/lanshu-animated-architecture-diagram, git checkout c17f5b4, uv venv .venv, uv pip install -p .venv pillow==13.0.0; copy the folder to one project's .claude\\\\skills\\. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pins: clone main and python3 -m pip install -r requirements.txt into your system Python.",
+   "Install notes": "Reviewed @c17f5b4 (Claude, 2026-12-15): use the Safe install. Animated architecture diagrams (GIF, PNG, Excalidraw JSON) from a JSON spec.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "last30days skill",
@@ -7138,6 +7378,22 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "n8n Nod (personal agent)",
+   "Type": "app",
+   "Category": "automation, agents",
+   "Official URL": "https://nod.n8n.io",
+   "GitHub repo": "https://github.com/n8n-io/nod @ 52b75f3 (main, 2026-12-15; Apache-2.0; desktop 0.10.17; research preview)",
+   "Price": "Free (Apache-2.0); needs a ChatGPT plan, an AI key or a local model (README, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @52b75f3: safe with fixes. Usage analytics go to n8n's PostHog by default in packaged apps (src/server/analytics.ts:47-50); fix: Settings > Privacy & data > Share usage data off, NOD_ANALYTICS_ENABLED=false, NOD_FEEDBACK_ENABLED=false. The desktop app auto-updates with no off switch (docs install-desktop.mdx:193; desktop/main/main.mjs:2543); fix: self-host the server from a pinned commit.",
+   "Safe install": "Safe install (fixes applied):\nPreferred, no auto-update: self-host from source at commit 52b75f39a5c4e587be9435bb4a04f15d9cd0ca21 per docs/src/content/docs/deploy (compose.yaml in the repo), with NOD_ANALYTICS_ENABLED=false and NOD_FEEDBACK_ENABLED=false in its environment.\nDesktop app (auto-updates every 6 h): in setup leave the email box empty, then Settings > Privacy & data > Share usage data off, and turn Open at login off.\nConnect only the accounts a task needs; keep the approval threshold at $5 or lower.",
+   "YOLO install": "YOLO (your own risk): skips analytics off, the self-hosted pin and the Open at login change.\nDownload nod-Setup-x64.exe from https://github.com/n8n-io/nod/releases/latest and run it.",
+   "Install notes": "Ask the user before installing. Not test-run; the self-hosted route was read in docs, not tried. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "n8n-skills (czlonkowski/n8n-skills)",
    "Type": "skill",
    "Category": "automation",
@@ -7618,6 +7874,38 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "OpenAI plugins repo",
+   "Type": "plugin",
+   "Category": "developer tools",
+   "Official URL": "https://github.com/openai/plugins",
+   "GitHub repo": "https://github.com/openai/plugins (not pinned: not reviewed)",
+   "Price": "unknown (GitHub shows no licence, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 9.3k stars, licence none shown, last push 2026-12-14. No code read yet.",
+   "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
+   "Name": "OpenAI skills catalog (Codex)",
+   "Type": "skill",
+   "Category": "developer tools",
+   "Official URL": "https://github.com/openai/skills",
+   "GitHub repo": "https://github.com/openai/skills (not pinned: not reviewed)",
+   "Price": "unknown (GitHub shows no licence, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-14). GitHub shows 30.3k stars, licence none shown, last push 2026-10-28. No code read yet.",
+   "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "opencode",
    "Type": "CLI",
    "Category": "developer tools",
@@ -7680,6 +7968,22 @@
    "YOLO install": "YOLO (your own risk): skips the VM or rootless engine and telemetry off, so the supervisor controls your host Docker.\nFollow the README on your main machine.",
    "Install notes": "Ask the user before installing.\nClaude Code: no install steps given (the source withholds them until the tool is rated safe); it runs as a self-hosted Docker app on the Claude Agent SDK, see the official repo https://github.com/CopilotKit/OpenDuet.",
    "Last checked": "2026-11-16"
+  },
+  {
+   "Name": "OpenGame (nexu-io game agent)",
+   "Type": "app",
+   "Category": "3D and games",
+   "Official URL": "https://github.com/nexu-io/opengame",
+   "GitHub repo": "https://github.com/nexu-io/opengame @ 08f79b1 (main, 2026-12-15; Apache-2.0)",
+   "Price": "Free (Apache-2.0); hosted OpenDesign Cloud priced on its site (not checked)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: 22,684 files at @08f79b1. Seen in a quick grep: a PostHog tracking module (tracking/, tracking/posthog-geoip.hog) with no off switch found, install.sh downloads a package with curl (install.sh:28), README sends users to the hosted OpenDesign Cloud. unverified: what tracking sends and how to turn it off.",
+   "Safe install": "Unreviewed: contain it: run it only in a throwaway VM with no personal accounts and only a capped test API key, watch its network, and skip OpenDesign Cloud. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "OpenIDEA (l0ng-ai)",
@@ -8000,6 +8304,22 @@
    "YOLO install": "YOLO (your own risk): skips the commit pin.\nclaude mcp add --transport http --scope user oxylabs-web-api https://mcp.oxylabs.io/web-api-mcp --header \"Authorization: Bearer $\\{OXYLABS_WEB_API_KEY\\}\"",
    "Install notes": "Safe, but ask the user before installing.\nClaude Code: add as an MCP server with your own Oxylabs key (never on shared pages).\nWindows: Python/uv (not tested). Android: no.",
    "Last checked": "2026-12-09"
+  },
+  {
+   "Name": "PageIndex (VectifyAI)",
+   "Type": "library",
+   "Category": "research",
+   "Official URL": "https://github.com/VectifyAI/PageIndex",
+   "GitHub repo": "https://github.com/VectifyAI/PageIndex (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-14). GitHub shows 41.3k stars, licence MIT, last push 2026-12-15. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "Pake",
@@ -8690,6 +9010,22 @@
    "Last checked": "2026-12-06"
   },
   {
+   "Name": "QwenPaw (agentscope-ai)",
+   "Type": "app",
+   "Category": "agents, messaging",
+   "Official URL": "https://github.com/agentscope-ai/QwenPaw",
+   "GitHub repo": "https://github.com/agentscope-ai/QwenPaw (not pinned: not reviewed)",
+   "Price": "Free (Apache-2.0 per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 38.4k stars, licence Apache-2.0, last push 2026-12-16. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "r2ai",
    "Type": "plugin",
    "Category": "security, developer tools",
@@ -8786,6 +9122,22 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "rea-video (video breakdown skill)",
+   "Type": "skill",
+   "Category": "video analysis, generating videos",
+   "Official URL": "https://github.com/JuneYaooo/rea-video",
+   "GitHub repo": "https://github.com/JuneYaooo/rea-video @ c0270c4 (main, 2026-12-15; Apache-2.0; pyproject 0.1.0)",
+   "Price": "Free (Apache-2.0, LICENSE in the repo, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @c0270c4: safe with fixes. With --vlm or prefs vlm=on it uploads clips to Gemini with GEMINI_API_KEY or GOOGLE_API_KEY (rea_video/cli.py:96; gemini.py:30); fix: run with --no-vlm, keep those keys out of its shell. Separator models download on first run with a SHA-256 check (effects.py:11,29). REA_VLM_VIDEO_READER=agy drives Google's agy CLI on your sign-in (agy.py:1-9); fix: leave it unset.",
+   "Safe install": "Safe install (fixes applied):\nNeeds ffmpeg and Python 3.10 to 3.14. git clone https://github.com/JuneYaooo/rea-video && git -C rea-video checkout c0270c4ab1601bf00659d55d184e5086bb0fe62f\nRead scripts/install_skill.sh, then run bash rea-video/scripts/install_skill.sh (Windows: Git Bash); it makes a venv, installs the CLI and links the skill.\nRun every breakdown with --no-vlm and keep prefs vlm off; keep GEMINI_API_KEY, GOOGLE_API_KEY and REA_VLM_* out of that shell; leave REA_VLM_VIDEO_READER unset. Without a VLM the agent reads the frames itself.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin and the no-VLM rule.\ngit clone https://github.com/JuneYaooo/rea-video && bash rea-video/scripts/install_skill.sh",
+   "Install notes": "Ask the user before installing. Not test-run. Python deps are version ranges, not pins (pyproject.toml). Faceless video tool: flagged for the user. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "React Three Fiber (R3F)",
    "Type": "library",
    "Category": "generating videos, 3D and games",
@@ -8834,6 +9186,22 @@
    "Last checked": "2026-11-17"
   },
   {
+   "Name": "reanimate (animation copy skill)",
+   "Type": "skill",
+   "Category": "design, generating videos",
+   "Official URL": "https://github.com/NiazMorshed2007/reanimate",
+   "GitHub repo": "https://github.com/NiazMorshed2007/reanimate (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StackPicks best new skills 2026-12-08). GitHub shows 4.0k stars, licence MIT, last push 2026-10-31. No code read yet.",
+   "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "Reason (Reason Machines)",
    "Type": "plugin",
    "Category": "developer tools, automation",
@@ -8864,6 +9232,22 @@
    "YOLO install": "",
    "Install notes": "Nothing to install for reference browsing; obtain approval before any later installation. Nothing to install. Browse in Windows/Android and give Claude Code/claude.ai/Hermes selected visual references and your own product brief. Agent reference use only; no official native skill/MCP found; Hermes compatibility untested. The tools/jobs directory is not an endorsed/audited bundle and was not crawled.",
    "Last checked": "2026-11-15"
+  },
+  {
+   "Name": "rederive (explain AI-written code)",
+   "Type": "skill",
+   "Category": "coding, education",
+   "Official URL": "https://github.com/EricJujianZou/rederive",
+   "GitHub repo": "https://github.com/EricJujianZou/rederive (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StackPicks best new skills 2026-12-08). GitHub shows 2.6k stars, licence MIT, last push 2026-11-19. No code read yet.",
+   "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "ReelForge (dan2756)",
@@ -9650,6 +10034,22 @@
    "Last checked": "2026-12-02"
   },
   {
+   "Name": "skill-distill (teach cheaper models a skill)",
+   "Type": "skill",
+   "Category": "agents, Hermes add-ons, developer tools",
+   "Official URL": "https://github.com/sybil-solutions/skill-distill",
+   "GitHub repo": "https://github.com/sybil-solutions/skill-distill @ 4c3b307 (main, 2026-11-20; MIT; no tags)",
+   "Price": "Free (MIT, LICENSE in the repo, checked 2026-12-15)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @4c3b307 (all 14 files): safe with fixes. Students run with approvals off: claude -p --dangerously-skip-permissions (adapters/claude.sh:6), codex --dangerously-bypass-approvals-and-sandbox (adapters/codex.sh:5), omp --auto-approve (adapters/omp.sh:5); fix: run all trials inside a throwaway VM or container with no secrets. Raw session logs stay in git-ignored runs/ (README).",
+   "Safe install": "Safe install (fixes applied):\ngit clone https://github.com/sybil-solutions/skill-distill && git -C skill-distill checkout 4c3b307096aea36ecd6cffddf52d1b415cf63d68\nRun the teacher and every student trial inside a throwaway Linux VM or container (Windows: a WSL distro made for it) that holds no API keys except the student's own, no SSH keys and no cloud logins; delete it after the run.\nInside it, Claude Code: link skill-distill/skills/skill-distill to ~/.claude/skills/skill-distill. Needs tmux, git, Python 3.10+.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin and the throwaway VM.\ngit clone https://github.com/sybil-solutions/skill-distill && ln -s \"$PWD/skill-distill/skills/skill-distill\" ~/.claude/skills/skill-distill",
+   "Install notes": "Ask the user before installing. Not test-run. Optional web capture needs pip install playwright pillow (README). Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "skill-video-studio (aaitor)",
    "Type": "skill",
    "Category": "generating videos",
@@ -9840,6 +10240,22 @@
    "YOLO install": "YOLO (your own risk): skips the commit pin and the per-command approval.\nnpx skills add benjitaylor/skills --skill stageshow (README; unpinned third-party installer), at HEAD, with commands auto-approved.",
    "Install notes": "Claude Code: README route `npx skills add benjitaylor/skills --skill stageshow` (unpinned third-party installer), or copy the `stageshow` folder into `~/.claude/skills/` (Windows: `%USERPROFILE%\\.claude\\skills\\`) and start a new session; needs Node and a local Chrome for filming.\nHermes: unconfirmed: copy the same folder into `~/.hermes/skills/` and start a new session.",
    "Last checked": "2026-11-16"
+  },
+  {
+   "Name": "STE80 Humanizer (Dodaios)",
+   "Type": "skill",
+   "Category": "writing, communication",
+   "Official URL": "https://github.com/Dodaios/ste80-humanizer",
+   "GitHub repo": "https://github.com/Dodaios/ste80-humanizer @ dc94757 (main, 2026-11-24; MIT; v4.1.0 in plugin.json)",
+   "Price": "Free (MIT, LICENSE in the repo, checked 2026-12-15)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @dc94757 (SKILL.md, 5 references, scripts/ste_check.py): safe with the pin. Markdown plus one standard-library Python checker with no network and no subprocess (scripts/ste_check.py:34-41 imports); no hooks; CI runs only the checker tests (.github/workflows/validate.yml). Unpinned installs track main; fix: pin the commit.",
+   "Safe install": "Safe install (fixes applied):\ngit clone https://github.com/Dodaios/ste80-humanizer && git -C ste80-humanizer checkout dc94757522792c4af70371a81a01465a6079ec28, then remove ste80-humanizer/.git (Windows PowerShell: Remove-Item -Recurse -Force ste80-humanizer\\.git).\nClaude Code: move the folder to ~/.claude/skills/ste80-humanizer.\nclaude.ai: zip the folder (folder as zip root) and upload it under Customize > Skills.\nHermes: move it to ~/.hermes/skills/.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin.\nclaude plugin marketplace add Dodaios/ste80-humanizer && claude plugin install ste80-humanizer@ste80-humanizer",
+   "Install notes": "Ask the user before installing. Overlaps humanizer (blader, Install) and comm-v1. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "stickman-director (rocketmandrey)",
@@ -10370,6 +10786,22 @@
    "Last checked": "2026-12-09"
   },
   {
+   "Name": "text-to-cad (earthtojake)",
+   "Type": "app",
+   "Category": "creative tools, 3D and games",
+   "Official URL": "https://github.com/earthtojake/text-to-cad",
+   "GitHub repo": "https://github.com/earthtojake/text-to-cad (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-15). GitHub shows 28.9k stars, licence MIT, last push 2026-12-15. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "theme-factory (Anthropic)",
    "Type": "skill",
    "Category": "design",
@@ -10818,6 +11250,22 @@
    "Last checked": "2026-11-19"
   },
   {
+   "Name": "unslop-anything (AI-looking UI fixer)",
+   "Type": "skill",
+   "Category": "design, frontend",
+   "Official URL": "https://github.com/erkamyaman/unslop-anything",
+   "GitHub repo": "https://github.com/erkamyaman/unslop-anything @ 7187fca (main, 2026-12-14; MIT; npm unslop-anything 4.0.0, no gitHead)",
+   "Price": "Free (MIT, LICENSE in the repo, checked 2026-12-15)",
+   "Decision": "Try",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @7187fca: safe with fixes. Detector scripts only read files: no network, no child_process (grep of cli/ and skills/). An optional hook adds a PostToolUse entry to ~/.claude/settings.json (cli/hook.js:36-37); fix: skip `unslop-anything hook`. npx with no version pulls latest and npm 4.0.0 has no gitHead; fix: copy the skill folder at the pinned commit.",
+   "Safe install": "Safe install (fixes applied):\ngit clone https://github.com/erkamyaman/unslop-anything && git -C unslop-anything checkout 7187fca7e685ff74ec77895a3c621ce8d6296986\nClaude Code: copy unslop-anything/skills/unslop-anything to ~/.claude/skills/unslop-anything (the detector needs Node).\nHermes: copy the same folder to ~/.hermes/skills/.\nDo not run `npx unslop-anything hook`.",
+   "YOLO install": "YOLO (your own risk): skips the commit pin and adds the edit hook.\nnpx unslop-anything && npx unslop-anything hook",
+   "Install notes": "Ask the user before installing. Not test-run. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
+  },
+  {
    "Name": "Unsloth",
    "Type": "library",
    "Category": "developer tools",
@@ -11072,6 +11520,22 @@
    "YOLO install": "YOLO (your own risk): skips the pinned commit and pinned HyperFrames. In the workspace: git clone https://github.com/gnipbao/vibe-zhishi .claude/skills/vibe-zhishi, run npx hyperframes skills update, and let Claude Code follow the references as written (including hyperframes@latest upgrade).",
    "Install notes": "Safe with fixes: Claude Code skill that turns a topic into a code-drawn, beat-synced Douyin knowledge short (research, fact-check, HyperFrames build, SFX, frame audits, covers). Pin commit fb813f0 and hyperframes@0.8.183, skip @latest upgrade and skills update, Git Bash or WSL2 for .sh helpers with CHROME set, no FrameVelo, Suno MCP or Douyin Chrome. Chinese-language format; fits the faceless video channel idea.",
    "Last checked": "2026-11-23"
+  },
+  {
+   "Name": "VidBee (media download and transcribe)",
+   "Type": "app",
+   "Category": "video analysis, voice and audio",
+   "Official URL": "https://github.com/nexmoe/VidBee",
+   "GitHub repo": "https://github.com/nexmoe/VidBee (not pinned: not reviewed)",
+   "Price": "Free (MIT per GitHub, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "unreviewed",
+   "Safety basis": "Inferred (unreviewed)",
+   "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-15). GitHub shows 11.3k stars, licence MIT, last push 2026-12-14. No code read yet.",
+   "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
+   "YOLO install": "Not offered.",
+   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "vidbucks (eynalliomer)",
@@ -11568,6 +12032,38 @@
    "YOLO install": "",
    "Install notes": "Web: no install; sign in at [https://contentrewards.com](https://contentrewards.com) (Content Rewards started on Whop and now has its own site, per `contentrewards.com`).",
    "Last checked": "2026-11-17"
+  },
+  {
+   "Name": "wigolo (local web search MCP)",
+   "Type": "MCP",
+   "Category": "research, scraping",
+   "Official URL": "https://github.com/KnockOutEZ/wigolo",
+   "GitHub repo": "https://github.com/KnockOutEZ/wigolo @ 71c2d61 (main, 2026-12-14; AGPL-3.0 with a paid commercial licence; npm wigolo 0.4.0)",
+   "Price": "Free under AGPL-3.0; commercial licence priced by company size (LICENSING.md, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @71c2d61: safe with fixes. Research synthesis picks any ANTHROPIC, OPENAI, GEMINI or GROQ key found in the environment and sends fetched pages to it (src/integrations/cloud/llm/select.ts:46-48); fix: set those keys and GOOGLE_API_KEY empty in the server env. Telemetry is off unless WIGOLO_TELEMETRY=1 (src/cli/telemetry.ts:22-23). npx with no version pulls latest; fix: pin wigolo@0.4.0.",
+   "Safe install": "Safe install (fixes applied):\nClaude Code: claude mcp add wigolo -e ANTHROPIC_API_KEY= -e OPENAI_API_KEY= -e GEMINI_API_KEY= -e GOOGLE_API_KEY= -e GROQ_API_KEY= -- npx -y wigolo@0.4.0\nOther MCP clients: command npx, args [\"-y\",\"wigolo@0.4.0\"], env with those 5 keys set to empty strings.\nLeave WIGOLO_TELEMETRY unset. Add the server by hand as above instead of `npx wigolo init --agents=...`, which wires your agents' configs (README:52).",
+   "YOLO install": "YOLO (your own risk): skips the empty key vars and the version pin.\nnpx wigolo init --agents=claude-code",
+   "Install notes": "Ask the user before installing. Not test-run. Commercial use needs the paid licence (LICENSING.md). Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
+  },
+  {
+   "Name": "Windows-MCP (CursorTouch)",
+   "Type": "MCP",
+   "Category": "automation",
+   "Official URL": "https://github.com/CursorTouch/Windows-MCP",
+   "GitHub repo": "https://github.com/CursorTouch/Windows-MCP @ b4733e6 (main, 2026-12-14; MIT; PyPI windows-mcp 0.9.1)",
+   "Price": "Free (MIT, LICENSE.md in the repo, checked 2026-12-15)",
+   "Decision": "Skip",
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Code read @b4733e6: safe with fixes. PostHog telemetry is on by default, tool names and errors only (src/windows_mcp/__main__.py:382; SECURITY.md:285); fix: ANONYMIZED_TELEMETRY=false. Every tool is on, PowerShell and Registry included (README:507); fix: --exclude-tools \"PowerShell,Registry\". uvx with no version pulls latest; fix: pin windows-mcp==0.9.1.",
+   "Safe install": "Safe install (fixes applied):\nWindows only, needs uv. Claude Code: claude mcp add --transport stdio --env ANONYMIZED_TELEMETRY=false windows-mcp -- uvx windows-mcp==0.9.1 serve --exclude-tools \"PowerShell,Registry\"\nOther MCP clients (Hermes): command uvx, args [\"windows-mcp==0.9.1\",\"serve\",\"--exclude-tools\",\"PowerShell,Registry\"], env ANONYMIZED_TELEMETRY=false.\nUse stdio only; for HTTP transport also set --auth-key and --ip-allowlist (README).",
+   "YOLO install": "YOLO (your own risk): skips telemetry off, the PowerShell and Registry exclusion and the version pin.\nclaude mcp add --transport stdio windows-mcp -- uvx windows-mcp serve",
+   "Install notes": "Ask the user before installing. Not test-run. Full review: reviews.md in the wiki project files.",
+   "Last checked": "2026-12-15"
   },
   {
    "Name": "wllama",
