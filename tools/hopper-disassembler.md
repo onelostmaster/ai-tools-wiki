@@ -24,4 +24,4 @@ Not offered.
 
 ## Install notes
 
-UNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary disassembler. Official FAQ says no Windows version, so not a recommendation for this Windows-only setup. Official source repository unknown; source/security not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.
+Not code-reviewed yet: ask a review bot or Claude to review it before installing. UNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary disassembler. Official FAQ says no Windows version, so not a recommendation for this Windows-only setup. Official source repository unknown; source/security not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.

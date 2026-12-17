@@ -24,4 +24,4 @@ Not offered.
 
 ## Install notes
 
-Not code-reviewed yet: ask Claude to review it before installing. Amazon Bedrock API, or open weights for large GPU servers; no setup steps on the official page.
+Not code-reviewed yet: ask a review bot or Claude to review it before installing. Amazon Bedrock API, or open weights for large GPU servers; no setup steps on the official page.

@@ -206,7 +206,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (selan.ai top Claude Code skills). GitHub shows 125k stars, licence MIT, last push 2026-12-03. No code read yet.",
    "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -494,7 +494,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-14). GitHub shows 4.6k stars, licence Apache-2.0, last push 2026-12-16. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -750,7 +750,7 @@
    "Safety reason": "Not reviewed: open weights with no code to read. Official page (aboutamazon.com, 2026-12-01): 1.1T total and 55B active parameters, so it will not run on a 16 GB GPU; Bedrock serves it with zero data retention. Benchmarks are Amazon's own runs. unverified: how Claude Code connects to it (the page says it works with Claude Code but gives no steps).",
    "Safe install": "Unreviewed: contain it: use it only through Amazon Bedrock with a dedicated AWS key that has a budget alarm, keep it on private hobby repos, never paste secrets into prompts. Get a review of the connection method before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Amazon Bedrock API, or open weights for large GPU servers; no setup steps on the official page.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. Amazon Bedrock API, or open weights for large GPU servers; no setup steps on the official page.",
    "Last checked": "2026-12-01"
   },
   {
@@ -1022,7 +1022,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-15). GitHub shows 8.2k stars, licence MIT, last push 2026-12-10. No code read yet.",
    "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -1374,7 +1374,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-10). GitHub shows 10.5k stars, licence Apache-2.0, last push 2026-12-15. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -1470,7 +1470,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StackPicks best new skills 2026-12-08). GitHub shows 1.1k stars, licence MIT, last push 2026-11-17. No code read yet.",
    "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -1742,7 +1742,7 @@
    "Safety reason": "Not code-reviewed: a hosted ByteDance service with no code to read. Clips and prompts you give it go to CapCut.",
    "Safe install": "Unreviewed: contain it: use a separate CapCut account with no linked social accounts, upload only clips you are fine sharing, keep it away from project accounts. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Runs only in ChatGPT Desktop (US), from its plugin directory; not in Claude.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. Runs only in ChatGPT Desktop (US), from its plugin directory; not in Claude.",
    "Last checked": "2026-12-01"
   },
   {
@@ -2894,7 +2894,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 41.3k stars, licence MIT, last push 2026-12-16. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -2942,7 +2942,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-10). GitHub shows 4.2k stars, licence LGPL-3.0, last push 2026-12-15. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -3150,7 +3150,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 48.3k stars, licence MIT, last push 2026-12-16. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -3310,7 +3310,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 16.2k stars, licence Apache-2.0, last push 2026-12-16. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it only in an isolated lab network against targets you own or have written permission to test, with no personal accounts or keys on that machine. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -3566,7 +3566,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-10). GitHub shows 1.5k stars, licence MIT, last push 2026-12-15. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use. unverified: whether driving a Claude subscription from this harness fits Anthropic's terms; check before use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -4558,7 +4558,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-10). GitHub shows 20.1k stars, licence MIT, last push 2026-12-15. No code read yet.",
    "Safe install": "Unreviewed: contain it: use the hosted site only on public repos and never give it a GitHub token; self-host only in a throwaway container. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -4918,16 +4918,16 @@
    "Type": "CLI",
    "Category": "editing, video",
    "Official URL": "https://YKLovePython.github.io/halfsize/",
-   "GitHub repo": "https://github.com/YKLovePython/halfsize @ d8764ac (MIT)",
+   "GitHub repo": "https://github.com/YKLovePython/halfsize @ ad89e7c (MIT)",
    "Price": "Free, MIT (github.com, checked 2026-11-16)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-16) listed it but did not read or rate it (skipped by description). Repo and commit confirmed from github.com metadata, 2026-11-16.",
-   "Safe install": "Unreviewed: contain it: install it in a project folder with `npm install halfsize@<pinned version>` (not -g, not @latest), point HALFSIZE_FFMPEG/HALFSIZE_FFPROBE at a winget Gyan.FFmpeg build so no prebuilt binary is downloaded (README:332), run it on copies of your videos, no keys needed, skip the npx skills route. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nREADME\\:100-124\\: `npx halfsize video.mp4 --to 25mb` or `npm install -g halfsize` (global). README:310: ffmpeg-static downloads a prebuilt FFmpeg during npm install. README:193: skill route `npx skills add YKLovePython/halfsize`. README:148 says files stay on your machine. Windows: `winget install Gyan.FFmpeg` and HALFSIZE_FFMPEG/HALFSIZE_FFPROBE env vars point it at that build (README:332,343).",
-   "Last checked": "2026-12-09"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @ad89e7c (2026-12-16): local FFmpeg wrapper, no telemetry; its one download is --fix (sha256-checked FFmpeg, src/fix.mjs:19-40). Fixes: optional ffmpeg-static runs an install script that downloads a binary (package.json:61-64), so skip npm and set HALFSIZE_FFMPEG to your own FFmpeg; --web serves 127.0.0.1 with no Origin check (src/server.mjs:232-506), so use the CLI or MCP; --install-menu writes HKCU keys (src/winmenu.mjs:80-89).",
+   "Safe install": "Safe install (fixes applied): Windows (Node 18+): winget install Gyan.FFmpeg. git clone https://github.com/YKLovePython/halfsize, git checkout ad89e7c; no npm install needed (no runtime dependencies). Set HALFSIZE_FFMPEG and HALFSIZE_FFPROBE to the winget ffmpeg.exe and ffprobe.exe, and HALFSIZE_NO_PROMO=1. Run node bin\\\\halfsize.mjs video.mp4 --to 20mb on copies of your videos. Claude Code MCP: claude mcp add halfsize -- node <clone>\\\\bin\\\\halfsize.mjs --mcp. Skip --web, --fix and --install-menu. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the clone and your own FFmpeg: npx halfsize@latest video.mp4 --to 20mb (npm also downloads ffmpeg-static's prebuilt FFmpeg).",
+   "Install notes": "Reviewed @ad89e7c (Claude, 2026-12-16): use the Safe install. Compresses a video to an exact size (Discord 20 MB, WhatsApp 16 MB) with local FFmpeg and checks VMAF/SSIM.",
+   "Last checked": "2026-12-16"
   },
   {
    "Name": "Hallmark",
@@ -5294,7 +5294,7 @@
    "Safety reason": "Proprietary disassembler. Official FAQ says no Windows version, so not a recommendation for this Windows-only setup. Official source repository unknown; source/security not audited.",
    "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: not for this setup: Hopper has no Windows version (official FAQ https://www.hopperapp.com/faq.html), so there is nothing to install on Windows or Android. Closed source; if ever used elsewhere, install only from hopperapp.com and open only samples you are allowed to analyse. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "UNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary disassembler. Official FAQ says no Windows version, so not a recommendation for this Windows-only setup. Official source repository unknown; source/security not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. UNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary disassembler. Official FAQ says no Windows version, so not a recommendation for this Windows-only setup. Official source repository unknown; source/security not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.",
    "Last checked": "2026-12-09"
   },
   {
@@ -5742,7 +5742,7 @@
    "Safety reason": "Proprietary desktop decompiler with Android-analysis modules, not an Android phone app. Official source repository unknown; source/security and REA adapter behavior not audited.",
    "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: Windows: install only from the official site https://www.pnfsoftware.com/jeb/, in a VM or Windows Sandbox with no keys or personal files, and open only APKs you are allowed to analyse. Closed source; the REA adapter for it is unreviewed, so do not connect it to an agent. Paid licence (see Price). Android: no (desktop tool). Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "UNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary desktop decompiler with Android-analysis modules, not an Android phone app. Official source repository unknown; source/security and REA adapter behavior not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. UNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary desktop decompiler with Android-analysis modules, not an Android phone app. Official source repository unknown; source/security and REA adapter behavior not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.",
    "Last checked": "2026-11-17"
   },
   {
@@ -5830,16 +5830,16 @@
    "Type": "skill",
    "Category": "generating videos, editing",
    "Official URL": "https://github.com/syydaniel/juzu",
-   "GitHub repo": "https://github.com/syydaniel/juzu @ 2a57736 (MIT)",
+   "GitHub repo": "https://github.com/syydaniel/juzu @ 92b8cee (MIT)",
    "Price": "Free on GitHub, MIT (LICENSE file, checked 2026-11-20)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. Unverified: skill scripts and the voice/render tools it calls -> Contain: separate project folder, pinned commit, no keys. Commit and LICENSE confirmed on github.com, 2026-11-20.",
-   "Safe install": "Unreviewed: contain it: clone into a separate project folder on Windows, git checkout 2a57736, read SKILL.md and package.json first, npm install only inside that folder with --ignore-scripts, add no API keys, keep Claude Code's normal permission prompts on (never --dangerously-skip-permissions). Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nContain it: clone into a separate project folder on Windows, git checkout 2a57736, read SKILL.md and package.json first, npm install only inside that folder with --ignore-scripts, add no API keys, keep Claude Code's normal permission prompts on (never --dangerously-skip-permissions).",
-   "Last checked": "2026-12-09"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @92b8cee (2026-12-16): macOS-only Bilibili explainer pipeline (MLX voice clone and Whisper, scripts/tts.py:161-180); no telemetry, keys or uploads (publish.py:2). Fixes: juzu new runs npm install in set/ (new.py:41-43), so pass --no-npm and use npm ci --ignore-scripts; requirements.txt leaves numpy and torch unpinned, so bound the date; the scorer fetches the ct-punc model from Hugging Face on first use (scorer.py:93-97).",
+   "Safe install": "Safe install (fixes applied): Claude Code on macOS (Apple Silicon) only; Windows and Android: no (MLX models). git clone https://github.com/syydaniel/juzu ~/.claude/skills/juzu, git checkout 92b8cee, copy config.example.json to config.json. In a venv: uv pip install --exclude-newer 2026-11-22 -r scripts/copy/requirements.txt. Start each episode with juzu new <name> --no-npm, then npm ci --ignore-scripts in set/. Keep Claude Code's permission prompts on.",
+   "YOLO install": "YOLO (your own risk): skips --no-npm and the date bound: juzu new runs npm install, and pip install -r scripts/copy/requirements.txt takes the newest numpy and torch.",
+   "Install notes": "Reviewed @92b8cee (Claude, 2026-12-16): use the Safe install. macOS only (MLX voice clone and Whisper, DaVinci Resolve), so it does not run on the Windows PC.",
+   "Last checked": "2026-12-16"
   },
   {
    "Name": "kamiya-codec",
@@ -7886,7 +7886,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 9.3k stars, licence none shown, last push 2026-12-14. No code read yet.",
    "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -7902,7 +7902,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-14). GitHub shows 30.3k stars, licence none shown, last push 2026-10-28. No code read yet.",
    "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -7982,7 +7982,7 @@
    "Safety reason": "Not reviewed: 22,684 files at @08f79b1. Seen in a quick grep: a PostHog tracking module (tracking/, tracking/posthog-geoip.hog) with no off switch found, install.sh downloads a package with curl (install.sh:28), README sends users to the hosted OpenDesign Cloud. unverified: what tracking sends and how to turn it off.",
    "Safe install": "Unreviewed: contain it: run it only in a throwaway VM with no personal accounts and only a capped test API key, watch its network, and skip OpenDesign Cloud. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -8318,7 +8318,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-14). GitHub shows 41.3k stars, licence MIT, last push 2026-12-15. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -9022,7 +9022,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (ai-radar trends 2026-12-15). GitHub shows 38.4k stars, licence Apache-2.0, last push 2026-12-16. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -9198,7 +9198,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StackPicks best new skills 2026-12-08). GitHub shows 4.0k stars, licence MIT, last push 2026-10-31. No code read yet.",
    "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -9246,7 +9246,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StackPicks best new skills 2026-12-08). GitHub shows 2.6k stars, licence MIT, last push 2026-11-19. No code read yet.",
    "Safe install": "Unreviewed: contain it: copy the folder at a pinned commit into one test project only, read SKILL.md and every script first, and add no hooks or plugin installers. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -9326,7 +9326,7 @@
    "Safety reason": "Not code-reviewed for safety. Verified @1765865: components install with npx shadcn@latest add @remocn/<name>, which fetches JSON from remocn.dev/r/<name>.json (remocn.dev docs), so you get what the site serves at that moment, not a pinned commit; server.json describes a hosted Remotion MCP at remocn.dev; the repo's own package.json postinstall (fumadocs-mdx) only runs if you build the site.",
    "Safe install": "Unreviewed: contain it: copy one component's source from the GitHub repo at 1765865 into a sandbox Remotion project instead of using the shadcn CLI, read it before use, skip the hosted MCP, no API keys. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing. Remotion projects: npx shadcn@latest add @remocn/<name> (remocn.dev docs).",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. Remotion projects: npx shadcn@latest add @remocn/<name> (remocn.dev docs).",
    "Last checked": "2026-12-09"
   },
   {
@@ -10798,7 +10798,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-15). GitHub shows 28.9k stars, licence MIT, last push 2026-12-15. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {
@@ -11534,7 +11534,7 @@
    "Safety reason": "Not reviewed: found in the 2026-12-15 scout (StartupCorners trending 2026-12-15). GitHub shows 11.3k stars, licence MIT, last push 2026-12-14. No code read yet.",
    "Safe install": "Unreviewed: contain it: run it in a throwaway VM or container with no personal accounts, only a capped test API key, and no access to real repos or files. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask Claude to review it before installing.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.",
    "Last checked": "2026-12-15"
   },
   {

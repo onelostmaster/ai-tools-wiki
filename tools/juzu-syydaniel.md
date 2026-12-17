@@ -3,26 +3,25 @@
 - **Type:** skill
 - **Category:** generating videos, editing
 - **Official URL:** https://github.com/syydaniel/juzu
-- **GitHub repo:** https://github.com/syydaniel/juzu @ 2a57736 (MIT)
+- **GitHub repo:** https://github.com/syydaniel/juzu @ 92b8cee (MIT)
 - **Price:** Free on GitHub, MIT (LICENSE file, checked 2026-11-20)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-12-09
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-16
 
 ## Safety reason
 
-Not code-reviewed for safety. Unverified: skill scripts and the voice/render tools it calls -> Contain: separate project folder, pinned commit, no keys. Commit and LICENSE confirmed on github.com, 2026-11-20.
+Claude code read @92b8cee (2026-12-16): macOS-only Bilibili explainer pipeline (MLX voice clone and Whisper, scripts/tts.py:161-180); no telemetry, keys or uploads (publish.py:2). Fixes: juzu new runs npm install in set/ (new.py:41-43), so pass --no-npm and use npm ci --ignore-scripts; requirements.txt leaves numpy and torch unpinned, so bound the date; the scorer fetches the ct-punc model from Hugging Face on first use (scorer.py:93-97).
 
 ## Safe install
 
-Unreviewed: contain it: clone into a separate project folder on Windows, git checkout 2a57736, read SKILL.md and package.json first, npm install only inside that folder with --ignore-scripts, add no API keys, keep Claude Code's normal permission prompts on (never --dangerously-skip-permissions). Get a review before real use.
+Safe install (fixes applied): Claude Code on macOS (Apple Silicon) only; Windows and Android: no (MLX models). git clone https://github.com/syydaniel/juzu ~/.claude/skills/juzu, git checkout 92b8cee, copy config.example.json to config.json. In a venv: uv pip install --exclude-newer 2026-11-22 -r scripts/copy/requirements.txt. Start each episode with juzu new <name> --no-npm, then npm ci --ignore-scripts in set/. Keep Claude Code's permission prompts on.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips --no-npm and the date bound: juzu new runs npm install, and pip install -r scripts/copy/requirements.txt takes the newest numpy and torch.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Contain it: clone into a separate project folder on Windows, git checkout 2a57736, read SKILL.md and package.json first, npm install only inside that folder with --ignore-scripts, add no API keys, keep Claude Code's normal permission prompts on (never --dangerously-skip-permissions).
+Reviewed @92b8cee (Claude, 2026-12-16): use the Safe install. macOS only (MLX voice clone and Whisper, DaVinci Resolve), so it does not run on the Windows PC.

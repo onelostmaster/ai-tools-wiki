@@ -24,4 +24,4 @@ Not offered.
 
 ## Install notes
 
-Not code-reviewed yet: ask Claude to review it before installing. Remotion projects: npx shadcn@latest add @remocn/<name> (remocn.dev docs).
+Not code-reviewed yet: ask a review bot or Claude to review it before installing. Remotion projects: npx shadcn@latest add @remocn/<name> (remocn.dev docs).

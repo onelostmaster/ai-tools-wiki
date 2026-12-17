@@ -3,26 +3,25 @@
 - **Type:** CLI
 - **Category:** editing, video
 - **Official URL:** https://YKLovePython.github.io/halfsize/
-- **GitHub repo:** https://github.com/YKLovePython/halfsize @ d8764ac (MIT)
+- **GitHub repo:** https://github.com/YKLovePython/halfsize @ ad89e7c (MIT)
 - **Price:** Free, MIT (github.com, checked 2026-11-16)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-12-09
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-16
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-16) listed it but did not read or rate it (skipped by description). Repo and commit confirmed from github.com metadata, 2026-11-16.
+Claude code read @ad89e7c (2026-12-16): local FFmpeg wrapper, no telemetry; its one download is --fix (sha256-checked FFmpeg, src/fix.mjs:19-40). Fixes: optional ffmpeg-static runs an install script that downloads a binary (package.json:61-64), so skip npm and set HALFSIZE_FFMPEG to your own FFmpeg; --web serves 127.0.0.1 with no Origin check (src/server.mjs:232-506), so use the CLI or MCP; --install-menu writes HKCU keys (src/winmenu.mjs:80-89).
 
 ## Safe install
 
-Unreviewed: contain it: install it in a project folder with `npm install halfsize@<pinned version>` (not -g, not @latest), point HALFSIZE_FFMPEG/HALFSIZE_FFPROBE at a winget Gyan.FFmpeg build so no prebuilt binary is downloaded (README:332), run it on copies of your videos, no keys needed, skip the npx skills route. Get a review before real use.
+Safe install (fixes applied): Windows (Node 18+): winget install Gyan.FFmpeg. git clone https://github.com/YKLovePython/halfsize, git checkout ad89e7c; no npm install needed (no runtime dependencies). Set HALFSIZE_FFMPEG and HALFSIZE_FFPROBE to the winget ffmpeg.exe and ffprobe.exe, and HALFSIZE_NO_PROMO=1. Run node bin\\halfsize.mjs video.mp4 --to 20mb on copies of your videos. Claude Code MCP: claude mcp add halfsize -- node <clone>\\bin\\halfsize.mjs --mcp. Skip --web, --fix and --install-menu. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the clone and your own FFmpeg: npx halfsize@latest video.mp4 --to 20mb (npm also downloads ffmpeg-static's prebuilt FFmpeg).
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-README\:100-124\: `npx halfsize video.mp4 --to 25mb` or `npm install -g halfsize` (global). README:310: ffmpeg-static downloads a prebuilt FFmpeg during npm install. README:193: skill route `npx skills add YKLovePython/halfsize`. README:148 says files stay on your machine. Windows: `winget install Gyan.FFmpeg` and HALFSIZE_FFMPEG/HALFSIZE_FFPROBE env vars point it at that build (README:332,343).
+Reviewed @ad89e7c (Claude, 2026-12-16): use the Safe install. Compresses a video to an exact size (Discord 20 MB, WhatsApp 16 MB) with local FFmpeg and checks VMAF/SSIM.

@@ -407,6 +407,7 @@ npm install gsap
 Run the README one-liner as written.
 - [Habitat Lab (Meta)](tools/habitat-lab-meta.md): YOLO (your own risk): skips the fresh env and the version pin.
 conda install habitat-sim withbullet -c conda-forge -c aihabitat && pip install habitat-lab
+- [halfsize (YKLovePython)](tools/halfsize-yklovepython.md): YOLO (your own risk): skips the clone and your own FFmpeg: npx halfsize@latest video.mp4 --to 20mb (npm also downloads ffmpeg-static's prebuilt FFmpeg).
 - [Hallmark](tools/hallmark.md): YOLO (your own risk): skips the commit pin, the hook opt-out and per-command approval.
 npx skills add nutlope/hallmark -g --agent claude-code (README; unpinned third-party installer) or /plugin marketplace add nutlope/hallmark then /plugin install hallmark@hallmark, at HEAD, plus node scripts/install-hook.mjs --global.
 - [Handy](tools/handy.md): YOLO (your own risk): skips the v0.9.8 pin and turning update checks off.
@@ -467,6 +468,7 @@ Install from the marketplace and send anything.
 - [jmdict-simplified + kanjium](tools/jmdict-simplified-kanjium.md): YOLO (your own risk): skips the hash check and commit pin: download the latest jmdict-eng release zip and git clone https://github.com/mifunetoshiro/kanjium (latest), npm install @scriptin/jmdict-simplified-loader.
 - [jp-web-design-guardrails](tools/jp-web-design-guardrails.md): YOLO (your own risk): skips the commit pin.
 The README one-line plugin command (latest commit, and the repo has no marketplace file).
+- [juzu (syydaniel)](tools/juzu-syydaniel.md): YOLO (your own risk): skips --no-npm and the date bound: juzu new runs npm install, and pip install -r scripts/copy/requirements.txt takes the newest numpy and torch.
 - [kamiya-codec](tools/kamiya-codec.md): YOLO (your own risk): skips the version pin and integrity check: npm install kamiya-codec (latest).
 - [KanjiVG](tools/kanjivg.md): YOLO (your own risk): skips the SHA-256 check and the parser setting. git clone https://github.com/KanjiVG/kanjivg and point the app at the kanji/ folder (README).
 - [Kapso agent skills](tools/kapso-agent-skills.md): YOLO (your own risk): skips the commit pin and folder copy.
