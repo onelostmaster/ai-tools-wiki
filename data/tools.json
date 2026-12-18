@@ -750,7 +750,7 @@
    "Safety reason": "Not reviewed: open weights with no code to read. Official page (aboutamazon.com, 2026-12-01): 1.1T total and 55B active parameters, so it will not run on a 16 GB GPU; Bedrock serves it with zero data retention. Benchmarks are Amazon's own runs. unverified: how Claude Code connects to it (the page says it works with Claude Code but gives no steps).",
    "Safe install": "Unreviewed: contain it: use it only through Amazon Bedrock with a dedicated AWS key that has a budget alarm, keep it on private hobby repos, never paste secrets into prompts. Get a review of the connection method before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. Amazon Bedrock API, or open weights for large GPU servers; no setup steps on the official page.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nAmazon Bedrock API, or open weights for large GPU servers; no setup steps on the official page.",
    "Last checked": "2026-12-01"
   },
   {
@@ -1742,7 +1742,7 @@
    "Safety reason": "Not code-reviewed: a hosted ByteDance service with no code to read. Clips and prompts you give it go to CapCut.",
    "Safe install": "Unreviewed: contain it: use a separate CapCut account with no linked social accounts, upload only clips you are fine sharing, keep it away from project accounts. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. Runs only in ChatGPT Desktop (US), from its plugin directory; not in Claude.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nRuns only in ChatGPT Desktop (US), from its plugin directory; not in Claude.",
    "Last checked": "2026-12-01"
   },
   {
@@ -4886,16 +4886,16 @@
    "Type": "skill",
    "Category": "generating videos, 3D and games",
    "Official URL": "https://github.com/10291124jcjc-dotcom/guiji-marble-video",
-   "GitHub repo": "https://github.com/10291124jcjc-dotcom/guiji-marble-video @ 8836400 (no license listed)",
+   "GitHub repo": "https://github.com/10291124jcjc-dotcom/guiji-marble-video @ 8836400 (no licence file)",
    "Price": "Free on GitHub, no license listed (github.com, checked 2026-11-18)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. README: needs Python 3.12, Blender 5.2 and FFmpeg; installed by copying the repo into ~/.codex/skills/. github.com lists no license. Repo, license and latest commit confirmed from github.com metadata, 2026-11-18.",
-   "Safe install": "Unreviewed: contain it: copy the pinned commit 8836400 into a sandbox Codex profile, no API keys (it needs none), Blender opened with nothing else loaded. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nCodex: copy the repo folder to %USERPROFILE%\\.codex\\\\skills\\\\guiji-marble-video (README); needs Python 3.12, Blender 5.2, FFmpeg.",
-   "Last checked": "2026-11-18"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @8836400 (2026-12-17): render.py cuts the audio with ffmpeg, finds onsets with librosa, then runs Blender --background --factory-startup on build_scene.py (scripts/render.py:62-93); no network, keys or telemetry, and it refuses to overwrite output (render.py:55-56). Fixes: requirements.txt pins only librosa 1.0.1, so bound its dependencies by date. No LICENSE file and the sample uses a DJ Kartier track: keep output personal.",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows; Python 3.12, Blender 5.2, FFmpeg): git clone https://github.com/10291124jcjc-dotcom/guiji-marble-video, git checkout 8836400, copy it to one project's .claude\\\\skills\\\\guiji-marble-video\\. In a venv: uv pip install --exclude-newer 2026-11-17 -r requirements.txt. Use your own music; no licence file, so keep the videos personal. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the date bound: python -m pip install -r requirements.txt into your main Python.",
+   "Install notes": "Reviewed @8836400 (Claude, 2026-12-17): use the Safe install. Turns up to 20 s of music into a 9:16 Blender marble-run video that hits on the beat.",
+   "Last checked": "2026-12-17"
   },
   {
    "Name": "Habitat Lab (Meta)",
@@ -5294,7 +5294,7 @@
    "Safety reason": "Proprietary disassembler. Official FAQ says no Windows version, so not a recommendation for this Windows-only setup. Official source repository unknown; source/security not audited.",
    "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: not for this setup: Hopper has no Windows version (official FAQ https://www.hopperapp.com/faq.html), so there is nothing to install on Windows or Android. Closed source; if ever used elsewhere, install only from hopperapp.com and open only samples you are allowed to analyse. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. UNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary disassembler. Official FAQ says no Windows version, so not a recommendation for this Windows-only setup. Official source repository unknown; source/security not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nUNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary disassembler. Official FAQ says no Windows version, so not a recommendation for this Windows-only setup. Official source repository unknown; source/security not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.",
    "Last checked": "2026-12-09"
   },
   {
@@ -5718,16 +5718,16 @@
    "Type": "skill",
    "Category": "generating videos",
    "Official URL": "https://github.com/iart-ai/javascript-animation-skills",
-   "GitHub repo": "https://github.com/iart-ai/javascript-animation-skills @ 060f746 (MIT)",
+   "GitHub repo": "https://github.com/iart-ai/javascript-animation-skills @ 096fc18 (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-12)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.",
-   "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: read it on GitHub first (https://github.com/iart-ai/javascript-animation-skills @ 060f746); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\\.claude\\\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
-   "Last checked": "2026-12-09"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @096fc18 (2026-12-17): two skills and 4 Node scripts; no hooks, telemetry, keys or network calls of their own (the plugin ships only plugin.json). render.mjs opens your local HTML in headless Chrome via playwright-core and pipes frames to ffmpeg (scripts/render.mjs:41-88). Fixes: SKILL.md:91 says npm i playwright-core with no version, so pin 1.66.0; the README installs with npx skills add (latest), so clone the pinned commit.",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows, Node 18+, ffmpeg, Chrome): git clone https://github.com/iart-ai/javascript-animation-skills, git checkout 096fc18, copy skills\\\\javascript-animation and skills\\\\soundtrack into one project's .claude\\\\skills\\. In that project: npm install --save-exact playwright-core@1.66.0. Render only pages you made. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pins: npx skills add iart-ai/javascript-animation-skills (or /plugin marketplace add), then npm i playwright-core.",
+   "Install notes": "Reviewed @096fc18 (Claude, 2026-12-17): use the Safe install. Short canvas animations drawn in code with a Web Audio score, rendered to MP4.",
+   "Last checked": "2026-12-17"
   },
   {
    "Name": "JEB Decompiler",
@@ -5742,7 +5742,7 @@
    "Safety reason": "Proprietary desktop decompiler with Android-analysis modules, not an Android phone app. Official source repository unknown; source/security and REA adapter behavior not audited.",
    "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: Windows: install only from the official site https://www.pnfsoftware.com/jeb/, in a VM or Windows Sandbox with no keys or personal files, and open only APKs you are allowed to analyse. Closed source; the REA adapter for it is unreviewed, so do not connect it to an agent. Paid licence (see Price). Android: no (desktop tool). Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. UNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary desktop decompiler with Android-analysis modules, not an Android phone app. Official source repository unknown; source/security and REA adapter behavior not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nUNREVIEWED: source not available; do not install without showing the Safety reason and obtaining user approval. Proprietary desktop decompiler with Android-analysis modules, not an Android phone app. Official source repository unknown; source/security and REA adapter behavior not audited. No installer, script or executable fetched/run. Named as an REA provider in the article, not separately tested.",
    "Last checked": "2026-11-17"
   },
   {
@@ -9326,7 +9326,7 @@
    "Safety reason": "Not code-reviewed for safety. Verified @1765865: components install with npx shadcn@latest add @remocn/<name>, which fetches JSON from remocn.dev/r/<name>.json (remocn.dev docs), so you get what the site serves at that moment, not a pinned commit; server.json describes a hosted Remotion MCP at remocn.dev; the repo's own package.json postinstall (fumadocs-mdx) only runs if you build the site.",
    "Safe install": "Unreviewed: contain it: copy one component's source from the GitHub repo at 1765865 into a sandbox Remotion project instead of using the shadcn CLI, read it before use, skip the hosted MCP, no API keys. Get a review before real use.",
    "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing. Remotion projects: npx shadcn@latest add @remocn/<name> (remocn.dev docs).",
+   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nRemotion projects: npx shadcn@latest add @remocn/<name> (remocn.dev docs).",
    "Last checked": "2026-12-09"
   },
   {

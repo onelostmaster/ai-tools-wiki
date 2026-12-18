@@ -405,6 +405,7 @@ claude plugin install mattpocock-skills@claude-plugins-official (README.md:35).
 npm install gsap
 - [gstack](tools/gstack.md): YOLO (your own risk): skips both switches and the CLAUDE.md rule.
 Run the README one-liner as written.
+- [guiji-marble-video (10291124jcjc-dotcom)](tools/guiji-marble-video-10291124jcjc-dotcom.md): YOLO (your own risk): skips the date bound: python -m pip install -r requirements.txt into your main Python.
 - [Habitat Lab (Meta)](tools/habitat-lab-meta.md): YOLO (your own risk): skips the fresh env and the version pin.
 conda install habitat-sim withbullet -c conda-forge -c aihabitat && pip install habitat-lab
 - [halfsize (YKLovePython)](tools/halfsize-yklovepython.md): YOLO (your own risk): skips the clone and your own FFmpeg: npx halfsize@latest video.mp4 --to 20mb (npm also downloads ffmpeg-static's prebuilt FFmpeg).
@@ -463,6 +464,7 @@ npx impeccable install with defaults.
 - [Isaac Lab (NVIDIA)](tools/isaac-lab-nvidia.md): YOLO (your own risk): skips the pinned commit, the lockfile flag, the greetings switch and the Newton-only choice. Windows: the docs' irm https://astral.sh/uv/install.ps1 | iex, clone main, uv run --extra isaacsim isaaclab train --rl_library rsl_rl --task Isaac-Cartpole-Direct (pulls NVIDIA's closed Isaac Sim 6.2 from pypi.nvidia.com).
 - [jadx](tools/jadx.md): YOLO (your own risk): skips turning off the update check (the GUI keeps contacting GitHub).
 Unzip the latest jadx-gui release and run it.
+- [javascript-animation-skills (iart-ai)](tools/javascript-animation-skills-iart-ai.md): YOLO (your own risk): skips the pins: npx skills add iart-ai/javascript-animation-skills (or /plugin marketplace add), then npm i playwright-core.
 - [Jev (TypeSafe)](tools/jev-typesafe.md): YOLO (your own risk): skips the pin and the data rule.
 Install from the marketplace and send anything.
 - [jmdict-simplified + kanjium](tools/jmdict-simplified-kanjium.md): YOLO (your own risk): skips the hash check and commit pin: download the latest jmdict-eng release zip and git clone https://github.com/mifunetoshiro/kanjium (latest), npm install @scriptin/jmdict-simplified-loader.

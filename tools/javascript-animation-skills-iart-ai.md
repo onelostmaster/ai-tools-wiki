@@ -3,27 +3,25 @@
 - **Type:** skill
 - **Category:** generating videos
 - **Official URL:** https://github.com/iart-ai/javascript-animation-skills
-- **GitHub repo:** https://github.com/iart-ai/javascript-animation-skills @ 060f746 (MIT)
+- **GitHub repo:** https://github.com/iart-ai/javascript-animation-skills @ 096fc18 (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-12)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-12-09
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-17
 
 ## Safety reason
 
-Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.
+Claude code read @096fc18 (2026-12-17): two skills and 4 Node scripts; no hooks, telemetry, keys or network calls of their own (the plugin ships only plugin.json). render.mjs opens your local HTML in headless Chrome via playwright-core and pipes frames to ffmpeg (scripts/render.mjs:41-88). Fixes: SKILL.md:91 says npm i playwright-core with no version, so pin 1.66.0; the README installs with npx skills add (latest), so clone the pinned commit.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/iart-ai/javascript-animation-skills @ 060f746); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code (Windows, Node 18+, ffmpeg, Chrome): git clone https://github.com/iart-ai/javascript-animation-skills, git checkout 096fc18, copy skills\\javascript-animation and skills\\soundtrack into one project's .claude\\skills\. In that project: npm install --save-exact playwright-core@1.66.0. Render only pages you made. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pins: npx skills add iart-ai/javascript-animation-skills (or /plugin marketplace add), then npm i playwright-core.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @096fc18 (Claude, 2026-12-17): use the Safe install. Short canvas animations drawn in code with a Web Audio score, rendered to MP4.

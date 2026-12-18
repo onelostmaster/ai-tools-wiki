@@ -590,7 +590,7 @@
 | [GPT Image](tools/gpt-image.md) | Skip | safe |
 | [Granola (connector)](tools/granola-connector.md) | Skip | safe |
 | [gstack](tools/gstack.md) | Skip | safe |
-| [guiji-marble-video (10291124jcjc-dotcom)](tools/guiji-marble-video-10291124jcjc-dotcom.md) | Skip | unreviewed |
+| [guiji-marble-video (10291124jcjc-dotcom)](tools/guiji-marble-video-10291124jcjc-dotcom.md) | Skip | safe |
 | [halfsize (YKLovePython)](tools/halfsize-yklovepython.md) | Skip | safe |
 | [Hermes Watch (bruceleroyjr/hermes-watch)](tools/hermes-watch-bruceleroyjr-hermes-watch.md) | Skip | unreviewed |
 | [HibAi-Editing-Studio (HibaBenzahra)](tools/hibai-editing-studio-hibabenzahra.md) | Skip | unreviewed |
@@ -603,7 +603,7 @@
 | [IconPark (ByteDance; archived)](tools/iconpark-bytedance-archived.md) | Skip | safe |
 | [impeccable](tools/impeccable.md) | Skip | safe |
 | [in-your-own-words (Cursor pstack)](tools/in-your-own-words-cursor-pstack.md) | Skip | safe |
-| [javascript-animation-skills (iart-ai)](tools/javascript-animation-skills-iart-ai.md) | Skip | unreviewed |
+| [javascript-animation-skills (iart-ai)](tools/javascript-animation-skills-iart-ai.md) | Skip | safe |
 | [Jisho MCP](tools/jisho-mcp.md) | Skip | unreviewed |
 | [juzu (syydaniel)](tools/juzu-syydaniel.md) | Skip | safe |
 | [Kanban Motion (Kanban Studios)](tools/kanban-motion-kanban-studios.md) | Skip | unreviewed |
