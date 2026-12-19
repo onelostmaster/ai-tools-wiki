@@ -444,6 +444,7 @@ Install latest and let the skill post feedback after every render.
 - [hyperframes-video-polish (rocksstarcode)](tools/hyperframes-video-polish-rocksstarcode.md): YOLO (your own risk): skips the pin and telemetry switch: npx skills add rocksstarcode/hyperframes-video-polish.
 - [Hypothesi Tauri MCP (mcp-server-tauri)](tools/hypothesi-tauri-mcp-mcp-server-tauri.md): YOLO (your own risk): skips the version pins, the debug-only guard and the [localhost](http://localhost) bind.
 npx -y @a1st/aix add mcp tauri --command 'npx @hypothesi/tauri-mcp-server' --user, then cargo add tauri-plugin-mcp-bridge and .plugin(tauri_plugin_mcp_bridge::init())
+- [hypr-video-skills (superyhee)](tools/hypr-video-skills-superyhee.md): YOLO (your own risk): skips the pin and the folder rule: npx hypr-video-cli (latest) as SKILL.md says, from anywhere.
 - [icm-architect (ICM workspace skill)](tools/icm-architect-icm-workspace-skill.md): YOLO (your own risk): skips the commit pin, the viz.py removal and the git-tracked rule.
 git clone https://github.com/RinDig/icm-architect ~/.claude/skills/icm-architect
 - [IconPark (ByteDance; archived)](tools/iconpark-bytedance-archived.md): YOLO (your own risk): skips the pin.

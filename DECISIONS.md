@@ -599,7 +599,7 @@
 | [html-to-mp4 (Universaljojo)](tools/html-to-mp4-universaljojo.md) | Skip | safe |
 | [HyperFrames](tools/hyperframes.md) | Skip | safe |
 | [hyperframes-video-polish (rocksstarcode)](tools/hyperframes-video-polish-rocksstarcode.md) | Skip | safe |
-| [hypr-video-skills (superyhee)](tools/hypr-video-skills-superyhee.md) | Skip | unreviewed |
+| [hypr-video-skills (superyhee)](tools/hypr-video-skills-superyhee.md) | Skip | safe |
 | [IconPark (ByteDance; archived)](tools/iconpark-bytedance-archived.md) | Skip | safe |
 | [impeccable](tools/impeccable.md) | Skip | safe |
 | [in-your-own-words (Cursor pstack)](tools/in-your-own-words-cursor-pstack.md) | Skip | safe |
