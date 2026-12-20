@@ -606,7 +606,7 @@
 | [javascript-animation-skills (iart-ai)](tools/javascript-animation-skills-iart-ai.md) | Skip | safe |
 | [Jisho MCP](tools/jisho-mcp.md) | Skip | unreviewed |
 | [juzu (syydaniel)](tools/juzu-syydaniel.md) | Skip | safe |
-| [Kanban Motion (Kanban Studios)](tools/kanban-motion-kanban-studios.md) | Skip | unreviewed |
+| [Kanban Motion (Kanban Studios)](tools/kanban-motion-kanban-studios.md) | Skip | safe |
 | [KapeCut (BrewedOps)](tools/kapecut-brewedops.md) | Skip | unreviewed |
 | [keeran.ai skills (kjagsadvisors)](tools/keeran-ai-skills-kjagsadvisors.md) | Skip | unreviewed |
 | [lanshu-animated-architecture-diagram (cclank)](tools/lanshu-animated-architecture-diagram-cclank.md) | Skip | safe |

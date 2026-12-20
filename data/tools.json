@@ -5865,13 +5865,13 @@
    "GitHub repo": "https://github.com/4waiz/kanban-motion @ 443d5db (MIT code; studio marks and example projects excluded)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-25)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. README: /plugin install kanban-motion@kanban-motion then npm install --prefix ~/.claude/skills/kanban-motion/scripts; needs Node 18+, ffmpeg with libx264 and uv, which installs the Python audio tools on first use. LICENSE is MIT; the Kanban Studios name/logo and the example projects in examples/ are not covered. Bundled sound effects CC0. Repo, license and latest commit confirmed from github.com metadata, 2026-11-25.",
-   "Safe install": "Unreviewed: contain it: clone at the pinned commit 443d5db inside a devcontainer or sandbox, npm install there, no API keys (it needs none), network on only for npm and the first uv download; do not reuse anything from examples/. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: /plugin install kanban-motion@kanban-motion, then npm install --prefix ~/.claude/skills/kanban-motion/scripts (README).",
-   "Last checked": "2026-11-25"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @443d5db (2026-12-19): no hooks, keys or telemetry; render.mjs serves the reel on 127.0.0.1 with a path guard (scripts/render.mjs:50-60). Fixes: voiceover.py fetches the 340 MB Kokoro model with no checksum (voiceover.py:44,66), so use --engine system; uv scripts set only lower bounds (voiceover.py:4, align.py:4), so add --exclude-newer; npm install --prefix runs scripts, so use npm ci --ignore-scripts.",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows, Node 18+, Chrome or Edge, ffmpeg, uv): git clone https://github.com/4waiz/kanban-motion, git checkout 443d5db, copy skills\\\\kanban-motion to one project's .claude\\\\skills\\. Once: npm ci --prefix <skill-dir>\\\\scripts --ignore-scripts. Run every audio script as uv run --exclude-newer 2026-10-25 <script>.py, and voiceover.py with --engine system (Windows voice, no model download). Do not reuse examples\\. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the fixes: /plugin marketplace add 4waiz/kanban-motion, npm install --prefix scripts, uv run with the newest packages, and the Kokoro model download.",
+   "Install notes": "Reviewed @443d5db (Claude, 2026-12-19): use the Safe install. Motion-graphics launch videos and explainers as code, synced word by word to a voiceover, with music and a mastered mix.",
+   "Last checked": "2026-12-19"
   },
   {
    "Name": "KanjiVG",

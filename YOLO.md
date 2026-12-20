@@ -473,6 +473,7 @@ Install from the marketplace and send anything.
 The README one-line plugin command (latest commit, and the repo has no marketplace file).
 - [juzu (syydaniel)](tools/juzu-syydaniel.md): YOLO (your own risk): skips --no-npm and the date bound: juzu new runs npm install, and pip install -r scripts/copy/requirements.txt takes the newest numpy and torch.
 - [kamiya-codec](tools/kamiya-codec.md): YOLO (your own risk): skips the version pin and integrity check: npm install kamiya-codec (latest).
+- [Kanban Motion (Kanban Studios)](tools/kanban-motion-kanban-studios.md): YOLO (your own risk): skips the fixes: /plugin marketplace add 4waiz/kanban-motion, npm install --prefix scripts, uv run with the newest packages, and the Kokoro model download.
 - [KanjiVG](tools/kanjivg.md): YOLO (your own risk): skips the SHA-256 check and the parser setting. git clone https://github.com/KanjiVG/kanjivg and point the app at the kanji/ folder (README).
 - [Kapso agent skills](tools/kapso-agent-skills.md): YOLO (your own risk): skips the commit pin and folder copy.
 npx skills add gokapso/agent-skills (unpinned installer, follows main).
