@@ -616,9 +616,9 @@
 | [Letta Code (letta-ai)](tools/letta-code-letta-ai.md) | Skip | safe |
 | [line-art-animation (JDhruv14)](tools/line-art-animation-jdhruv14.md) | Skip | unreviewed |
 | [Lots of Sounds (lotsofsounds)](tools/lots-of-sounds-lotsofsounds.md) | Skip | safe |
-| [lyric-mv-kit (archerzjp-dev)](tools/lyric-mv-kit-archerzjp-dev.md) | Skip | unreviewed |
+| [lyric-mv-kit (archerzjp-dev)](tools/lyric-mv-kit-archerzjp-dev.md) | Skip | safe |
 | [magpie (yetone)](tools/magpie-yetone.md) | Skip | unreviewed |
-| [manimate (bassimeledath)](tools/manimate-bassimeledath.md) | Skip | unreviewed |
+| [manimate (bassimeledath)](tools/manimate-bassimeledath.md) | Skip | safe |
 | [map-story-animation (treyscalez, Claude Maxxing)](tools/map-story-animation-treyscalez-claude-maxxing.md) | Skip | safe |
 | [maquina-cortes-gta (pedroxcardoso)](tools/maquina-cortes-gta-pedroxcardoso.md) | Skip | unreviewed |
 | [Memory plugins (memory-agent, memory-toolkit and others)](tools/memory-plugins-memory-agent-memory-toolkit-and-others.md) | Skip | unreviewed |
@@ -630,7 +630,7 @@
 | [motion-graphics (Barty-Bart)](tools/motion-graphics-barty-bart.md) | Skip | safe |
 | [motion-palette-15 (liuhaisi2026212-maker)](tools/motion-palette-15-liuhaisi2026212-maker.md) | Skip | unreviewed |
 | [motion-promo-reels (david-d2c2)](tools/motion-promo-reels-david-d2c2.md) | Skip | unreviewed |
-| [motion-reel (10291124jcjc-dotcom)](tools/motion-reel-10291124jcjc-dotcom.md) | Skip | unreviewed |
+| [motion-reel (10291124jcjc-dotcom)](tools/motion-reel-10291124jcjc-dotcom.md) | Skip | safe |
 | [motion-ui-videos (dauletbekalim)](tools/motion-ui-videos-dauletbekalim.md) | Skip | unreviewed |
 | [motion-use (leeguooooo)](tools/motion-use-leeguooooo.md) | Skip | unreviewed |
 | [motionite (nxrskyaa)](tools/motionite-nxrskyaa.md) | Skip | unreviewed |

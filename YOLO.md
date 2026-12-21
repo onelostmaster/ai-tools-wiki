@@ -520,6 +520,7 @@ Run the evaluation scripts on the host as the README shows.
 npm install github:pajama-studio/lowpoly-tree-generator.
 - [LTX-Video (Lightricks)](tools/ltx-video-lightricks.md): YOLO (your own risk): skips the commit pin and the enhance_prompt-off rule.
 Windows: pip install -e .[inference] from the latest clone and use enhance_prompt; the prompt-enhancer model's remote code runs on your PC.
+- [lyric-mv-kit (archerzjp-dev)](tools/lyric-mv-kit-archerzjp-dev.md): YOLO (your own risk): skips the pins and the telemetry switch: bash install.sh, then npx hyperframes (latest) with gsap from the CDN.
 - [Magnitude local inference engine (magnitudedev)](tools/magnitude-local-inference-engine-magnitudedev.md): YOLO (your own risk): skips the installer route, auto-update off and localhost-only.
 irm https://magnitude.dev/install.ps1 | iex (README.md:38), leave updates on, expose the server to other devices.
 - [make-interfaces-feel-better (jakubkrehel)](tools/make-interfaces-feel-better-jakubkrehel.md): YOLO (your own risk): skips the pinned commit: npx skills add jakubkrehel/make-interfaces-feel-better.
@@ -529,6 +530,7 @@ npx -y make-sfx-mcp (README), newest npm version on every start.
 pip install manim
 - [manim-skill](tools/manim-skill.md): YOLO (your own risk): skips the commit pin and venv.
 git clone https://github.com/Yusuke710/manim-skill and install the README packages globally (README:15-22).
+- [manimate (bassimeledath)](tools/manimate-bassimeledath.md): YOLO (your own risk): skips the pins: npx @bassimeledath/manimate (its postinstall links the skill into every agent folder) and pip install manim.
 - [ManiSkill](tools/maniskill.md): YOLO (your own risk): skips the separate venv, version pin and asset folder: pip install --upgrade mani_skill torch (README.md:34-36) into your main Python, assets in ~/.maniskill.
 - [map-story-animation (treyscalez, Claude Maxxing)](tools/map-story-animation-treyscalez-claude-maxxing.md): YOLO (your own risk): skips the pinned copy, bundled fonts and pinned packages.
 Download map-story-animation.zip from trey-masterclass.netlify.app and upload it in claude.ai Customize > Skills.
@@ -576,6 +578,7 @@ npm install motion (README.md:16; latest version).
 - [motion-director (sharbelxyz)](tools/motion-director-sharbelxyz.md): YOLO (your own risk): skips the pinned commit, the one-agent copy and the WSL fix. Inside WSL or Linux: curl -fsSL https://raw.githubusercontent.com/sharbelxyz/motion-director/main/install.sh | bash (README.md:26; installs the moving main branch into every agent folder it finds), then say "set up motion director" to your agent.
 - [motion-explainer (Marwanenoudouar10)](tools/motion-explainer-marwanenoudouar10.md): YOLO (your own risk): skips the pinned commit and the saved lockfile. In WSL2: git clone https://github.com/Marwanenoudouar10/motion-explainer ~/.claude/skills/motion-explainer, then ask Claude Code for an explainer video and let it run npm install in each new project.
 - [motion-graphics (Barty-Bart)](tools/motion-graphics-barty-bart.md): YOLO (your own risk): skips the pinned commit, the venv, the version pins and the Mixkit rule. README: npx skills add Barty-Bart/motion-graphics, then run motion-broll/scripts/setup.sh (pip --user or --break-system-packages numpy, latest playwright) and the skills' own pip and npm lines.
+- [motion-reel (10291124jcjc-dotcom)](tools/motion-reel-10291124jcjc-dotcom.md): YOLO (your own risk): skips the date bound and the project folder: git clone into ~/.claude/skills and pip install playwright numpy scipy pillow.
 - [motionboard](tools/motionboard.md): YOLO (your own risk): skips the commit pin and the no-keys render folder.
 /plugin marketplace add krisyangdev/motionboard then /plugin install motionboard@motionboard, or npx skills add krisyangdev/motionboard (README), at HEAD.
 - [motionbrief (YahyaLendani/motionbrief-claude-skills)](tools/motionbrief-yahyalendani-motionbrief-claude-skills.md): YOLO (your own risk): skips the commit pin.

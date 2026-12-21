@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/bassimeledath/manimate @ 9cb280b (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-13)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-20
 
 ## Safety reason
 
-Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-13.
+Claude code read @9cb280b (2026-12-20): a Manim skill whose scripts only call manim, python3 and ffmpeg (scripts/render.sh); no network, keys or telemetry. Fixes: the npm route runs a postinstall (package.json:20, bin/postinstall.js:7) that symlinks the package into ~/.claude, ~/.codex and ~/.agents skills (bin/install.sh:11-35), so clone into one project instead; SKILL.md:78 says pip install manim with no version, so pin manim 0.22.1.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/bassimeledath/manimate @ 9cb280b); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code (Windows, Python 3.10+, ffmpeg): git clone https://github.com/bassimeledath/manimate, git checkout 9cb280b, copy it to one project's .claude\\skills\\manimate\\ (not the npm or npx route). In a venv: pip install manim==0.22.1. LaTeX is optional. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pins: npx @bassimeledath/manimate (its postinstall links the skill into every agent folder) and pip install manim.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @9cb280b (Claude, 2026-12-20): use the Safe install. Turns a plain-language request into a Manim explainer animation (MP4, or GIF on request).

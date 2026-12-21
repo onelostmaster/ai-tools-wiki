@@ -6425,13 +6425,13 @@
    "GitHub repo": "https://github.com/archerzjp-dev/lyric-mv-kit @ 18f5e6e (MIT code; docs under LICENSE-docs.md)",
    "Price": "Free on GitHub, MIT for code (LICENSE file, checked 2026-11-21); Suno songs for commercial use need a paid Suno plan per the README (check suno.com)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. README (18f5e6e) line 33/92: install.sh copies the skill and starter into ~/.claude/skills/ (all projects); line 17: npx hyperframes is fetched on demand. Unverified: install.sh, starter/tools/*.mjs and demo-audio.sh -> Contain: no install.sh, copy the skill into one project, pin hyperframes, no keys. Checked 2026-11-21.",
-   "Safe install": "Unreviewed: contain it: clone into a separate project folder on Windows, git checkout 18f5e6e, don't run install.sh (it targets all projects and is bash); copy skill/lyric-mv-director into that project's .claude\\\\skills\\\\ by hand, run starter tools only after reading them, use a pinned hyperframes version instead of bare npx hyperframes, add no API keys. Get a review before real use.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nContain it: clone into a separate project folder on Windows, git checkout 18f5e6e, don't run install.sh (it targets all projects and is bash); copy skill/lyric-mv-director into that project's .claude\\\\skills\\\\ by hand, run starter tools only after reading them, use a pinned hyperframes version instead of bare npx hyperframes, add no API keys.",
-   "Last checked": "2026-11-21"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @18f5e6e (2026-12-20): a director skill plus a HyperFrames starter; install.sh only copies into its own skill folder (install.sh:7-16). Fixes: render.md:12-15 runs npx hyperframes with no version, so pin 0.10.58; HyperFrames telemetry goes off with HYPERFRAMES_NO_TELEMETRY=1 and DO_NOT_TRACK=1 (HyperFrames telemetry/policy.ts:6-32); starter/index.html:7 loads gsap 3.15.0 from jsDelivr, so serve a local copy.",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows, Node 20+, Chrome, ffmpeg): git clone https://github.com/archerzjp-dev/lyric-mv-kit, git checkout 18f5e6e, copy skill\\\\lyric-mv-director and starter\\\\ into one project (skip install.sh). In that project: npm install --save-exact hyperframes@0.10.58 gsap@3.15.0, point the gsap script tag in index.html at node_modules\\\\gsap\\\\dist\\\\gsap.min.js, run npx --no-install hyperframes, and set HYPERFRAMES_NO_TELEMETRY=1 and DO_NOT_TRACK=1 in your user environment. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pins and the telemetry switch: bash install.sh, then npx hyperframes (latest) with gsap from the CDN.",
+   "Install notes": "Reviewed @18f5e6e (Claude, 2026-12-20): use the Safe install. Turns a song (WAV) and its lyrics into a lyric music video with HyperFrames.",
+   "Last checked": "2026-12-20"
   },
   {
    "Name": "Magnitude local inference engine (magnitudedev)",
@@ -6537,13 +6537,13 @@
    "GitHub repo": "https://github.com/bassimeledath/manimate @ 9cb280b (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-13)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-13.",
-   "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: read it on GitHub first (https://github.com/bassimeledath/manimate @ 9cb280b); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\\.claude\\\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
-   "Last checked": "2026-11-17"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @9cb280b (2026-12-20): a Manim skill whose scripts only call manim, python3 and ffmpeg (scripts/render.sh); no network, keys or telemetry. Fixes: the npm route runs a postinstall (package.json:20, bin/postinstall.js:7) that symlinks the package into ~/.claude, ~/.codex and ~/.agents skills (bin/install.sh:11-35), so clone into one project instead; SKILL.md:78 says pip install manim with no version, so pin manim 0.22.1.",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows, Python 3.10+, ffmpeg): git clone https://github.com/bassimeledath/manimate, git checkout 9cb280b, copy it to one project's .claude\\\\skills\\\\manimate\\\\ (not the npm or npx route). In a venv: pip install manim==0.22.1. LaTeX is optional. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the pins: npx @bassimeledath/manimate (its postinstall links the skill into every agent folder) and pip install manim.",
+   "Install notes": "Reviewed @9cb280b (Claude, 2026-12-20): use the Safe install. Turns a plain-language request into a Manim explainer animation (MP4, or GIF on request).",
+   "Last checked": "2026-12-20"
   },
   {
    "Name": "ManiSkill",
@@ -7193,13 +7193,13 @@
    "GitHub repo": "https://github.com/10291124jcjc-dotcom/motion-reel @ be8912b (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-12)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.",
-   "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: read it on GitHub first (https://github.com/10291124jcjc-dotcom/motion-reel @ be8912b); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\\.claude\\\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
-   "Last checked": "2026-11-17"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @be8912b (2026-12-20): renders a local HTML reel with Playwright and pipes frames to ffmpeg (scripts/render.py:30-33,111); the other scripts call only ffmpeg, numpy, scipy and PIL; no network, keys or telemetry. Fixes: SKILL.md:21 and README.md:50 install playwright, numpy, scipy and pillow with no versions, so add a date bound; README.md:40 clones into the global skills folder, so put it in one project.",
+   "Safe install": "Safe install (fixes applied): Claude Code (Windows, Python 3.10+, ffmpeg, Chrome or Edge): git clone https://github.com/10291124jcjc-dotcom/motion-reel, git checkout be8912b, copy it to one project's .claude\\\\skills\\\\motion-reel\\. In a venv: uv pip install --exclude-newer 2026-10-01 playwright numpy scipy pillow. Render only reels you made. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the date bound and the project folder: git clone into ~/.claude/skills and pip install playwright numpy scipy pillow.",
+   "Install notes": "Reviewed @be8912b (Claude, 2026-12-20): use the Safe install. Builds short motion-design promo reels in HTML with synthesized audio and renders them to MP4.",
+   "Last checked": "2026-12-20"
   },
   {
    "Name": "motion-ui-videos (dauletbekalim)",
