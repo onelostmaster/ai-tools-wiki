@@ -360,6 +360,7 @@
 | [promptfoo](tools/promptfoo.md) | Try | safe |
 | [PyBullet (Bullet Physics)](tools/pybullet-bullet-physics.md) | Try | safe |
 | [pysubs2](tools/pysubs2.md) | Try | safe |
+| [QMD (Tobi Lutke local docs search)](tools/qmd-tobi-lutke-local-docs-search.md) | Try | safe |
 | [r2ai](tools/r2ai.md) | Try | safe |
 | [RAD Debugger (Epic Games)](tools/rad-debugger-epic-games.md) | Try | safe |
 | [radare2](tools/radare2.md) | Try | safe |
@@ -372,6 +373,7 @@
 | [rembg](tools/rembg.md) | Try | safe |
 | [Remotion Motion Graphics Skills](tools/remotion-motion-graphics-skills.md) | Try | safe |
 | [ReVa (reverse-engineering-assistant)](tools/reva-reverse-engineering-assistant.md) | Try | safe |
+| [Reverse API Engineer (kalil0321)](tools/reverse-api-engineer-kalil0321.md) | Try | safe |
 | [Rhubarb Lip Sync](tools/rhubarb-lip-sync.md) | Try | safe |
 | [rizin](tools/rizin.md) | Try | safe |
 | [roadmap-skill (shiquda)](tools/roadmap-skill-shiquda.md) | Try | safe |
@@ -492,16 +494,20 @@
 | [agent-screenplay (gmpetrov)](tools/agent-screenplay-gmpetrov.md) | Skip | safe |
 | [AgenticSeek](tools/agenticseek.md) | Skip | safe |
 | [agents-video-editing-skills (iamaanahmad)](tools/agents-video-editing-skills-iamaanahmad.md) | Skip | safe |
+| [AgentTeams (agentscope-ai)](tools/agentteams-agentscope-ai.md) | Skip | unreviewed |
 | [Agnes Harness (AgnesAI)](tools/agnes-harness-agnesai.md) | Skip | unreviewed |
+| [AI Native Callcenter](tools/ai-native-callcenter.md) | Skip | unreviewed |
 | [aipacking (zhouyuechuan2025-ui)](tools/aipacking-zhouyuechuan2025-ui.md) | Skip | safe |
 | [AiSOC (beenuar/AiSOC)](tools/aisoc-beenuar-aisoc.md) | Skip | safe |
 | [aitmpl hooks (65 hook recipes, Claude Code Templates)](tools/aitmpl-hooks-65-hook-recipes-claude-code-templates.md) | Skip | safe |
 | [aitmpl loops (18 /loop recipes, Claude Code Templates)](tools/aitmpl-loops-18-loop-recipes-claude-code-templates.md) | Skip | safe |
 | [Amazon Ergo (open-weights model)](tools/amazon-ergo-open-weights-model.md) | Skip | unreviewed |
 | [animation-styles (deenukhan)](tools/animation-styles-deenukhan.md) | Skip | safe |
+| [Anyone3D (portrait to rigged Blender head)](tools/anyone3d-portrait-to-rigged-blender-head.md) | Skip | safe |
 | [app-3d-video-skill (huypham85)](tools/app-3d-video-skill-huypham85.md) | Skip | safe |
 | [app-launch-video (renthelautomations)](tools/app-launch-video-renthelautomations.md) | Skip | safe |
 | [AppFlowy](tools/appflowy.md) | Skip | safe |
+| [Ardia browser](tools/ardia-browser.md) | Skip | unreviewed |
 | [Aria (Abhinav-murugan1)](tools/aria-abhinav-murugan1.md) | Skip | safe |
 | [arjun988 blender-skills (94 Blender skills)](tools/arjun988-blender-skills-94-blender-skills.md) | Skip | unreviewed |
 | [AutoGen (Microsoft)](tools/autogen-microsoft.md) | Skip | caution |
@@ -510,7 +516,9 @@
 | [Bark (Suno)](tools/bark-suno.md) | Skip | caution |
 | [Bifrost AI gateway (Maxim)](tools/bifrost-ai-gateway-maxim.md) | Skip | unreviewed |
 | [Blender skills (EL4CTEO)](tools/blender-skills-el4cteo.md) | Skip | safe |
+| [blender-anything (phone video to Blender room)](tools/blender-anything-phone-video-to-blender-room.md) | Skip | safe |
 | [blueprint-animation (moguzbulbul)](tools/blueprint-animation-moguzbulbul.md) | Skip | safe |
+| [Bob (3D engine for agents, Bndrwe)](tools/bob-3d-engine-for-agents-bndrwe.md) | Skip | unreviewed |
 | [Booking.com connector](tools/booking-com-connector.md) | Skip | safe |
 | [boring-marketing-skills](tools/boring-marketing-skills.md) | Skip | unreviewed |
 | [brief2mp4 (qualixar)](tools/brief2mp4-qualixar.md) | Skip | safe |
@@ -523,6 +531,7 @@
 | [cartoon-skill (artemiimillier)](tools/cartoon-skill-artemiimillier.md) | Skip | caution |
 | [caveman](tools/caveman.md) | Skip | safe |
 | [cc-arcade (terminal games mod)](tools/cc-arcade-terminal-games-mod.md) | Skip | safe |
+| [cc-desk-tunnel](tools/cc-desk-tunnel.md) | Skip | unreviewed |
 | [ChatGPT Dots (OpenAI)](tools/chatgpt-dots-openai.md) | Skip | unreviewed |
 | [chatgpt-gif-cinema (antropos17)](tools/chatgpt-gif-cinema-antropos17.md) | Skip | safe |
 | [cinecode (zakariaf)](tools/cinecode-zakariaf.md) | Skip | safe |
@@ -547,8 +556,11 @@
 | [claude-video-kit (runesleo)](tools/claude-video-kit-runesleo.md) | Skip | safe |
 | [claude-video-watch (marques-hue)](tools/claude-video-watch-marques-hue.md) | Skip | safe |
 | [claude-virality-skill (Ootto)](tools/claude-virality-skill-ootto.md) | Skip | safe |
+| [Claudian (Claude Code inside Obsidian)](tools/claudian-claude-code-inside-obsidian.md) | Skip | safe |
 | [ClipIt (shasshhaank)](tools/clipit-shasshhaank.md) | Skip | safe |
 | [ClipUGC CLI (clipugc)](tools/clipugc-cli-clipugc.md) | Skip | safe |
+| [CloakBrowser (stealth Chromium)](tools/cloakbrowser-stealth-chromium.md) | Skip | unreviewed |
+| [Cloudflare OS (agent workspace)](tools/cloudflare-os-agent-workspace.md) | Skip | unreviewed |
 | [Codewhale (Rust coding agent)](tools/codewhale-rust-coding-agent.md) | Skip | unreviewed |
 | [Codex plugin for Claude Code](tools/codex-plugin-for-claude-code.md) | Skip | safe |
 | [codex-host (multi-agent coding GUI)](tools/codex-host-multi-agent-coding-gui.md) | Skip | unreviewed |
@@ -563,8 +575,12 @@
 | [CutVoke (frankShan001)](tools/cutvoke-frankshan001.md) | Skip | unreviewed |
 | [Decepticon (red-team agent)](tools/decepticon-red-team-agent.md) | Skip | unreviewed |
 | [DeepSeek-V4.1-Flash Uncensored GGUF (AtomicChat)](tools/deepseek-v4-1-flash-uncensored-gguf-atomicchat.md) | Skip | unreviewed |
+| [DeskDive (lymvista)](tools/deskdive-lymvista.md) | Skip | unreviewed |
+| [Deva (chat agent assistant)](tools/deva-chat-agent-assistant.md) | Skip | unreviewed |
+| [Dify (langgenius)](tools/dify-langgenius.md) | Skip | unreviewed |
 | [dontbemichael (multi-agent office)](tools/dontbemichael-multi-agent-office.md) | Skip | unreviewed |
 | [dramacanvas-ai-filmmaking-mcp (echoD886)](tools/dramacanvas-ai-filmmaking-mcp-echod886.md) | Skip | safe |
+| [DroidPod (Android phone as MCP server)](tools/droidpod-android-phone-as-mcp-server.md) | Skip | safe |
 | [dsh-remotion (STARDUSTLC666)](tools/dsh-remotion-stardustlc666.md) | Skip | unreviewed |
 | [ecommerce-video-skills (iart-ai)](tools/ecommerce-video-skills-iart-ai.md) | Skip | safe |
 | [effectcraft-motion-skills (kasfulk)](tools/effectcraft-motion-skills-kasfulk.md) | Skip | caution |
@@ -582,7 +598,9 @@
 | [FlashProve (Anthropic)](tools/flashprove-anthropic.md) | Skip | safe |
 | [foldline (alireza12t)](tools/foldline-alireza12t.md) | Skip | unreviewed |
 | [foleykit (rudqlsdla)](tools/foleykit-rudqlsdla.md) | Skip | safe |
+| [Freefall (voice and screen agent)](tools/freefall-voice-and-screen-agent.md) | Skip | safe |
 | [gary-pixel-diary (garycaogan)](tools/gary-pixel-diary-garycaogan.md) | Skip | safe |
+| [gcx (Grafana CLI)](tools/gcx-grafana-cli.md) | Skip | unreviewed |
 | [genanki / Anki MCP servers](tools/genanki-anki-mcp-servers.md) | Skip | unreviewed |
 | [gflow-cli (ffroliva)](tools/gflow-cli-ffroliva.md) | Skip | unreviewed |
 | [GitDiagram](tools/gitdiagram.md) | Skip | unreviewed |
@@ -593,10 +611,12 @@
 | [guiji-marble-video (10291124jcjc-dotcom)](tools/guiji-marble-video-10291124jcjc-dotcom.md) | Skip | safe |
 | [halfsize (YKLovePython)](tools/halfsize-yklovepython.md) | Skip | safe |
 | [Hermes Watch (bruceleroyjr/hermes-watch)](tools/hermes-watch-bruceleroyjr-hermes-watch.md) | Skip | unreviewed |
+| [HexStrike AI (pentest MCP)](tools/hexstrike-ai-pentest-mcp.md) | Skip | unreviewed |
 | [HibAi-Editing-Studio (HibaBenzahra)](tools/hibai-editing-studio-hibabenzahra.md) | Skip | unreviewed |
 | [Higgsfield Virality Predictor](tools/higgsfield-virality-predictor.md) | Skip | unreviewed |
 | [HookLab (CoolerGit)](tools/hooklab-coolergit.md) | Skip | safe |
 | [html-to-mp4 (Universaljojo)](tools/html-to-mp4-universaljojo.md) | Skip | safe |
+| [httpSMS (NdoleStudio)](tools/httpsms-ndolestudio.md) | Skip | unreviewed |
 | [HyperFrames](tools/hyperframes.md) | Skip | safe |
 | [hyperframes-video-polish (rocksstarcode)](tools/hyperframes-video-polish-rocksstarcode.md) | Skip | safe |
 | [hypr-video-skills (superyhee)](tools/hypr-video-skills-superyhee.md) | Skip | safe |
@@ -609,20 +629,24 @@
 | [Kanban Motion (Kanban Studios)](tools/kanban-motion-kanban-studios.md) | Skip | safe |
 | [KapeCut (BrewedOps)](tools/kapecut-brewedops.md) | Skip | unreviewed |
 | [keeran.ai skills (kjagsadvisors)](tools/keeran-ai-skills-kjagsadvisors.md) | Skip | unreviewed |
+| [Kilo Code](tools/kilo-code.md) | Skip | unreviewed |
 | [lanshu-animated-architecture-diagram (cclank)](tools/lanshu-animated-architecture-diagram-cclank.md) | Skip | safe |
 | [last30days skill](tools/last30days-skill.md) | Skip | safe |
 | [lemo-animi (lemomo-ai)](tools/lemo-animi-lemomo-ai.md) | Skip | unreviewed |
 | [lemo-opuscar](tools/lemo-opuscar.md) | Skip | safe |
 | [Letta Code (letta-ai)](tools/letta-code-letta-ai.md) | Skip | safe |
-| [line-art-animation (JDhruv14)](tools/line-art-animation-jdhruv14.md) | Skip | unreviewed |
+| [line-art-animation (JDhruv14)](tools/line-art-animation-jdhruv14.md) | Skip | safe |
+| [LiveKit Agents](tools/livekit-agents.md) | Skip | unreviewed |
 | [Lots of Sounds (lotsofsounds)](tools/lots-of-sounds-lotsofsounds.md) | Skip | safe |
 | [lyric-mv-kit (archerzjp-dev)](tools/lyric-mv-kit-archerzjp-dev.md) | Skip | safe |
 | [magpie (yetone)](tools/magpie-yetone.md) | Skip | unreviewed |
 | [manimate (bassimeledath)](tools/manimate-bassimeledath.md) | Skip | safe |
 | [map-story-animation (treyscalez, Claude Maxxing)](tools/map-story-animation-treyscalez-claude-maxxing.md) | Skip | safe |
-| [maquina-cortes-gta (pedroxcardoso)](tools/maquina-cortes-gta-pedroxcardoso.md) | Skip | unreviewed |
+| [maquina-cortes-gta (pedroxcardoso)](tools/maquina-cortes-gta-pedroxcardoso.md) | Skip | safe |
 | [Memory plugins (memory-agent, memory-toolkit and others)](tools/memory-plugins-memory-agent-memory-toolkit-and-others.md) | Skip | unreviewed |
 | [Metricool](tools/metricool.md) | Skip | unreviewed |
+| [mimik (click-to-guide recorder)](tools/mimik-click-to-guide-recorder.md) | Skip | unreviewed |
+| [Mistral Vibe (CLI coding agent)](tools/mistral-vibe-cli-coding-agent.md) | Skip | safe |
 | [Molecular_Animation (AmadeusBio-ai)](tools/molecular-animation-amadeusbio-ai.md) | Skip | unreviewed |
 | [motion-3d-por-referencia (Felpborges)](tools/motion-3d-por-referencia-felpborges.md) | Skip | unreviewed |
 | [motion-code (mackswendhell)](tools/motion-code-mackswendhell.md) | Skip | unreviewed |
@@ -638,13 +662,17 @@
 | [muse-api (useapi)](tools/muse-api-useapi.md) | Skip | unreviewed |
 | [muse-tan X reader (nyanshiba)](tools/muse-tan-x-reader-nyanshiba.md) | Skip | safe |
 | [n8n Nod (personal agent)](tools/n8n-nod-personal-agent.md) | Skip | safe |
+| [n8n-workflows (Zie619 collection)](tools/n8n-workflows-zie619-collection.md) | Skip | unreviewed |
+| [NeoRead (EPUB and PDF reader)](tools/neoread-epub-and-pdf-reader.md) | Skip | unreviewed |
 | [nocodehack-roblox-engine (nocodehack)](tools/nocodehack-roblox-engine-nocodehack.md) | Skip | unreviewed |
 | [Notion MCP server (local, makenotion)](tools/notion-mcp-server-local-makenotion.md) | Skip | safe |
 | [og-video-preview (hubeiqiao)](tools/og-video-preview-hubeiqiao.md) | Skip | unreviewed |
 | [Ollama](tools/ollama.md) | Skip | safe |
+| [Omega (future-agi)](tools/omega-future-agi.md) | Skip | unreviewed |
 | [Ootto MCP](tools/ootto-mcp.md) | Skip | unreviewed |
 | [open-design (nexu-io)](tools/open-design-nexu-io.md) | Skip | unreviewed |
 | [open-papertrail (jabbarlee)](tools/open-papertrail-jabbarlee.md) | Skip | unreviewed |
+| [open-skydive (Anil-matcha)](tools/open-skydive-anil-matcha.md) | Skip | unreviewed |
 | [OpenAEO (wespreadjam)](tools/openaeo-wespreadjam.md) | Skip | safe |
 | [OpenAI plugins repo](tools/openai-plugins-repo.md) | Skip | unreviewed |
 | [OpenAI skills catalog (Codex)](tools/openai-skills-catalog-codex.md) | Skip | unreviewed |
@@ -652,14 +680,18 @@
 | [OpenCut](tools/opencut.md) | Skip | safe |
 | [OpenDuet](tools/openduet.md) | Skip | safe |
 | [OpenGame (nexu-io game agent)](tools/opengame-nexu-io-game-agent.md) | Skip | unreviewed |
+| [OpenHack (pentest harness)](tools/openhack-pentest-harness.md) | Skip | unreviewed |
 | [OpenMausBot](tools/openmausbot.md) | Skip | safe |
 | [OpenMontage](tools/openmontage.md) | Skip | safe |
 | [openmotion (nexu-io)](tools/openmotion-nexu-io.md) | Skip | unreviewed |
+| [OpenPost (social scheduler)](tools/openpost-social-scheduler.md) | Skip | unreviewed |
+| [OpenTV (nexu-io short drama studio)](tools/opentv-nexu-io-short-drama-studio.md) | Skip | unreviewed |
 | [OpusClip](tools/opusclip.md) | Skip | safe |
 | [OrenCut (OrenFang)](tools/orencut-orenfang.md) | Skip | unreviewed |
 | [PageIndex (VectifyAI)](tools/pageindex-vectifyai.md) | Skip | unreviewed |
 | [papertalk (AmirMakir)](tools/papertalk-amirmakir.md) | Skip | unreviewed |
 | [parallax-doc (sanskarprajapati)](tools/parallax-doc-sanskarprajapati.md) | Skip | unreviewed |
+| [Pascal Editor (3D architecture)](tools/pascal-editor-3d-architecture.md) | Skip | unreviewed |
 | [PeakCut](tools/peakcut.md) | Skip | safe |
 | [Perplexity (MCP server + API)](tools/perplexity-mcp-server-api.md) | Skip | safe |
 | [Phone Senses (LSUDOKO)](tools/phone-senses-lsudoko.md) | Skip | safe |
@@ -668,6 +700,7 @@
 | [Playwright MCP](tools/playwright-mcp.md) | Skip | safe |
 | [plotbeat (DbgKinggg)](tools/plotbeat-dbgkinggg.md) | Skip | unreviewed |
 | [pocketworld (Tu-Zhenzhao)](tools/pocketworld-tu-zhenzhao.md) | Skip | unreviewed |
+| [Pojun (AI red team platform)](tools/pojun-ai-red-team-platform.md) | Skip | unreviewed |
 | [Pool CLI (ram-company)](tools/pool-cli-ram-company.md) | Skip | safe |
 | [postiz-content-skills (Postiz)](tools/postiz-content-skills-postiz.md) | Skip | safe |
 | [Posty](tools/posty.md) | Skip | unreviewed |
@@ -692,6 +725,7 @@
 | [revid-skills (Revid MCP plugin)](tools/revid-skills-revid-mcp-plugin.md) | Skip | unreviewed |
 | [roblox-reels-skill (playlikemen)](tools/roblox-reels-skill-playlikemen.md) | Skip | safe |
 | [rudywizz-motion (Rudywizz)](tools/rudywizz-motion-rudywizz.md) | Skip | unreviewed |
+| [Rustyard (Rust app store)](tools/rustyard-rust-app-store.md) | Skip | unreviewed |
 | [Senpi plugin](tools/senpi-plugin.md) | Skip | unreviewed |
 | [seo-skills (Illyism)](tools/seo-skills-illyism.md) | Skip | safe |
 | [Shotkit (whystrohm)](tools/shotkit-whystrohm.md) | Skip | safe |
@@ -706,6 +740,7 @@
 | [Stitch skills](tools/stitch-skills.md) | Skip | safe |
 | [story-video-skill (huynhcongdac)](tools/story-video-skill-huynhcongdac.md) | Skip | unreviewed |
 | [sui-motion-graphic-reel (suiyang-meta)](tools/sui-motion-graphic-reel-suiyang-meta.md) | Skip | unreviewed |
+| [Supermemory](tools/supermemory.md) | Skip | unreviewed |
 | [SupoClip](tools/supoclip.md) | Skip | unreviewed |
 | [sweety-statechart-video (threerocks)](tools/sweety-statechart-video-threerocks.md) | Skip | unreviewed |
 | [T3 Code](tools/t3-code.md) | Skip | safe |
@@ -714,6 +749,7 @@
 | [text-to-cad (earthtojake)](tools/text-to-cad-earthtojake.md) | Skip | unreviewed |
 | [ThinkingOrbs (haplollc)](tools/thinkingorbs-haplollc.md) | Skip | safe |
 | [TokenEconomizer (Microsoft)](tools/tokeneconomizer-microsoft.md) | Skip | safe |
+| [TrueForge (TrueFoundry agent harness)](tools/trueforge-truefoundry-agent-harness.md) | Skip | unreviewed |
 | [tstack (t3dotgg)](tools/tstack-t3dotgg.md) | Skip | safe |
 | [UI SDK (vercel-labs/ui)](tools/ui-sdk-vercel-labs-ui.md) | Skip | safe |
 | [ui-redline-walkthrough (rjmahesh)](tools/ui-redline-walkthrough-rjmahesh.md) | Skip | unreviewed |
@@ -736,6 +772,7 @@
 | [viral-hook-reels-skill (dovudhusan)](tools/viral-hook-reels-skill-dovudhusan.md) | Skip | unreviewed |
 | [viral-video-edit-skills (BusyBee3333)](tools/viral-video-edit-skills-busybee3333.md) | Skip | unreviewed |
 | [ViralForge (fendouai)](tools/viralforge-fendouai.md) | Skip | unreviewed |
+| [virality-skills (Intelfy game data)](tools/virality-skills-intelfy-game-data.md) | Skip | unreviewed |
 | [Vizard](tools/vizard.md) | Skip | unreviewed |
 | [WebBrain browser agent (webbrain-one)](tools/webbrain-browser-agent-webbrain-one.md) | Skip | caution |
 | [Whisper (OpenAI)](tools/whisper-openai.md) | Skip | safe |
@@ -746,12 +783,16 @@
 | [youtube-skills](tools/youtube-skills.md) | Skip | unreviewed |
 | [yumurta-stili (kodlaciz)](tools/yumurta-stili-kodlaciz.md) | Skip | unreviewed |
 | [Zapier (connector)](tools/zapier-connector.md) | Skip | safe |
+| [agx (Gemini web session bridge)](tools/agx-gemini-web-session-bridge.md) | Avoid | avoid |
 | [Airbnb MCP (openbnb-org/mcp-server-airbnb)](tools/airbnb-mcp-openbnb-org-mcp-server-airbnb.md) | Avoid | avoid |
 | [Duix Avatar](tools/duix-avatar.md) | Avoid | avoid |
+| [Fake agent-skill kits (malware campaign, Dec 2026)](tools/fake-agent-skill-kits-malware-campaign-dec-2026.md) | Avoid | avoid |
+| [GoldCage (Claude in a disguised Docker desktop)](tools/goldcage-claude-in-a-disguised-docker-desktop.md) | Avoid | avoid |
 | [hermes-whatsapp-voice](tools/hermes-whatsapp-voice.md) | Avoid | avoid |
 | [instagram-personal-mcp](tools/instagram-personal-mcp.md) | Avoid | avoid |
 | [instagrapi](tools/instagrapi.md) | Avoid | avoid |
 | [instaloader](tools/instaloader.md) | Avoid | avoid |
+| [muse-xkit (login-free X reader)](tools/muse-xkit-login-free-x-reader.md) | Avoid | avoid |
 | [Study Desk](tools/study-desk.md) | Avoid | avoid |
 | [youtube-marketing-skills](tools/youtube-marketing-skills.md) | Avoid | avoid |
 | [zack-d-films generator](tools/zack-d-films-generator.md) | Avoid | avoid |

@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/pedroxcardoso/maquina-cortes-gta @ 4381b0c (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-13)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-21
 
 ## Safety reason
 
-Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-13.
+Claude code read @4381b0c (2026-12-21): Remotion 4.0.543 (pinned) and local whisper.cpp; no telemetry. Fixes: install.sh deletes and replaces ~/.claude/skills/maquina-cortes-gta and sound-effects (install.sh:11,17), so copy by hand; setup.mjs:121 runs npm install, so use --ignore-scripts; buscar-imagens.mjs:15-34 downloads any image Google returns, so leave GOOGLE_API_KEY unset; SFX spend ElevenLabs credits (gerar-paleta-sfx.mjs:22).
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/pedroxcardoso/maquina-cortes-gta @ 4381b0c); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use.
+Safe install (fixes applied): Claude Code (Windows, Node 22+, ffmpeg): git clone https://github.com/pedroxcardoso/maquina-cortes-gta, git checkout 4381b0c, copy skills\\maquina-cortes-gta (and skills\\sound-effects only if you want SFX) into one project's .claude\\skills\\ (skip install.sh). In its template folder: npm install --ignore-scripts, then run node scripts\\setup.mjs only after reading it (it downloads Chrome headless shell and a whisper model). Leave GOOGLE_API_KEY unset and use your own images; set ELEVENLABS_API_KEY as a user environment variable only if you want generated SFX. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the fixes: bash install.sh (or install.ps1), which replaces both skill folders and runs setup with npm install.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @4381b0c (Claude, 2026-12-21): use the Safe install. Cuts a streamer or podcast video into vertical GTA 6 Shorts with word-by-word captions, built in Remotion.

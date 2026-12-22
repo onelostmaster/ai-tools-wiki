@@ -71,6 +71,8 @@ npm install animejs
 Windows: npm install @anthropic-ai/sdk in your project and call the API with your key and default settings.
 - [antialgorithm (creative default-breaker)](tools/antialgorithm-creative-default-breaker.md): YOLO (your own risk): skips the commit pin and the pinned packages.
 claude plugin marketplace add mankidev/antialgorithm && claude plugin install antialgorithm@antialgorithm
+- [Anyone3D (portrait to rigged Blender head)](tools/anyone3d-portrait-to-rigged-blender-head.md): YOLO (your own risk): skips the commit pin and the Pillow pin.
+git clone https://github.com/CharlieDreemur/Anyone3D ~/.claude/skills/anyone3d
 - [Apify (API + MCP)](tools/apify-api-mcp.md): YOLO (your own risk): skips telemetry off, the tool allowlist and price checks.
 npx @apify/actors-mcp-server with defaults.
 - [Apktool](tools/apktool.md): YOLO (your own risk): skips the pinned version.
@@ -118,6 +120,8 @@ Unzip the 6.x build for your game type into the game folder.
 Install from the repo HEAD as in mods/README.md.
 - [Blender skills (EL4CTEO)](tools/blender-skills-el4cteo.md): YOLO (your own risk): skips the commit pin, project scope and permission prompts.
 Run install\\install.ps1 with no options (user-wide) from the latest main.
+- [blender-anything (phone video to Blender room)](tools/blender-anything-phone-video-to-blender-room.md): YOLO (your own risk): skips the commit pin and the dependency pins.
+/plugin marketplace add TiElixir/blender-anything
 - [Blockbench (JannisX11)](tools/blockbench-jannisx11.md): YOLO (your own risk): skips the plugin restriction.
 Installer from blockbench.net, any plugins.
 - [blueprint-animation (moguzbulbul)](tools/blueprint-animation-moguzbulbul.md): YOLO (your own risk): skips the pinned commit and your own build: download blueprint-animation.zip v1.3.1 from the repo's Releases (README.md:49) and upload it in Customize > Skills.
@@ -231,6 +235,8 @@ npx skills add marques-hue/claude-video-watch (README) with VIDEO_PROVIDER=gemin
 git clone https://github.com/Ootto-AI/claude-virality-skill && copy claude-virality-skill\\virality to %USERPROFILE%\.claude\\skills\\ (follows main).
 - [claudeweaver (statico)](tools/claudeweaver-statico.md): YOLO (your own risk): skips the commit pin.
 npx skills add statico/claudeweaver (README.md:20)
+- [Claudian (Claude Code inside Obsidian)](tools/claudian-claude-code-inside-obsidian.md): YOLO (your own risk): skips Manual mode.
+Install from the release and keep the default Auto mode.
 - [clayducation (jjietay)](tools/clayducation-jjietay.md): YOLO (your own risk): skips the container, the commit pin and the uv pre-install.
 In WSL or Linux run npx clayducation (README.md:80) and accept its setup.
 - [ClipIt (shasshhaank)](tools/clipit-shasshhaank.md): YOLO (your own risk): skips the pinned commit and date-bounded install: /plugin install clipit from the repo marketplace and let install.sh fetch the latest packages.
@@ -300,6 +306,8 @@ Windows: latest dnSpyEx release zip; startup update check stays on.
 - [doc-coauthoring (Anthropic)](tools/doc-coauthoring-anthropic.md): YOLO (your own risk): skips copying only the one folder at the reviewed commit.
 /plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills (installs all 12 example skills at HEAD, .claude-plugin/marketplace.json).
 - [dramacanvas-ai-filmmaking-mcp (echoD886)](tools/dramacanvas-ai-filmmaking-mcp-echod886.md): YOLO (your own risk): skips the env-var header: run configs/claude-code.sh as written, which stores the raw key in your Claude config.
+- [DroidPod (Android phone as MCP server)](tools/droidpod-android-phone-as-mcp-server.md): YOLO (your own risk): skips Tailnet Only, the update switches and the spare phone.
+Install the APK, keep Public Funnel and grant control access.
 - [dsh-superagent (deepseek-ai/dsh-superagent-prototype)](tools/dsh-superagent-deepseek-ai-dsh-superagent-prototype.md): YOLO (your own risk): skips the test repo and observe mode.
 Point it at real repos in auto mode.
 - [E2B](tools/e2b.md): YOLO (your own risk): skips the version pin (gets 2.64.0 from 2026-11-13, unreviewed) and the venv.
@@ -356,6 +364,8 @@ Install from getartcraft.com, open your real files and accept in-app updates.
 npx skills add vercel-labs/skills@find-skills -g -y.
 - [foleykit (rudqlsdla)](tools/foleykit-rudqlsdla.md): YOLO (your own risk): skips the pin, self-hosted audio and the repo copy of the skill.
 pip install "git+https://github.com/rudqlsdla/foleykit", npx shadcn add the site registry files, download skill.zip from the site.
+- [Freefall (voice and screen agent)](tools/freefall-voice-and-screen-agent.md): YOLO (your own risk): skips the commit pin, the source build and the dry-run first step.
+Install the unsigned Windows MSI from the latest GitHub release and run it live.
 - [FreeLLMAPI (tashfeenahmed/freellmapi)](tools/freellmapi-tashfeenahmed-freellmapi.md): YOLO (your own risk): skips the pin and the one-account rule.
 curl -fsSL https://freellmapi.co/install.sh | bash on :latest and pool as many keys as you like.
 - [FreeToken (FlashML-org/FreeToken)](tools/freetoken-flashml-org-freetoken.md): YOLO (your own risk): skips the pin and the n answers.
@@ -506,6 +516,7 @@ Follow the model card as written (README.md:86 curl|bash, then llama serve with 
 `pip install librosa`
 - [LightCraft](tools/lightcraft.md): YOLO (your own risk): skips copies, backups and manual updates.
 Install from getartcraft.com, open your real files and accept in-app updates.
+- [line-art-animation (JDhruv14)](tools/line-art-animation-jdhruv14.md): YOLO (your own risk): skips the pin and the lockfile: plugin from the default branch and npm install.
 - [LiteLLM](tools/litellm.md): YOLO (your own risk): skips the exact version pin and localhost binding.
 Windows: pip install litellm (latest); still never 1.82.7/1.82.8.
 - [llm-bench-rig (offline Hermes Agent recipe)](tools/llm-bench-rig-offline-hermes-agent-recipe.md): YOLO (your own risk): skips the container-only rule, the commit pin and the pheromone/05 ban.
@@ -534,6 +545,7 @@ git clone https://github.com/Yusuke710/manim-skill and install the README packag
 - [ManiSkill](tools/maniskill.md): YOLO (your own risk): skips the separate venv, version pin and asset folder: pip install --upgrade mani_skill torch (README.md:34-36) into your main Python, assets in ~/.maniskill.
 - [map-story-animation (treyscalez, Claude Maxxing)](tools/map-story-animation-treyscalez-claude-maxxing.md): YOLO (your own risk): skips the pinned copy, bundled fonts and pinned packages.
 Download map-story-animation.zip from trey-masterclass.netlify.app and upload it in claude.ai Customize > Skills.
+- [maquina-cortes-gta (pedroxcardoso)](tools/maquina-cortes-gta-pedroxcardoso.md): YOLO (your own risk): skips the fixes: bash install.sh (or install.ps1), which replaces both skill folders and runs setup with npm install.
 - [marketingskills (coreyhaines31)](tools/marketingskills-coreyhaines31.md): YOLO (your own risk): skips picking folders at the reviewed commit.
 /plugin marketplace add coreyhaines31/marketingskills, then install marketing-skills (all 53 skills, README.md:158-166), or npx skills add coreyhaines31/marketingskills -a claude-code (README.md:155).
 - [MarkItDown MCP (Microsoft)](tools/markitdown-mcp-microsoft.md): YOLO (your own risk): skips Docker, the read-only mount and the pin.
@@ -565,6 +577,8 @@ Same download; skip pinning the revision.
 - [microduck_rl (Pollen Robotics)](tools/microduck-rl-pollen-robotics.md): YOLO (your own risk): skips the pinned commit, --locked, offline wandb and the no-cloud rules. git clone https://github.com/pollen-robotics/microduck_rl && cd microduck_rl && uv sync, then uv run train Mjlab-Velocity-Flat-MicroDuck --env.scene.num-envs 4096 (add --hf-jobs to train on Hugging Face Jobs with your HF token and wandb key; uv run publish to upload policies to the Hub).
 - [Microsoft Planetary Computer (STAC API + tiler)](tools/microsoft-planetary-computer-stac-api-tiler.md): YOLO (your own risk): skips the venv and the version pins.
 pip install pystac-client planetary-computer
+- [Mistral Vibe (CLI coding agent)](tools/mistral-vibe-cli-coding-agent.md): YOLO (your own risk): skips telemetry off, update checks off and the version pin.
+uv tool install mistral-vibe && vibe
 - [mitmproxy](tools/mitmproxy.md): YOLO (your own risk): skips removing the CA cert after testing (it keeps the ability to read HTTPS traffic routed through the proxy).
 Run the Windows installer and trust the cert system-wide.
 - [MLflow](tools/mlflow.md): YOLO (your own risk): skips the version pin and the telemetry switch.
@@ -717,6 +731,8 @@ pip install pybullet (README.md:14, 37)
 `pip install --upgrade scenedetect`
 - [pysubs2](tools/pysubs2.md): YOLO (your own risk): skips the venv, the version pin and the -o output folder.
 pip install pysubs2
+- [QMD (Tobi Lutke local docs search)](tools/qmd-tobi-lutke-local-docs-search.md): YOLO (your own risk): skips the version pin and the localhost and local-model rules.
+npx @tobilu/qmd mcp
 - [r2ai](tools/r2ai.md): YOLO (your own risk): skips the local model and yolo off.
 Use a cloud key on Windows and set r2ai.auto.yolo=true.
 - [RAD Debugger (Epic Games)](tools/rad-debugger-epic-games.md): YOLO (your own risk): skips the source build and runs the newest alpha raddbg.exe straight from the release page.
@@ -751,6 +767,8 @@ Run the README one-liner curl ... install.sh | bash in Git Bash or WSL (bash scr
 Install from the repo HEAD as in mods/README.md.
 - [ReVa (reverse-engineering-assistant)](tools/reva-reverse-engineering-assistant.md): YOLO (your own risk): skips Scripting off and the VM.
 Install with every tool group on and open samples on your PC.
+- [Reverse API Engineer (kalil0321)](tools/reverse-api-engineer-kalil0321.md): YOLO (your own risk): skips the version pin and manual mode.
+uv tool install reverse-api-engineer && reverse-api-engineer
 - [Rhubarb Lip Sync](tools/rhubarb-lip-sync.md): YOLO (your own risk): skips the version pin and the own-audio rule.
 Download the latest release zip and run it on any audio.
 - [rizin](tools/rizin.md): YOLO (your own risk): skips the per-user PATH and the VM for unknown samples.

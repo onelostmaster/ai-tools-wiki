@@ -3,27 +3,25 @@
 - **Type:** skill
 - **Category:** generating videos
 - **Official URL:** https://github.com/JDhruv14/line-art-animation
-- **GitHub repo:** https://github.com/JDhruv14/line-art-animation @ c43d698 (MIT)
+- **GitHub repo:** https://github.com/JDhruv14/line-art-animation @ f9be468 (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-12)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-12-09
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-21
 
 ## Safety reason
 
-Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-12.
+Claude code read @f9be468 (2026-12-21): no hooks or telemetry; the bundled MCP server only lists and reads its own kit files from a fixed allow-list (mcp/server.mjs:8-14,78-90), with no network or writes. Fixes: capture.ts starts Chrome with --remote-debugging-port on 127.0.0.1 (scripts/capture.ts:37), so capture only your own pages; the preview uses ^ ranges in package.json, so install from the lockfile with npm ci --ignore-scripts.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/JDhruv14/line-art-animation @ c43d698); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code (Windows, Node 22.18+, Chrome, ffmpeg): git clone https://github.com/JDhruv14/line-art-animation, git checkout f9be468, then claude plugin marketplace add <clone path> and claude plugin install line-art-animation@line-art-animation-kit (the MCP server needs no npm install). For the preview: npm ci --ignore-scripts in the clone. Capture only pages you wrote. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the pin and the lockfile: plugin from the default branch and npm install.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @f9be468 (Claude, 2026-12-21): use the Safe install. Ink-on-paper SVG animations from a TypeScript kit, captured to frames and MP4.
