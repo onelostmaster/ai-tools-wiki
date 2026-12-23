@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/hubeiqiao/og-video-preview @ 4edc1bf (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-04)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-22
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-04) rated it for fit only. Repo and latest commit confirmed from github.com metadata, 2026-11-04.
+Claude code read @4edc1bf (2026-12-22): Python, Playwright and ffmpeg run locally; no hooks, MCP, telemetry or keys; its frame server binds 127.0.0.1 (render_frames.py:41). Fixes: npx skills add and /plugin marketplace add track latest main (README.md:40,86), so clone at 4edc1bf; route B's template/og.html:8 loads Google Fonts on each render, so use route A (from-image.html); eval/fetch.py downloads 104 sites' images, so skip eval/.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/hubeiqiao/og-video-preview @ 4edc1bf); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code on your PC (Python 3, Google Chrome, ffmpeg): git clone https://github.com/hubeiqiao/og-video-preview, git checkout 4edc1bf, copy plugin\\skills\\og-video-preview into one project's .claude\\skills\. In a Python venv: pip install playwright Pillow opencv-python numpy. Use route A (template/from-image.html with your approved image) and skip eval/. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the fixes: npx skills add hubeiqiao/og-video-preview (latest main) or /plugin marketplace add hubeiqiao/og-video-preview, and route B with Google Fonts.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @4edc1bf (Claude, 2026-12-22): use the Safe install. Turns an approved 1200x630 og:image into a looping silent MP4 og:video that plays in iMessage, Discord and Telegram link previews.

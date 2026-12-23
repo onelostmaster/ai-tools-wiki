@@ -7,7 +7,7 @@
 - **Price:** $9 guide, or free behind an email gate (per reel; not verified)
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
-- **Safety basis:** Code read
+- **Safety basis:** Inferred (unreviewed)
 - **Last checked:** 2026-11-16
 
 ## Safety reason

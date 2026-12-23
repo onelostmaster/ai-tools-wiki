@@ -666,7 +666,7 @@
 | [NeoRead (EPUB and PDF reader)](tools/neoread-epub-and-pdf-reader.md) | Skip | unreviewed |
 | [nocodehack-roblox-engine (nocodehack)](tools/nocodehack-roblox-engine-nocodehack.md) | Skip | unreviewed |
 | [Notion MCP server (local, makenotion)](tools/notion-mcp-server-local-makenotion.md) | Skip | safe |
-| [og-video-preview (hubeiqiao)](tools/og-video-preview-hubeiqiao.md) | Skip | unreviewed |
+| [og-video-preview (hubeiqiao)](tools/og-video-preview-hubeiqiao.md) | Skip | safe |
 | [Ollama](tools/ollama.md) | Skip | safe |
 | [Omega (future-agi)](tools/omega-future-agi.md) | Skip | unreviewed |
 | [Ootto MCP](tools/ootto-mcp.md) | Skip | unreviewed |

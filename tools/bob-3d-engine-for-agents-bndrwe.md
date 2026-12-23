@@ -7,7 +7,7 @@
 - **Price:** Free (MIT, LICENSE in the repo, checked 2026-12-21)
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
-- **Safety basis:** Code read
+- **Safety basis:** Inferred (unreviewed)
 - **Last checked:** 2026-12-21
 
 ## Safety reason

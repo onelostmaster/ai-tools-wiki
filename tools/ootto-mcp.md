@@ -7,7 +7,7 @@
 - **Price:** $10/week or $48/mo, no free tier (ootto.ai, checked 2026-10-31)
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
-- **Safety basis:** Code read
+- **Safety basis:** Inferred (unreviewed)
 - **Last checked:** 2026-11-15
 
 ## Safety reason

@@ -622,6 +622,7 @@ pip install numpy
 Turn Restricted mode off and install community plugins without a review.
 - [obsidian-skills (kepano)](tools/obsidian-skills-kepano.md): YOLO (your own risk): skips the commit pin and declining the global npm installs.
 /plugin marketplace add kepano/obsidian-skills, /plugin install obsidian@obsidian-skills, and approve npm install -g defuddle / knap when asked.
+- [og-video-preview (hubeiqiao)](tools/og-video-preview-hubeiqiao.md): YOLO (your own risk): skips the fixes: npx skills add hubeiqiao/og-video-preview (latest main) or /plugin marketplace add hubeiqiao/og-video-preview, and route B with Google Fonts.
 - [oh-my-claudecode (OMC)](tools/oh-my-claudecode-omc.md): YOLO (your own risk): skips the pin, the local setup and the CLI pin. /plugin marketplace add https://github.com/Yeachan-Heo/oh-my-claudecode , /plugin install oh-my-claudecode , /omc-setup (default global overwrites ~/.claude/CLAUDE.md), npm i -g oh-my-claude-sisyphus@latest (README.md:61-90).
 - [oh-my-hermes](tools/oh-my-hermes.md): YOLO (your own risk): skips the pin, script read and test profile.
 curl -fsSL https://omher.app/install | sh with the auto update mode.

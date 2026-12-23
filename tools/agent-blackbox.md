@@ -7,7 +7,7 @@
 - **Price:** unknown
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
-- **Safety basis:** Code read
+- **Safety basis:** Inferred (unreviewed)
 - **Last checked:** 2026-12-09
 
 ## Safety reason

@@ -7,7 +7,7 @@
 - **Price:** Network and plugin free; cloud sessions use Reason plan credits, no plan prices published (`reasonmachines.com`, checked 2026-11-01); your own Claude/ChatGPT plan pays for turns run on it
 - **Decision:** Skip
 - **Safety verdict:** unreviewed
-- **Safety basis:** Code read
+- **Safety basis:** Inferred (unreviewed)
 - **Last checked:** 2026-12-09
 
 ## Safety reason
