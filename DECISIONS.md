@@ -652,8 +652,8 @@
 | [motion-code (mackswendhell)](tools/motion-code-mackswendhell.md) | Skip | unreviewed |
 | [motion-explainer (Marwanenoudouar10)](tools/motion-explainer-marwanenoudouar10.md) | Skip | safe |
 | [motion-graphics (Barty-Bart)](tools/motion-graphics-barty-bart.md) | Skip | safe |
-| [motion-palette-15 (liuhaisi2026212-maker)](tools/motion-palette-15-liuhaisi2026212-maker.md) | Skip | unreviewed |
-| [motion-promo-reels (david-d2c2)](tools/motion-promo-reels-david-d2c2.md) | Skip | unreviewed |
+| [motion-palette-15 (liuhaisi2026212-maker)](tools/motion-palette-15-liuhaisi2026212-maker.md) | Skip | safe |
+| [motion-promo-reels (david-d2c2)](tools/motion-promo-reels-david-d2c2.md) | Skip | safe |
 | [motion-reel (10291124jcjc-dotcom)](tools/motion-reel-10291124jcjc-dotcom.md) | Skip | safe |
 | [motion-ui-videos (dauletbekalim)](tools/motion-ui-videos-dauletbekalim.md) | Skip | unreviewed |
 | [motion-use (leeguooooo)](tools/motion-use-leeguooooo.md) | Skip | unreviewed |

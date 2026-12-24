@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/liuhaisi2026212-maker/motion-palette-15 @ 681838e (MIT (LICENSE file; github.com license API reported NOASSERTION))
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-05)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-23
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-05) rated the curated-list additions ❌ or 🔀 ★0.5-1.5 for fit only. Repo and latest commit confirmed from github.com metadata, 2026-11-05.
+Claude code read @681838e (2026-12-23): Canvas and Three.js films in the browser, a preview server on 127.0.0.1 (server.mjs:10), ffmpeg for export; no telemetry or keys. Fixes: README.md:18 runs npx -y skills add -g --all from latest main, so clone at 681838e; puppeteer-core is ^23.0.0, so pin it; tools/remotion.mjs:19-34 clones video-shotcraft (atomgit.com fallback) and runs npm ci, so skip remotion.mjs setup.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/liuhaisi2026212-maker/motion-palette-15 @ 681838e); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code on your PC (Node 18+, ffmpeg, Chrome): git clone https://github.com/liuhaisi2026212-maker/motion-palette-15, git checkout 681838e, copy skills\\shiwu-huajing into one project's .claude\\skills\. In its starter folder: npm install --ignore-scripts --save-exact puppeteer-core@23.11.1 (only for command-line renders). Don't run node tools/remotion.mjs setup. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the fixes: npx -y skills add liuhaisi2026212-maker/motion-palette-15 -g --all, plus remotion.mjs setup.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @681838e (Claude, 2026-12-23): use the Safe install. Chinese-language motion-graphics skill: 15 visual styles with Canvas and Three.js recipes that export MP4 with music.
