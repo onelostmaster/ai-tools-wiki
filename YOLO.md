@@ -441,6 +441,7 @@ hermes plugins install TheSmokeDev/hermes-talk --enable (follows main).
 Install from releases and let it update itself hourly.
 - [Hex-Rays IDA MCP Server (official)](tools/hex-rays-ida-mcp-server-official.md): YOLO (your own risk): skips the installer version pin.
 uvx ida-hcli mcp install
+- [HibAi-Editing-Studio (HibaBenzahra)](tools/hibai-editing-studio-hibabenzahra.md): YOLO (your own risk): skips the fixes: /plugin marketplace add HibaBenzahra/HibAi-Editing-Studio, then bash scripts/00_setup.sh --install --extras and accept its updates.
 - [Hindsight (Hermes memory provider)](tools/hindsight-hermes-memory-provider.md): YOLO (your own risk): skips local mode and the template skip, so every retained turn goes to Hindsight Cloud.
 Accept the setup defaults.
 - [HookLab (CoolerGit)](tools/hooklab-coolergit.md): YOLO (your own risk): skips the venv, the 127.0.0.1 edit, session-only token and declining the Apify MCP server. Windows: git clone the repo, pip install -r requirements.txt, setx APIFY_TOKEN "<token>", open Claude Code in the folder and use /hooklab <url> and /hooklab-dashboard (dashboard reachable from any device on your Wi-Fi, which can delete library rows).

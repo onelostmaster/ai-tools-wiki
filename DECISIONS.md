@@ -612,7 +612,7 @@
 | [halfsize (YKLovePython)](tools/halfsize-yklovepython.md) | Skip | safe |
 | [Hermes Watch (bruceleroyjr/hermes-watch)](tools/hermes-watch-bruceleroyjr-hermes-watch.md) | Skip | unreviewed |
 | [HexStrike AI (pentest MCP)](tools/hexstrike-ai-pentest-mcp.md) | Skip | unreviewed |
-| [HibAi-Editing-Studio (HibaBenzahra)](tools/hibai-editing-studio-hibabenzahra.md) | Skip | unreviewed |
+| [HibAi-Editing-Studio (HibaBenzahra)](tools/hibai-editing-studio-hibabenzahra.md) | Skip | safe |
 | [Higgsfield Virality Predictor](tools/higgsfield-virality-predictor.md) | Skip | unreviewed |
 | [HookLab (CoolerGit)](tools/hooklab-coolergit.md) | Skip | safe |
 | [html-to-mp4 (Universaljojo)](tools/html-to-mp4-universaljojo.md) | Skip | safe |
