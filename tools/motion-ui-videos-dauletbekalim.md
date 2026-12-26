@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/dauletbekalim/motion-ui-videos @ 1fca65f (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-04)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-25
 
 ## Safety reason
 
-Not code-reviewed for safety. A project Tool Scout (Claude, 2026-11-04) rated it for fit only. Repo and latest commit confirmed from github.com metadata, 2026-11-04.
+Claude code read @1fca65f (2026-12-25): a Remotion 4.0.529 template (exact pins plus package-lock.json) with a sound engine in plain Node; no hooks, MCP, telemetry or keys. Fixes: /plugin marketplace add follows latest main (README.md:17), so clone at 1fca65f; SKILL.md:104 says npm install, so use npm ci --ignore-scripts from the lockfile; fonts.ts:10-11 fetches Inter and JetBrains Mono from Google Fonts at render, so expect that call.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/dauletbekalim/motion-ui-videos @ 1fca65f); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Android: no.
+Safe install (fixes applied): Claude Code on your PC (Node 18.12+): git clone https://github.com/dauletbekalim/motion-ui-videos, git checkout 1fca65f, copy skills\\motion-ui-videos into one project's .claude\\skills\. In each new video folder: npm ci --ignore-scripts (uses its package-lock.json), then the first render downloads Remotion's headless Chrome. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the fixes: /plugin marketplace add dauletbekalim/motion-ui-videos, then /plugin install motion-ui-videos@motion-ui-videos and npm install.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @1fca65f (Claude, 2026-12-25): use the Safe install. Makes product reels, launch films, UI loops and App Store previews in Remotion from an app's own repo, with sound designed in code.

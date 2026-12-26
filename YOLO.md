@@ -596,6 +596,7 @@ npm install motion (README.md:16; latest version).
 - [motion-palette-15 (liuhaisi2026212-maker)](tools/motion-palette-15-liuhaisi2026212-maker.md): YOLO (your own risk): skips the fixes: npx -y skills add liuhaisi2026212-maker/motion-palette-15 -g --all, plus remotion.mjs setup.
 - [motion-promo-reels (david-d2c2)](tools/motion-promo-reels-david-d2c2.md): YOLO (your own risk): skips the fixes: curl -fsSL https://raw.githubusercontent.com/david-d2c2/motion-promo-reels/main/install.sh | bash, then npm install and any voice provider.
 - [motion-reel (10291124jcjc-dotcom)](tools/motion-reel-10291124jcjc-dotcom.md): YOLO (your own risk): skips the date bound and the project folder: git clone into ~/.claude/skills and pip install playwright numpy scipy pillow.
+- [motion-ui-videos (dauletbekalim)](tools/motion-ui-videos-dauletbekalim.md): YOLO (your own risk): skips the fixes: /plugin marketplace add dauletbekalim/motion-ui-videos, then /plugin install motion-ui-videos@motion-ui-videos and npm install.
 - [motionboard](tools/motionboard.md): YOLO (your own risk): skips the commit pin and the no-keys render folder.
 /plugin marketplace add krisyangdev/motionboard then /plugin install motionboard@motionboard, or npx skills add krisyangdev/motionboard (README), at HEAD.
 - [motionbrief (YahyaLendani/motionbrief-claude-skills)](tools/motionbrief-yahyalendani-motionbrief-claude-skills.md): YOLO (your own risk): skips the commit pin.
