@@ -647,7 +647,7 @@
 | [Metricool](tools/metricool.md) | Skip | unreviewed |
 | [mimik (click-to-guide recorder)](tools/mimik-click-to-guide-recorder.md) | Skip | unreviewed |
 | [Mistral Vibe (CLI coding agent)](tools/mistral-vibe-cli-coding-agent.md) | Skip | safe |
-| [Molecular_Animation (AmadeusBio-ai)](tools/molecular-animation-amadeusbio-ai.md) | Skip | unreviewed |
+| [Molecular_Animation (AmadeusBio-ai)](tools/molecular-animation-amadeusbio-ai.md) | Skip | safe |
 | [motion-3d-por-referencia (Felpborges)](tools/motion-3d-por-referencia-felpborges.md) | Skip | unreviewed |
 | [motion-code (mackswendhell)](tools/motion-code-mackswendhell.md) | Skip | unreviewed |
 | [motion-explainer (Marwanenoudouar10)](tools/motion-explainer-marwanenoudouar10.md) | Skip | safe |

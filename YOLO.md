@@ -584,6 +584,7 @@ uv tool install mistral-vibe && vibe
 Run the Windows installer and trust the cert system-wide.
 - [MLflow](tools/mlflow.md): YOLO (your own risk): skips the version pin and the telemetry switch.
 Windows: pip install mlflow; usage telemetry stays on.
+- [Molecular_Animation (AmadeusBio-ai)](tools/molecular-animation-amadeusbio-ai.md): YOLO (your own risk): skips the fixes: pip install -r requirements.txt, plus the Blender MCP add-on and server from docs/setup.md with Allow Online Access on.
 - [MoneyPrinterTurbo (harry0703)](tools/moneyprinterturbo-harry0703.md): YOLO (your own risk): skips the 127.0.0.1 bind and the API key.
 Windows: one-click package or webui.bat with default config; the API listens on 0.0.0.0:8080 with no auth, so anyone on your network can use it and spend your API credits.
 - [Monid (Free Social API free tier)](tools/monid-free-social-api-free-tier.md): YOLO (your own risk): skips the connector-only route and the free-only check.
