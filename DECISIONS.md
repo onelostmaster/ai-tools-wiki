@@ -671,7 +671,7 @@
 | [Omega (future-agi)](tools/omega-future-agi.md) | Skip | unreviewed |
 | [Ootto MCP](tools/ootto-mcp.md) | Skip | unreviewed |
 | [open-design (nexu-io)](tools/open-design-nexu-io.md) | Skip | unreviewed |
-| [open-papertrail (jabbarlee)](tools/open-papertrail-jabbarlee.md) | Skip | unreviewed |
+| [open-papertrail (jabbarlee)](tools/open-papertrail-jabbarlee.md) | Skip | safe |
 | [open-skydive (Anil-matcha)](tools/open-skydive-anil-matcha.md) | Skip | unreviewed |
 | [OpenAEO (wespreadjam)](tools/openaeo-wespreadjam.md) | Skip | safe |
 | [OpenAI plugins repo](tools/openai-plugins-repo.md) | Skip | unreviewed |

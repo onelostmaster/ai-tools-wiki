@@ -26,5 +26,6 @@ YOLO (your own risk): skips the commit pin.
 
 ## Install notes
 
-Claude Code: `/plugin marketplace add GhazaGG/Game-Sound-Effect-for-Claude` then `/plugin install game-sfx@game-sfx` (README).
-Windows: needs Python 3.8+; the synth uses only the standard library and works offline. The sample pipeline (`freesound.py`) also needs `ffmpeg` and a free Freesound key in the `FREESOUND_API_KEY` environment variable; set it yourself, never paste it into chat.
+Repo unavailable since 2026-12-25 (deleted or private): the install below fails until it returns; don't install it from a copy elsewhere.
+Claude Code: /plugin marketplace add GhazaGG/Game-Sound-Effect-for-Claude then /plugin install game-sfx@game-sfx (README).
+Windows: needs Python 3.8+; the synth uses only the standard library and works offline. The sample pipeline (freesound.py) also needs ffmpeg and a free Freesound key in the FREESOUND_API_KEY environment variable; set it yourself, never paste it into chat.

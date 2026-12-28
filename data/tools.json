@@ -4686,7 +4686,7 @@
    "Safety reason": "a review bot (code read @0f287ed, game-sfx 0.1.0, 2026-11-02, no-intake review): Looks safe. Pure stdlib Python, no hooks, MCP or install scripts, no eval or shell. Only network use: scripts/freesound.py:19-59 calls freesound.org with your FREESOUND_API_KEY (also read from the Windows user registry, line 26) and downloads CC0 previews. doctor.py:24-28 runs ffprobe/ffmpeg with argument lists. No telemetry.",
    "Safe install": "Safe install (fixes applied):\nClaude Code (Windows): git clone https://github.com/GhazaGG/Game-Sound-Effect-for-Claude.git, git checkout 0f287ed (reviewed, game-sfx 0.1.0), then /plugin marketplace add <path to that folder> and /plugin install game-sfx@game-sfx with auto-update off. Needs Python 3.8+; the synth is standard-library only and works offline. Only for the sample pipeline: install ffmpeg and set FREESOUND_API_KEY yourself as a user environment variable (freesound.py line 26 also reads it from the Windows user registry), never in chat.",
    "YOLO install": "YOLO (your own risk): skips the commit pin.\n/plugin marketplace add GhazaGG/Game-Sound-Effect-for-Claude then /plugin install game-sfx@game-sfx (README) at HEAD.",
-   "Install notes": "Claude Code: `/plugin marketplace add GhazaGG/Game-Sound-Effect-for-Claude` then `/plugin install game-sfx@game-sfx` (README).\nWindows: needs Python 3.8+; the synth uses only the standard library and works offline. The sample pipeline (`freesound.py`) also needs `ffmpeg` and a free Freesound key in the `FREESOUND_API_KEY` environment variable; set it yourself, never paste it into chat.",
+   "Install notes": "Repo unavailable since 2026-12-25 (deleted or private): the install below fails until it returns; don't install it from a copy elsewhere.\nClaude Code: /plugin marketplace add GhazaGG/Game-Sound-Effect-for-Claude then /plugin install game-sfx@game-sfx (README).\nWindows: needs Python 3.8+; the synth uses only the standard library and works offline. The sample pipeline (freesound.py) also needs ffmpeg and a free Freesound key in the FREESOUND_API_KEY environment variable; set it yourself, never paste it into chat.",
    "Last checked": "2026-12-09"
   },
   {
@@ -8297,13 +8297,13 @@
    "GitHub repo": "https://github.com/jabbarlee/open-papertrail @ ec46ea8 (MIT)",
    "Price": "Free on GitHub, MIT (github.com, checked 2026-11-13)",
    "Decision": "Skip",
-   "Safety verdict": "unreviewed",
-   "Safety basis": "Inferred (unreviewed)",
-   "Safety reason": "Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-13.",
-   "Safe install": "Safe install (fixes applied):\nUnreviewed: contain it: read it on GitHub first (https://github.com/jabbarlee/open-papertrail @ ec46ea8); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\\.claude\\\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Its README says the voice runs on a Mac, so the voice step will not work on Windows.",
-   "YOLO install": "Not offered.",
-   "Install notes": "Not code-reviewed yet: ask a review bot or Claude to review it before installing.\nClaude Code: follow the repo README; on Windows skills go under %USERPROFILE%\\.claude\\\\skills\\.",
-   "Last checked": "2026-11-17"
+   "Safety verdict": "safe",
+   "Safety basis": "Code read",
+   "Safety reason": "Claude code read @ec46ea8 (2026-12-27): renders in headless Chrome on 127.0.0.1 (core/render.ts:75), local Kokoro voice (tts.ts:55); no telemetry or keys. Fixes: README.md:27 says npm install, so use npm ci from the lockfile (it still runs the 5 allowScripts installs); setup:chrome takes chrome-headless-shell@stable (package.json:15), so use your own Chrome; the Qwen voice server is Mac-only with fastapi>= (requirements.txt), so skip it.",
+   "Safe install": "Safe install (fixes applied): Claude Code on your PC (Node 20+, Google Chrome): git clone https://github.com/jabbarlee/open-papertrail, git checkout ec46ea8, open Claude Code in that folder (its skills are in .claude\\\\skills\\). Run npm ci (lockfile), then npm run doctor. Skip npm run setup:chrome and voice:setup; use the Kokoro voice. Android: no.",
+   "YOLO install": "YOLO (your own risk): skips the fixes: npm install, npm run setup:chrome and npm run voice:setup.",
+   "Install notes": "Reviewed @ec46ea8 (Claude, 2026-12-27): use the Safe install. Claude Code writes and directs short vertical explainer videos drawn in code, with free local voices (Kokoro everywhere, Qwen on Apple Silicon only). First run downloads the Kokoro and Whisper models from Hugging Face.",
+   "Last checked": "2026-12-27"
   },
   {
    "Name": "open-skydive (Anil-matcha)",

@@ -644,6 +644,7 @@ Windows: pnpm install && pnpm dev, or the hosted openhiggsfield.ai with your key
 Use the compose file as shipped (v1-latest image, ports open to your network), still with your own key and password in .env.
 - [Open WebUI](tools/open-webui.md): YOLO (your own risk): skips the 0.12.5 pin, OFFLINE_MODE, the localhost bind and the no-plugins rule.
 The README Docker command: docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main.
+- [open-papertrail (jabbarlee)](tools/open-papertrail-jabbarlee.md): YOLO (your own risk): skips the fixes: npm install, npm run setup:chrome and npm run voice:setup.
 - [OpenAEO (wespreadjam)](tools/openaeo-wespreadjam.md): YOLO (your own risk): skips the commit check and the update hold.
 claude plugin marketplace add wespreadjam/openaeo and claude plugin install openaeo@jam, updates on.
 - [OpenAI Agents SDK](tools/openai-agents-sdk.md): YOLO (your own risk): skips the venv and the tracing opt-out (traces go to your OpenAI account).

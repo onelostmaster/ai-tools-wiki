@@ -6,24 +6,22 @@
 - **GitHub repo:** https://github.com/jabbarlee/open-papertrail @ ec46ea8 (MIT)
 - **Price:** Free on GitHub, MIT (github.com, checked 2026-11-13)
 - **Decision:** Skip
-- **Safety verdict:** unreviewed
-- **Safety basis:** Inferred (unreviewed)
-- **Last checked:** 2026-11-17
+- **Safety verdict:** safe
+- **Safety basis:** Code read
+- **Last checked:** 2026-12-27
 
 ## Safety reason
 
-Not code-reviewed for safety. Repo, license and latest commit confirmed from github.com metadata, 2026-11-13.
+Claude code read @ec46ea8 (2026-12-27): renders in headless Chrome on 127.0.0.1 (core/render.ts:75), local Kokoro voice (tts.ts:55); no telemetry or keys. Fixes: README.md:27 says npm install, so use npm ci from the lockfile (it still runs the 5 allowScripts installs); setup:chrome takes chrome-headless-shell@stable (package.json:15), so use your own Chrome; the Qwen voice server is Mac-only with fastapi>= (requirements.txt), so skip it.
 
 ## Safe install
 
-Safe install (fixes applied):
-Unreviewed: contain it: read it on GitHub first (https://github.com/jabbarlee/open-papertrail @ ec46ea8); if you try it, copy the skill folder at that exact commit into a throwaway Claude Code project or devcontainer (on Windows, not your main %USERPROFILE%\.claude\\skills), no API keys in its env, no network for its scripts unless a step needs it, and do not run its install scripts. Get a review before real use. Its README says the voice runs on a Mac, so the voice step will not work on Windows.
+Safe install (fixes applied): Claude Code on your PC (Node 20+, Google Chrome): git clone https://github.com/jabbarlee/open-papertrail, git checkout ec46ea8, open Claude Code in that folder (its skills are in .claude\\skills\). Run npm ci (lockfile), then npm run doctor. Skip npm run setup:chrome and voice:setup; use the Kokoro voice. Android: no.
 
 ## YOLO install
 
-Not offered.
+YOLO (your own risk): skips the fixes: npm install, npm run setup:chrome and npm run voice:setup.
 
 ## Install notes
 
-Not code-reviewed yet: ask a review bot or Claude to review it before installing.
-Claude Code: follow the repo README; on Windows skills go under %USERPROFILE%\.claude\\skills\.
+Reviewed @ec46ea8 (Claude, 2026-12-27): use the Safe install. Claude Code writes and directs short vertical explainer videos drawn in code, with free local voices (Kokoro everywhere, Qwen on Apple Silicon only). First run downloads the Kokoro and Whisper models from Hugging Face.
