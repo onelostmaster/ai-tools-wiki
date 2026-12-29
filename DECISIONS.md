@@ -658,7 +658,7 @@
 | [motion-ui-videos (dauletbekalim)](tools/motion-ui-videos-dauletbekalim.md) | Skip | safe |
 | [motion-use (leeguooooo)](tools/motion-use-leeguooooo.md) | Skip | unreviewed |
 | [motionite (nxrskyaa)](tools/motionite-nxrskyaa.md) | Skip | unreviewed |
-| [mrpaidsocial-video-editor-agent (mrpaidsocial)](tools/mrpaidsocial-video-editor-agent-mrpaidsocial.md) | Skip | unreviewed |
+| [mrpaidsocial-video-editor-agent (mrpaidsocial)](tools/mrpaidsocial-video-editor-agent-mrpaidsocial.md) | Skip | safe |
 | [muse-api (useapi)](tools/muse-api-useapi.md) | Skip | unreviewed |
 | [muse-tan X reader (nyanshiba)](tools/muse-tan-x-reader-nyanshiba.md) | Skip | safe |
 | [n8n Nod (personal agent)](tools/n8n-nod-personal-agent.md) | Skip | safe |

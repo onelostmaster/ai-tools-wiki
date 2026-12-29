@@ -605,6 +605,7 @@ npx skills add YahyaLendani/motionbrief-claude-skills (README Quick start; third
 - [motlab (staryone)](tools/motlab-staryone.md): YOLO (your own risk): skips the commit pin, the dry run and the no-update rule. npm install -g @motlab/cli then npx @motlab/cli setup (README); this always installs globally and copies the skills to %USERPROFILE%\.claude\\skills; update with npm install -g @motlab/cli@latest and motlab setup --update.
 - [MoviePy](tools/moviepy.md): YOLO (your own risk): skips the commit pin (gets PyPI 2.2.1, older than the review) and the venv.
 pip install moviepy
+- [mrpaidsocial-video-editor-agent (mrpaidsocial)](tools/mrpaidsocial-video-editor-agent-mrpaidsocial.md): YOLO (your own risk): skips the fixes: bash scripts/setup.sh --demo --install-system, all API keys set, and here.now review links.
 - [MuJoCo (Google DeepMind)](tools/mujoco-google-deepmind.md): YOLO (your own risk): skips the venv and the version pin.
 pip install mujoco (README.md:93)
 - [muse-tan X reader (nyanshiba)](tools/muse-tan-x-reader-nyanshiba.md): YOLO (your own risk): skips the single-file copy, the proxy rule and the no-polling rule.
