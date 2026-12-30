@@ -690,7 +690,7 @@
 | [OrenCut (OrenFang)](tools/orencut-orenfang.md) | Skip | unreviewed |
 | [PageIndex (VectifyAI)](tools/pageindex-vectifyai.md) | Skip | unreviewed |
 | [papertalk (AmirMakir)](tools/papertalk-amirmakir.md) | Skip | unreviewed |
-| [parallax-doc (sanskarprajapati)](tools/parallax-doc-sanskarprajapati.md) | Skip | unreviewed |
+| [parallax-doc (sanskarprajapati)](tools/parallax-doc-sanskarprajapati.md) | Skip | safe |
 | [Pascal Editor (3D architecture)](tools/pascal-editor-3d-architecture.md) | Skip | unreviewed |
 | [PeakCut](tools/peakcut.md) | Skip | safe |
 | [Perplexity (MCP server + API)](tools/perplexity-mcp-server-api.md) | Skip | safe |

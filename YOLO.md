@@ -682,6 +682,7 @@ https://github.com/stablyai/orca/releases/latest/download/orca-windows-setup.exe
 claude mcp add --transport http --scope user oxylabs-web-api https://mcp.oxylabs.io/web-api-mcp --header "Authorization: Bearer $\{OXYLABS_WEB_API_KEY\}"
 - [Pake](tools/pake.md): YOLO (your own risk): skips the version pin, the own-icon flag and the ask-first rule.
 Windows: npm install -g pake-cli; answer yes to 'Rust not detected. Install now?' (winget install Rustlang.Rustup).
+- [parallax-doc (sanskarprajapati)](tools/parallax-doc-sanskarprajapati.md): YOLO (your own risk): skips the fixes: /plugin marketplace add sanskarprajapati/parallax-doc, then the scripts as shipped (npx --yes hyperframes, latest).
 - [Parselmouth](tools/parselmouth.md): YOLO (your own risk): skips the hash pin and the script rule. pip install praat-parselmouth (README).
 - [PdfCraft](tools/pdfcraft.md): YOLO (your own risk): skips working on copies and backups and the update containment.
 Windows: download from https://getartcraft.com/apps/pdfcraft, open your real files, connect its MCP in Claude Code and accept in-app updates.
