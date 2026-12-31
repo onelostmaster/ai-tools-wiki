@@ -689,7 +689,7 @@
 | [OpusClip](tools/opusclip.md) | Skip | safe |
 | [OrenCut (OrenFang)](tools/orencut-orenfang.md) | Skip | unreviewed |
 | [PageIndex (VectifyAI)](tools/pageindex-vectifyai.md) | Skip | unreviewed |
-| [papertalk (AmirMakir)](tools/papertalk-amirmakir.md) | Skip | unreviewed |
+| [papertalk (AmirMakir)](tools/papertalk-amirmakir.md) | Skip | safe |
 | [parallax-doc (sanskarprajapati)](tools/parallax-doc-sanskarprajapati.md) | Skip | safe |
 | [Pascal Editor (3D architecture)](tools/pascal-editor-3d-architecture.md) | Skip | unreviewed |
 | [PeakCut](tools/peakcut.md) | Skip | safe |
