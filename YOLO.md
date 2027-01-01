@@ -505,6 +505,7 @@ pip install -U langgraph
 - [lanshu-animated-architecture-diagram (cclank)](tools/lanshu-animated-architecture-diagram-cclank.md): YOLO (your own risk): skips the pins: clone main and python3 -m pip install -r requirements.txt into your system Python.
 - [last30days skill](tools/last30days-skill.md): YOLO (your own risk): skips the pin and the cookie switches, so it reads your browser's X cookies.
 Install the latest skill as its README says and run setup with --allow-browser-cookies.
+- [lemo-animi (lemomo-ai)](tools/lemo-animi-lemomo-ai.md): YOLO (your own risk): skips the fixes: let the skill run sh setup.sh itself (latest packages, optional model by size check only), npm i -g @openai/codex, any narration text.
 - [lemo-opuscar](tools/lemo-opuscar.md): YOLO (your own risk): skips the commit pin and skipping setup.sh.
 git clone https://github.com/lemomo-ai/lemo-opuscar.git && cd lemo-opuscar && claude, and run setup.sh as shipped (auto-updates from main).
 - [LeRobot (Hugging Face)](tools/lerobot-hugging-face.md): YOLO (your own risk): skips the venv, the version pin and the extras limit.

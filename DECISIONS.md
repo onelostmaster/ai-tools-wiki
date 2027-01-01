@@ -632,7 +632,7 @@
 | [Kilo Code](tools/kilo-code.md) | Skip | unreviewed |
 | [lanshu-animated-architecture-diagram (cclank)](tools/lanshu-animated-architecture-diagram-cclank.md) | Skip | safe |
 | [last30days skill](tools/last30days-skill.md) | Skip | safe |
-| [lemo-animi (lemomo-ai)](tools/lemo-animi-lemomo-ai.md) | Skip | unreviewed |
+| [lemo-animi (lemomo-ai)](tools/lemo-animi-lemomo-ai.md) | Skip | safe |
 | [lemo-opuscar](tools/lemo-opuscar.md) | Skip | safe |
 | [Letta Code (letta-ai)](tools/letta-code-letta-ai.md) | Skip | safe |
 | [line-art-animation (JDhruv14)](tools/line-art-animation-jdhruv14.md) | Skip | safe |
