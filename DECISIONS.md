@@ -628,7 +628,7 @@
 | [juzu (syydaniel)](tools/juzu-syydaniel.md) | Skip | safe |
 | [Kanban Motion (Kanban Studios)](tools/kanban-motion-kanban-studios.md) | Skip | safe |
 | [KapeCut (BrewedOps)](tools/kapecut-brewedops.md) | Skip | unreviewed |
-| [keeran.ai skills (kjagsadvisors)](tools/keeran-ai-skills-kjagsadvisors.md) | Skip | unreviewed |
+| [keeran.ai skills (kjagsadvisors)](tools/keeran-ai-skills-kjagsadvisors.md) | Skip | safe |
 | [Kilo Code](tools/kilo-code.md) | Skip | unreviewed |
 | [lanshu-animated-architecture-diagram (cclank)](tools/lanshu-animated-architecture-diagram-cclank.md) | Skip | safe |
 | [last30days skill](tools/last30days-skill.md) | Skip | safe |

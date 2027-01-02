@@ -490,6 +490,7 @@ The README one-line plugin command (latest commit, and the repo has no marketpla
 npx skills add gokapso/agent-skills (unpinned installer, follows main).
 - [karpathy-guidelines (andrej-karpathy-skills)](tools/karpathy-guidelines-andrej-karpathy-skills.md): YOLO (your own risk): skips the commit pin.
 /plugin marketplace add forrestchang/andrej-karpathy-skills, then /plugin install andrej-karpathy-skills@karpathy-skills (README.md:105-110).
+- [keeran.ai skills (kjagsadvisors)](tools/keeran-ai-skills-kjagsadvisors.md): YOLO (your own risk): skips the fixes: paste the repo link into Claude Code and let it set up any skill, npm install, unpinned pip, the referral signup, and launch-video from the newsletter.
 - [Kokoro (hexgrad/kokoro)](tools/kokoro-hexgrad-kokoro.md): YOLO (your own risk): skips the virtual environment and the version pin.
 pip install kokoro soundfile into your main Python, as the README shows.
 - [kokoro-onnx](tools/kokoro-onnx.md): YOLO (your own risk): skips the version pin, the venv and the release-page-only model rule.
